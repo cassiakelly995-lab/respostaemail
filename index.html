@@ -143,7 +143,7 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 }
 .gs-inner{display:flex;align-items:center;gap:10px;max-width:520px}
 #gs-count{font-size:12px;color:var(--text3);font-weight:500;white-space:nowrap}
-.msg-card.gs-hidden{display:none}
+.gs-hidden{display:none !important}
 
 /* ── RODAPÉ ── */
 #footer{
@@ -171,6 +171,9 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
   .forum-grid{grid-template-columns:1fr}
   .endereco-grid{grid-template-columns:1fr}
   .cert-steps-grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .resumo-grid{grid-template-columns:1fr}
+  .caso-bloco{padding:14px 14px 16px}
   .sec-title{font-size:16px}
   #modal{max-height:95vh;border-radius:12px}
   #modal-hd{padding:14px 16px}
@@ -477,19 +480,6 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 
 .cert-section-label{font-size:10px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;color:#0f766e;margin-bottom:12px;margin-top:20px;padding-left:2px;display:flex;align-items:center;gap:6px;}
 .cert-section-label::before{content:'';display:block;width:3px;height:14px;border-radius:2px;background:#0f766e;flex-shrink:0;}
-.cert-steps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-bottom:20px;}
-.cert-step-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);transition:box-shadow .15s;}
-.cert-step-card:hover{box-shadow:var(--sh2)}
-.cert-step-hd{padding:12px 14px 10px;display:flex;align-items:center;gap:9px;background:var(--surface2);border-bottom:1px solid var(--border);}
-.cert-step-num{width:28px;height:28px;border-radius:50%;background:#0f766e;color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.cert-step-title{font-size:13px;font-weight:700;color:var(--text);flex:1}
-.cert-step-tag{font-size:9.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:2px 7px;border-radius:20px;white-space:nowrap;background:var(--teal-bg);color:var(--teal);}
-.cert-step-body{padding:12px 14px;font-size:12.5px;color:var(--text2);line-height:1.55}
-.cert-step-body strong{color:var(--text);font-weight:600}
-.cert-step-body a{color:#0f766e;font-weight:600;word-break:break-all}
-.cert-step-note{margin-top:8px;padding:8px 10px;background:var(--amber-bg);border:1px solid #fcd34d;border-radius:7px;font-size:11.5px;color:var(--amber);}
-.cert-link-btn{display:inline-flex;align-items:center;gap:6px;background:#0f766e;color:#fff;border:none;border-radius:8px;padding:8px 16px;font-family:var(--ff);font-size:12px;font-weight:700;cursor:pointer;transition:background .15s;text-decoration:none;margin-top:8px;}
-.cert-link-btn:hover{background:#115e59}
 
 /* ── CARTÃO DE VISITA / COMPARTILHAR ── */
 .card-share-row{display:flex;gap:8px;padding:10px 14px 13px;border-top:1px solid var(--border);margin-top:2px}
@@ -500,6 +490,46 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 .vcard-btn{background:var(--surface2);color:var(--text2);border:1px solid var(--border)}
 .vcard-btn:hover{background:var(--bg)}
 .share-btn svg,.vcard-btn svg{width:13px;height:13px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+/* ═══ PASSOS E CASOS (Reclamação) ═══ */
+.passo-titulo{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--navy);margin:26px 0 12px}
+.passo-num{width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.caso-a{--caso:#b45309}
+.caso-b{--caso:#6d28d9}
+.caso-c{--caso:#c0392b}
+.resumo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:24px}
+.resumo-card{background:var(--surface);border:1px solid var(--border);border-top:5px solid var(--caso);border-radius:var(--r);padding:14px 16px;cursor:pointer;box-shadow:var(--sh);transition:transform .15s,box-shadow .15s}
+.resumo-card:hover{transform:translateY(-2px);box-shadow:var(--sh2)}
+.resumo-se{font-size:10.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--caso);margin-bottom:5px}
+.resumo-cond{font-size:13.5px;font-weight:700;color:var(--text);line-height:1.4;margin-bottom:8px}
+.resumo-vai{font-size:12.5px;font-weight:700;color:var(--caso)}
+.caso-bloco{background:var(--surface);border:1px solid var(--border);border-left:6px solid var(--caso);border-radius:var(--r);padding:18px 20px 20px;margin-bottom:22px;box-shadow:var(--sh);scroll-margin-top:80px}
+.caso-hd{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.caso-letra{width:40px;height:40px;border-radius:10px;background:var(--caso);color:#fff;font-size:19px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.caso-titulo{font-size:15px;font-weight:800;color:var(--text);line-height:1.3}
+.caso-quando{font-size:12.5px;color:var(--text2);margin-top:2px;line-height:1.45}
+.caso-bloco .step-num{background:var(--caso)}
+.caso-sub{font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--caso);margin:18px 0 10px}
+.btn-jump{display:inline-flex;align-items:center;gap:7px;margin-top:10px;background:var(--caso);color:#fff;border:none;border-radius:8px;padding:9px 16px;font-family:var(--ff);font-size:12.5px;font-weight:700;cursor:pointer}
+.btn-jump:hover{opacity:.9}
+
+/* ═══ CONTATO COM ADVOGADO ═══ */
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.campo label{display:block;font-size:12px;font-weight:700;color:var(--text2);margin-bottom:4px}
+.campo input,.campo select{width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 11px;font-family:var(--ff);font-size:13px;color:var(--text);background:var(--surface2);outline:none;transition:border-color .15s,box-shadow .15s}
+.campo input:focus,.campo select:focus{border-color:var(--indigo);background:#fff;box-shadow:0 0 0 3px rgba(55,48,163,.1)}
+.campo small{display:block;font-size:11px;color:var(--text3);margin-top:3px}
+.form-sub{font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--indigo);margin:16px 0 8px}
+.btn-limpar{margin-top:14px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:8px 14px;font-family:var(--ff);font-size:12px;font-weight:700;color:var(--text2);cursor:pointer}
+.btn-limpar:hover{background:var(--bg)}
+.degrau{display:flex;gap:12px;align-items:flex-start;padding:11px 13px;background:var(--surface2);border:1px solid var(--border);border-radius:9px;margin-bottom:7px}
+.degrau-n{width:28px;height:28px;border-radius:50%;background:var(--indigo);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.degrau-t{font-size:13px;color:var(--text2);line-height:1.5}
+.degrau-t strong{color:var(--text)}
+.regra-ouro{background:var(--indigo-bg);border:1px solid #c7d2fe;border-radius:9px;padding:11px 14px;font-size:12.5px;color:#312e81;margin-top:10px;line-height:1.6}
+mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-weight:700}
+.falta-campos{margin-top:10px;font-size:11.5px;font-weight:700;color:var(--amber);background:var(--amber-bg);border:1px solid #fcd34d;border-radius:7px;padding:6px 10px}
+.falta-ok{margin-top:10px;font-size:11.5px;font-weight:700;color:var(--green);background:var(--green-bg);border-radius:7px;padding:6px 10px}
 </style>
 </head>
 <body>
@@ -556,28 +586,101 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
     <div class="msg-grid" id="msg-grid"></div>
   </div>
 
-  <!-- RECLAMAÇÃO -->
+  <!-- ═══ RECLAMAÇÃO DE ADVOGADO — REORGANIZADA EM PASSOS E CASOS ═══ -->
   <div class="tab-panel" id="tab-reclamacao">
     <div class="sec-title">Reclamação de Advogado</div>
-    <div class="sec-desc">Fluxo completo para receber e tratar reclamações contra advogados nomeados.</div>
+    <div class="sec-desc">Siga na ordem: 1) pergunte o CPF · 2) veja a nomeação · 3) escolha o caso (A, B ou C) e envie a mensagem.</div>
+
     <div class="alert-banner">
       <div class="alert-banner-icon">⚠️</div>
       <div>
-        <div class="alert-banner-title">ATENÇÃO — Reclamações NÃO são aceitas por meios eletrônicos</div>
-        <div class="alert-banner-text">A reclamação contra advogado deve ser protocolada presencialmente na Subseção. Não aceitamos reclamações por WhatsApp, e-mail ou qualquer outro canal eletrônico. Oriente sempre o assistido a comparecer pessoalmente.<br><br>Rua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155</div>
+        <div class="alert-banner-title">Reclamação contra advogado: SÓ PRESENCIAL</div>
+        <div class="alert-banner-text">Não aceitamos por WhatsApp, e-mail, áudio ou qualquer meio eletrônico. Se o assistido quiser reclamar, ele precisa vir à Subseção.<br>Rua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155</div>
       </div>
     </div>
-    <div class="info-block">
-      <div class="info-block-title"><span>📋</span> Protocolo de Atendimento — Passo a Passo</div>
+
+    <div class="passo-titulo"><span class="passo-num">1</span> Pergunte o CPF e olhe a nomeação no sistema</div>
+    <div class="msg-grid" id="rec-grid-cpf"></div>
+
+    <div class="passo-titulo"><span class="passo-num">2</span> O que a nomeação mostra? Clique no caso</div>
+    <div class="resumo-grid">
+      <div class="resumo-card caso-a" onclick="irCaso('caso-a')">
+        <div class="resumo-se">Caso A</div>
+        <div class="resumo-cond">Nomeação RECUSADA pelo advogado</div>
+        <div class="resumo-vai">→ Nova triagem presencial</div>
+      </div>
+      <div class="resumo-card caso-b" onclick="irCaso('caso-b')">
+        <div class="resumo-se">Caso B</div>
+        <div class="resumo-cond">Nomeação ACEITA e o assistido não consegue falar com o advogado</div>
+        <div class="resumo-vai">→ Pedir relato por escrito e cobrar o advogado</div>
+      </div>
+      <div class="resumo-card caso-c" onclick="irCaso('caso-c')">
+        <div class="resumo-se">Caso C</div>
+        <div class="resumo-cond">Nomeação ACEITA e o assistido quer reclamar do advogado</div>
+        <div class="resumo-vai">→ Protocolar reclamação presencial</div>
+      </div>
+    </div>
+
+    <div class="passo-titulo"><span class="passo-num">3</span> Faça o que diz o caso</div>
+
+    <!-- CASO A -->
+    <div class="caso-bloco caso-a" id="caso-a">
+      <div class="caso-hd">
+        <div class="caso-letra">A</div>
+        <div>
+          <div class="caso-titulo">Nomeação RECUSADA</div>
+          <div class="caso-quando">O sistema mostra que o advogado recusou o caso.</div>
+        </div>
+      </div>
       <div class="oficio-steps">
-        <div class="oficio-step"><div class="step-num">1</div><div class="step-txt">Perguntar o CPF do assistido e verificar no sistema se há nomeação vinculada ao caso relatado.</div></div>
-        <div class="oficio-step"><div class="step-num">2</div><div class="step-txt">Se a nomeação estiver RECUSADA: retornar o assistido ao atendimento presencial para nova triagem e encaminhamento.</div></div>
-        <div class="oficio-step"><div class="step-num">3</div><div class="step-txt">Se a nomeação estiver ACEITA e o assistido relata que não consegue contato com o advogado por nenhum meio: solicitar que descreva a situação detalhadamente por escrito (tentativas realizadas, datas, meios utilizados) para que a Subseção possa encaminhar notificação ao advogado solicitando que entre em contato com o assistido.</div></div>
-        <div class="oficio-step"><div class="step-num">4</div><div class="step-txt">Se a nomeação estiver ACEITA e há reclamação sobre a conduta do advogado: orientar o assistido a comparecer presencialmente à Subseção para protocolar a reclamação. Documentos necessários: reclamação escrita de próprio punho + número do processo + senha + demais documentos. NÃO aceitamos por meios eletrônicos.</div></div>
-        <div class="oficio-step"><div class="step-num">5</div><div class="step-txt">Lembrar: não recebemos áudio. Orientar sempre o assistido ou advogado a enviar mensagem em texto.</div></div>
+        <div class="oficio-step"><div class="step-num">1</div><div class="step-txt">Explique que a nomeação foi <strong>recusada</strong> e que o caso precisa de <strong>nova triagem</strong>.</div></div>
+        <div class="oficio-step"><div class="step-num">2</div><div class="step-txt">Peça que o assistido venha <strong>presencialmente</strong> (segunda a sexta, 09h às 12h) com os documentos pessoais.</div></div>
+        <div class="oficio-step"><div class="step-num">3</div><div class="step-txt">Envie a mensagem abaixo.</div></div>
       </div>
+      <div class="caso-sub">Mensagem para enviar</div>
+      <div class="msg-grid" id="rec-grid-a"></div>
     </div>
-    <div class="msg-grid" id="rec-grid"></div>
+
+    <!-- CASO B -->
+    <div class="caso-bloco caso-b" id="caso-b">
+      <div class="caso-hd">
+        <div class="caso-letra">B</div>
+        <div>
+          <div class="caso-titulo">Nomeação ACEITA + assistido não consegue falar com o advogado</div>
+          <div class="caso-quando">O advogado aceitou o caso, mas não atende, não responde, não retorna.</div>
+        </div>
+      </div>
+      <div class="oficio-steps">
+        <div class="oficio-step"><div class="step-num">1</div><div class="step-txt">Envie a mensagem abaixo pedindo o <strong>relato por escrito</strong> (meios usados, datas, se houve resposta, se há audiência ou prazo).</div></div>
+        <div class="oficio-step"><div class="step-num">2</div><div class="step-txt">Quando o assistido responder, vá na aba <strong>Contato com Advogado</strong> e cobre o advogado (Abordagem 1 ou 2).</div></div>
+        <div class="oficio-step"><div class="step-num">3</div><div class="step-txt">Se o advogado <strong>continuar sem responder</strong> depois da cobrança, oriente o assistido a protocolar a reclamação presencial → <strong>Caso C</strong>.</div></div>
+      </div>
+      <button class="btn-jump" onclick="switchTab('advogado')">📨 Ir para Contato com Advogado</button>
+      <div class="caso-sub">Mensagem para enviar</div>
+      <div class="msg-grid" id="rec-grid-b"></div>
+    </div>
+
+    <!-- CASO C -->
+    <div class="caso-bloco caso-c" id="caso-c">
+      <div class="caso-hd">
+        <div class="caso-letra">C</div>
+        <div>
+          <div class="caso-titulo">Nomeação ACEITA + reclamação contra o advogado</div>
+          <div class="caso-quando">O assistido quer reclamar da conduta do advogado, ou o advogado não respondeu nem depois da cobrança.</div>
+        </div>
+      </div>
+      <div class="oficio-steps">
+        <div class="oficio-step"><div class="step-num">1</div><div class="step-txt">Explique que a reclamação só pode ser feita <strong>presencialmente</strong> na Subseção.</div></div>
+        <div class="oficio-step"><div class="step-num">2</div><div class="step-txt">Diga o que trazer: <strong>reclamação escrita de próprio punho</strong> + <strong>número do processo</strong> + <strong>senha do processo</strong> + RG e CPF + demais documentos do caso.</div></div>
+        <div class="oficio-step"><div class="step-num">3</div><div class="step-txt">Se o assistido não tiver a senha, ela é gerada na Subseção, no dia do atendimento.</div></div>
+        <div class="oficio-step"><div class="step-num">4</div><div class="step-txt">Envie a mensagem que combina com a situação (conduta do advogado <em>ou</em> advogado sem resposta).</div></div>
+      </div>
+      <div class="caso-sub">Mensagens para enviar</div>
+      <div class="msg-grid" id="rec-grid-c"></div>
+    </div>
+
+    <div class="passo-titulo"><span class="passo-num">!</span> Situações rápidas (valem para qualquer caso)</div>
+    <div class="msg-grid" id="rec-grid-rapidas"></div>
   </div>
 
   <!-- OFÍCIOS -->
@@ -587,7 +690,7 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
     <div class="msg-grid" id="oficio-grid"></div>
   </div>
 
-  <!-- ═══ ENCAMINHAMENTO — CORRIGIDO ═══ -->
+  <!-- ENCAMINHAMENTO -->
   <div class="tab-panel" id="tab-secretaria">
     <div class="sec-title">Encaminhamento à Secretaria</div>
     <div class="sec-desc">Mensagens para direcionar o assistido ao contato direto com a secretaria.</div>
@@ -645,10 +748,18 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
   <div class="tab-panel" id="tab-cic">
     <div class="sec-title">Atendimento — CIC Pirapora do Bom Jesus</div>
     <div class="sec-desc">Informações e mensagens para o atendimento presencial no CIC de Pirapora do Bom Jesus.</div>
+    <div class="alert-banner">
+      <div class="alert-banner-icon">📅</div>
+      <div>
+        <div class="alert-banner-title">Em Pirapora o atendimento é SOMENTE às SEXTAS-FEIRAS</div>
+        <div class="alert-banner-text">Nos outros dias da semana não há atendimento no CIC. Se o assistido perguntar, oriente a voltar na próxima sexta-feira.</div>
+      </div>
+    </div>
     <div class="info-block">
       <div class="info-block-title"><span>🏛️</span> Dados do CIC — Pirapora do Bom Jesus</div>
       <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Endereço:</strong> R. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000</div></div>
-      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Atendimento:</strong> Segunda a Sexta-feira, das 09h às 12h, com distribuição de até 30 senhas por dia, no local.</div></div>
+      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Dia:</strong> somente às sextas-feiras</div></div>
+      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Horário:</strong> das 09h às 12h, com distribuição de até 30 senhas por dia, no local.</div></div>
       <div class="info-item"><div class="info-dot"></div><div class="info-text">O atendimento não será realizado sem a documentação completa listada abaixo.</div></div>
     </div>
     <div class="info-block">
@@ -663,27 +774,50 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
     <div class="msg-grid" id="cic-grid"></div>
   </div>
 
-  <!-- CONTATO COM ADVOGADO -->
+  <!-- ═══ CONTATO COM ADVOGADO — REORGANIZADO EM 3 PASSOS ═══ -->
   <div class="tab-panel" id="tab-advogado">
     <div class="sec-title">Contato com Advogado</div>
-    <div class="sec-desc">Mensagens institucionais para acionar o advogado nomeado em casos de reclamação ou ausência de contato com o assistido.</div>
+    <div class="sec-desc">Mensagens da Subseção para o advogado nomeado. Siga os 3 passos: preencher, escolher, copiar.</div>
+
+    <div class="passo-titulo" style="margin-top:4px"><span class="passo-num" style="background:var(--indigo)">1</span> Preencha os dados do caso</div>
+    <div class="info-block">
+      <div class="form-grid">
+        <div class="campo"><label for="f-adv">Nome do advogado</label><input id="f-adv" type="text" placeholder="Ex.: Maria da Silva" oninput="atualizarAdv()" autocomplete="off"></div>
+        <div class="campo"><label for="f-assistido">Nome do assistido</label><input id="f-assistido" type="text" placeholder="Ex.: João Souza" oninput="atualizarAdv()" autocomplete="off"></div>
+        <div class="campo"><label for="f-processo">Número do processo</label><input id="f-processo" type="text" placeholder="Ex.: 0000000-00.2026.8.26.0000" oninput="atualizarAdv()" autocomplete="off"></div>
+      </div>
+      <div class="form-sub">Só se tiver audiência ou prazo (Abordagem 3)</div>
+      <div class="form-grid">
+        <div class="campo"><label for="f-tipo">O que está marcado?</label>
+          <select id="f-tipo" onchange="atualizarAdv()"><option value="">— escolha —</option><option value="audiência">Audiência</option><option value="prazo processual">Prazo processual</option></select>
+        </div>
+        <div class="campo"><label for="f-data">Data da audiência ou do prazo</label><input id="f-data" type="date" oninput="atualizarAdv()"></div>
+      </div>
+      <div class="form-sub">Só para a Notificação formal (Abordagem 5)</div>
+      <div class="form-grid">
+        <div class="campo"><label for="f-relato">Quando o assistido fez o relato?</label><input id="f-relato" type="text" placeholder="Ex.: 15/10/2026 ou setembro e outubro" oninput="atualizarAdv()" autocomplete="off"></div>
+        <div class="campo"><label for="f-dias">Prazo para o advogado responder</label><input id="f-dias" type="number" min="1" placeholder="Ex.: 5" oninput="atualizarAdv()"><small>Em dias úteis</small></div>
+      </div>
+      <button class="btn-limpar" onclick="limparCampos()">🧹 Limpar campos (novo caso)</button>
+    </div>
+
+    <div class="passo-titulo"><span class="passo-num" style="background:var(--indigo)">2</span> Escolha a abordagem</div>
+    <div class="info-block">
+      <div class="degrau"><div class="degrau-n">1</div><div class="degrau-t"><strong>Primeira cobrança.</strong> Chegou a reclamação agora. Tom cordial: pedir que o advogado ligue para o assistido.</div></div>
+      <div class="degrau"><div class="degrau-n">2</div><div class="degrau-t"><strong>Assistido nunca teve retorno.</strong> Situação mais séria: ele diz que nunca conseguiu falar com o advogado. Pede explicação e retorno.</div></div>
+      <div class="degrau"><div class="degrau-n">3</div><div class="degrau-t"><strong>Urgente.</strong> Tem <strong>audiência ou prazo perto</strong>. Use em qualquer momento, sem esperar as outras.</div></div>
+      <div class="degrau"><div class="degrau-n">4</div><div class="degrau-t"><strong>Segunda cobrança.</strong> Já mandamos a primeira e o advogado <strong>não respondeu</strong>.</div></div>
+      <div class="degrau"><div class="degrau-n">5</div><div class="degrau-t"><strong>Notificação formal.</strong> Última etapa. Dá prazo e avisa que o caso pode ir para as medidas administrativas da OAB SP.</div></div>
+      <div class="regra-ouro"><strong>Ordem normal:</strong> 1 (ou 2) → 4 → 5. &nbsp;·&nbsp; <strong>Se tiver audiência ou prazo:</strong> use a 3 na hora.</div>
+    </div>
+
+    <div class="passo-titulo"><span class="passo-num" style="background:var(--indigo)">3</span> Copie e envie</div>
     <div class="alert-banner-indigo">
       <div class="alert-banner-icon">📌</div>
       <div>
-        <div class="alert-banner-title">Como usar estas mensagens</div>
-        <div class="alert-banner-text">
-          Estas mensagens são voltadas exclusivamente para comunicação da <strong>Subseção com o advogado nomeado</strong>. Substitua os campos em <strong>[colchetes]</strong> antes de enviar.<br><br>
-          Use as abordagens em ordem crescente de formalidade conforme a necessidade do caso.
-        </div>
+        <div class="alert-banner-title">Os campos preenchidos entram sozinhos na mensagem</div>
+        <div class="alert-banner-text">O que ainda estiver em <mark class="ph">[amarelo]</mark> falta preencher no passo 1. Cada cartão mostra ⚠️ ou ✅ para você conferir antes de copiar.</div>
       </div>
-    </div>
-    <div class="info-block">
-      <div class="info-block-title"><span>📋</span> Guia Rápido — Quando usar cada abordagem</div>
-      <div class="info-item"><div class="info-dot-indigo"></div><div class="info-text"><strong>Abordagem 1 — Primeiro Contato:</strong> uso imediato ao receber a reclamação. Tom cordial, solicitação direta de retorno ao assistido.</div></div>
-      <div class="info-item"><div class="info-dot-indigo"></div><div class="info-text"><strong>Abordagem 2 — Pedido de Esclarecimento:</strong> quando o assistido relata situação mais grave ou ausência total de contato.</div></div>
-      <div class="info-item"><div class="info-dot-indigo"></div><div class="info-text"><strong>Abordagem 3 — Urgência (Prazo/Audiência):</strong> há audiência ou prazo processual próximo.</div></div>
-      <div class="info-item"><div class="info-dot-indigo"></div><div class="info-text"><strong>Abordagem 4 — Segundo Contato / Sem Retorno:</strong> advogado não respondeu ao primeiro contato.</div></div>
-      <div class="info-item"><div class="info-dot-indigo"></div><div class="info-text"><strong>Abordagem 5 — Notificação Formal:</strong> último recurso antes de medidas administrativas.</div></div>
     </div>
     <div class="msg-grid" id="adv-grid"></div>
   </div>
@@ -730,38 +864,11 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
       <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Administração — Renata Del Negro:</strong> <span style="font-family:var(--mono);font-size:12px;">(11) 4322-9836</span> &nbsp;·&nbsp; santanaprnbadm@tjsp.jus.br</div></div>
     </div>
     <div class="forum-section-label">⚖️ Varas Cíveis</div>
-    <div class="forum-grid">
-      <div class="forum-card" data-nome="1ª e 2ª Vara Cível — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9839" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario="Seg a Sex — 13h às 17h (público) / 09h às 17h (advogado)"><div class="forum-card-hd"><div class="forum-card-icon c-blue">⚖️</div><div class="forum-card-title">1ª e 2ª Vara Cível</div><span class="forum-card-tag tag-blue">Cível</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9839</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9839')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div><div class="forum-horario">🕐 <span class="forum-horario-badge">Seg a Sex — 13h às 17h (público) / 09h às 17h (advogado)</span></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      <div class="forum-card" data-nome="Juizado Especial Cível — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9822" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario="Seg a Sex — 13h às 16h"><div class="forum-card-hd"><div class="forum-card-icon c-teal">🏛️</div><div class="forum-card-title">Juizado Especial Cível</div><span class="forum-card-tag tag-teal">JEC</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9822</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9822')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div><div class="forum-horario">🕐 <span class="forum-horario-badge">Seg a Sex — 13h às 16h</span></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      <div class="forum-card" data-nome="CEJUSC — Conciliação e Mediação — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9833" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-indigo">🤝</div><div class="forum-card-title">CEJUSC — Conciliação e Mediação</div><span class="forum-card-tag tag-indigo">CEJUSC</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9833</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9833')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-    </div>
+    <div class="forum-grid" id="forum-civel"></div>
     <div class="forum-section-label" style="margin-top:8px">🔴 Criminal, Família e Violência Doméstica</div>
-    <div class="forum-grid">
-      <div class="forum-card" data-nome="Vara Criminal / Ofício Criminal — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9830" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-red">⚖️</div><div class="forum-card-title">Vara Criminal / Ofício Criminal</div><span class="forum-card-tag tag-red">Criminal</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9830</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9830')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      <div class="forum-card" data-nome="Vara da Família e das Sucessões — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9839" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-purple">👨‍👩‍👧</div><div class="forum-card-title">Vara da Família e das Sucessões</div><span class="forum-card-tag tag-purple">Família</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9839</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9839')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      <div class="forum-card" data-nome="Anexo — Violência Doméstica e Familiar contra a Mulher — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9823" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-red">🚨</div><div class="forum-card-title">Anexo — Violência Doméstica e Familiar contra a Mulher</div><span class="forum-card-tag tag-red">VD</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9823</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9823')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      <div class="forum-card" data-nome="UPJ 1 e 2 CVFAM — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9839" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-purple">📁</div><div class="forum-card-title">UPJ 1 e 2 CVFAM</div><span class="forum-card-tag tag-purple">UPJ/CVFAM</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9839</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9839')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-    </div>
+    <div class="forum-grid" id="forum-criminal"></div>
     <div class="forum-section-label" style="margin-top:8px">🟢 Setores Administrativos e Distribuição</div>
-    <div class="forum-grid">
-      <div class="forum-card" data-nome="Administração do Fórum — Renata Del Negro" data-tel="(11) 4322-9836" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-green">🏢</div><div class="forum-card-title">Administração</div><span class="forum-card-tag tag-green">Admin</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal · Renata Del Negro (Mat. 359593)</div><div class="forum-phone-num">(11) 4322-9836</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9836')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      <div class="forum-card" data-nome="Seção de Distribuição Judicial — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9841" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-green">📬</div><div class="forum-card-title">Seção de Distribuição Judicial</div><span class="forum-card-tag tag-green">Distribuição</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9841</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9841')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      <div class="forum-card" data-nome="Seção Administrativa de Distribuição de Mandados — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9824" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-amber">📋</div><div class="forum-card-title">Seção Adm. de Distribuição de Mandados</div><span class="forum-card-tag tag-amber">Mandados</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9824</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9824')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      <div class="forum-card" data-nome="Setor das Execuções Fiscais — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9831" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-amber">💼</div><div class="forum-card-title">Setor das Execuções Fiscais</div><span class="forum-card-tag tag-amber">Fiscal</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9831</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9831')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      <div class="forum-card" data-nome="Setor Técnico — Psicólogo e Assistente Social — Fórum de Santana de Parnaíba" data-tel="(11) 4322-9832" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario=""><div class="forum-card-hd"><div class="forum-card-icon c-teal">🧠</div><div class="forum-card-title">Setor Técnico — Psicólogo e Assistente Social</div><span class="forum-card-tag tag-teal">Técnico</span></div><div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">Ramal</div><div class="forum-phone-num">(11) 4322-9832</div></div><button class="forum-copy-btn" onclick="copiarForum(this,'(11) 4322-9832')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button></div></div>
-      <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-    </div>
+    <div class="forum-grid" id="forum-admin"></div>
   </div>
 
   <!-- ENDEREÇOS ÚTEIS -->
@@ -770,29 +877,11 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
     <div class="sec-desc">Órgãos e instituições da região para encaminhamento e referência.</div>
     <div class="endereco-section">
       <div class="endereco-section-title">Santana de Parnaíba</div>
-      <div class="endereco-grid">
-        <div class="endereco-card" data-nome="Fórum da Comarca de Santana de Parnaíba" data-tel="(11) 4322-9839" data-end="R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario="Seg a Sex — 13h às 17h"><div class="endereco-card-hd"><div class="endereco-card-icon c-blue">🏛️</div><div class="endereco-card-title">Fórum da Comarca</div></div><div class="endereco-card-body"><div class="end-row"><span class="end-row-icon">📍</span><div class="end-row-text">R. Prof. Eugênio Teani, 215 — Jardim Prof. Benoa, Santana de Parnaíba/SP</div></div><div class="end-row"><span class="end-row-icon">🕐</span><div class="end-row-text"><span class="end-horario">Seg a Sex — 13h às 17h</span></div></div><div class="end-row"><span class="end-row-icon">📞</span><button class="end-copy-phone" onclick="copiarEndereco(this,'(11) 4322-9839')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>(11) 4322-9839</button></div></div>
-        <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-        <div class="endereco-card" data-nome="Delegacia de Polícia Civil — Santana de Parnaíba" data-tel="(11) 4154-5053" data-end="R. Álvares de Azevedo, 21, Jardim Anhembi, Santana de Parnaíba, SP" data-horario="Aberta 24 horas"><div class="endereco-card-hd"><div class="endereco-card-icon c-red">🚔</div><div class="endereco-card-title">Delegacia de Polícia Civil</div></div><div class="endereco-card-body"><div class="end-row"><span class="end-row-icon">📍</span><div class="end-row-text">R. Álvares de Azevedo, 21 — Jardim Anhembi, Santana de Parnaíba/SP</div></div><div class="end-row"><span class="end-row-icon">🕐</span><div class="end-row-text"><span class="end-horario end-open-24">Aberta 24 horas</span></div></div><div class="end-row"><span class="end-row-icon">📞</span><button class="end-copy-phone" onclick="copiarEndereco(this,'(11) 4154-5053')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>(11) 4154-5053</button></div></div>
-        <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-        <div class="endereco-card" data-nome="Delegacia de Defesa da Mulher (DDM) — Santana de Parnaíba" data-tel="(11) 4154-4157" data-end="R. Álvares de Azevedo, 21, Jardim Anhembi, Santana de Parnaíba, SP" data-horario="Seg a Sex — 8h às 18h"><div class="endereco-card-hd"><div class="endereco-card-icon c-red">🚨</div><div class="endereco-card-title">Delegacia de Defesa da Mulher (DDM)</div></div><div class="endereco-card-body"><div class="end-row"><span class="end-row-icon">📍</span><div class="end-row-text">R. Álvares de Azevedo, 21 — Jardim Anhembi, Santana de Parnaíba/SP</div></div><div class="end-row"><span class="end-row-icon">🕐</span><div class="end-row-text"><span class="end-horario">Seg a Sex — 8h às 18h</span></div></div><div class="end-row"><span class="end-row-icon">📞</span><button class="end-copy-phone" onclick="copiarEndereco(this,'(11) 4154-4157')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>(11) 4154-4157</button></div></div>
-        <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-        <div class="endereco-card" data-nome="Promotoria de Justiça — Santana de Parnaíba" data-tel="(11) 3119-7205" data-end="R. Prof. Antônio Olegário Cardoso Filho, 147, Jardim Prof. Benoa, Santana de Parnaíba, SP" data-horario="Ter a Qui — 13h às 17h"><div class="endereco-card-hd"><div class="endereco-card-icon c-purple">⚖️</div><div class="endereco-card-title">Promotoria de Justiça</div></div><div class="endereco-card-body"><div class="end-row"><span class="end-row-icon">📍</span><div class="end-row-text">R. Prof. Antônio Olegário Cardoso Filho, 147 — Jardim Prof. Benoa, Santana de Parnaíba/SP</div></div><div class="end-row"><span class="end-row-icon">🕐</span><div class="end-row-text"><span class="end-horario">Ter a Qui — 13h às 17h</span></div></div><div class="end-row"><span class="end-row-icon">📞</span><button class="end-copy-phone" onclick="copiarEndereco(this,'(11) 3119-7205')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>(11) 3119-7205</button></div></div>
-        <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-        <div class="endereco-card" data-nome="Conselho Tutelar — Santana de Parnaíba" data-tel="(11) 4156-1113" data-end="R. José de Alencar, 56, Centro, Santana de Parnaíba, SP" data-horario="Seg a Sex — 8h às 17h"><div class="endereco-card-hd"><div class="endereco-card-icon c-amber">👶</div><div class="endereco-card-title">Conselho Tutelar</div></div><div class="endereco-card-body"><div class="end-row"><span class="end-row-icon">📍</span><div class="end-row-text">R. José de Alencar, 56 — Centro, Santana de Parnaíba/SP</div></div><div class="end-row"><span class="end-row-icon">🕐</span><div class="end-row-text"><span class="end-horario">Seg a Sex — 8h às 17h</span></div></div><div class="end-row"><span class="end-row-icon">📞</span><button class="end-copy-phone" onclick="copiarEndereco(this,'(11) 4156-1113')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>(11) 4156-1113</button></div></div>
-        <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-        <div class="endereco-card" data-nome="Prefeitura Municipal de Santana de Parnaíba" data-tel="(11) 4622-7500" data-end="Av. Mal. Mascarenhas de Moraes, 1283, Sítio do Morro, Santana de Parnaíba, SP" data-horario="Seg a Sex — 8h às 17h"><div class="endereco-card-hd"><div class="endereco-card-icon c-green">🏙️</div><div class="endereco-card-title">Prefeitura Municipal</div></div><div class="endereco-card-body"><div class="end-row"><span class="end-row-icon">📍</span><div class="end-row-text">Av. Mal. Mascarenhas de Moraes, 1283 — Sítio do Morro, Santana de Parnaíba/SP</div></div><div class="end-row"><span class="end-row-icon">🕐</span><div class="end-row-text"><span class="end-horario">Seg a Sex — 8h às 17h</span></div></div><div class="end-row"><span class="end-row-icon">📞</span><button class="end-copy-phone" onclick="copiarEndereco(this,'(11) 4622-7500')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>(11) 4622-7500</button></div></div>
-        <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      </div>
+      <div class="endereco-grid" id="end-santana"></div>
     </div>
     <div class="endereco-section">
       <div class="endereco-section-title">Pirapora do Bom Jesus</div>
-      <div class="endereco-grid">
-        <div class="endereco-card" data-nome="Delegacia de Polícia Civil — Pirapora do Bom Jesus" data-tel="(11) 4131-1894" data-end="R. Cônego Henrique, 300, Jardim Bom Jesus, Pirapora do Bom Jesus, SP" data-horario="Seg a Sex — 9h às 19h"><div class="endereco-card-hd"><div class="endereco-card-icon c-red">🚔</div><div class="endereco-card-title">Delegacia de Polícia Civil — Pirapora</div></div><div class="endereco-card-body"><div class="end-row"><span class="end-row-icon">📍</span><div class="end-row-text">R. Cônego Henrique, 300 — Jardim Bom Jesus, Pirapora do Bom Jesus/SP</div></div><div class="end-row"><span class="end-row-icon">🕐</span><div class="end-row-text"><span class="end-horario">Seg a Sex — 9h às 19h</span></div></div><div class="end-row"><span class="end-row-icon">📞</span><button class="end-copy-phone" onclick="copiarEndereco(this,'(11) 4131-1894')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>(11) 4131-1894</button></div></div>
-        <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-        <div class="endereco-card" data-nome="Prefeitura Municipal — Pirapora do Bom Jesus" data-tel="(11) 4131-2143" data-end="Jardim Bom Jesus, Pirapora do Bom Jesus, SP" data-horario="Seg a Sex — 8h às 17h"><div class="endereco-card-hd"><div class="endereco-card-icon c-green">🏙️</div><div class="endereco-card-title">Prefeitura Municipal — Pirapora</div></div><div class="endereco-card-body"><div class="end-row"><span class="end-row-icon">📍</span><div class="end-row-text">Jardim Bom Jesus, Pirapora do Bom Jesus/SP</div></div><div class="end-row"><span class="end-row-icon">🕐</span><div class="end-row-text"><span class="end-horario">Seg a Sex — 8h às 17h</span></div></div><div class="end-row"><span class="end-row-icon">📞</span><button class="end-copy-phone" onclick="copiarEndereco(this,'(11) 4131-2143')"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>(11) 4131-2143</button></div></div>
-        <div class="card-share-row"><button class="share-btn" onclick="compartilharCartao(this)"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Compartilhar</button><button class="vcard-btn" onclick="baixarVCard(this)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>Salvar contato</button></div></div>
-      </div>
+      <div class="endereco-grid" id="end-pirapora"></div>
     </div>
   </div>
 
@@ -820,8 +909,8 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 </div>
 
 <div id="footer">
-  <div class="footer-left">🏛️ <strong>OAB SP — 247ª Subseção Santana de Parnaíba</strong> &nbsp;·&nbsp; Painel de Atendimento Interno &nbsp;·&nbsp; Última atualização: <strong>junho / 2026</strong></div>
-  <div class="footer-right">v3.0 · uso restrito à equipe</div>
+  <div class="footer-left">🏛️ <strong>OAB SP — 247ª Subseção Santana de Parnaíba</strong> &nbsp;·&nbsp; Painel de Atendimento Interno &nbsp;·&nbsp; Última atualização: <strong>outubro / 2026</strong></div>
+  <div class="footer-right">v3.1 · uso restrito à equipe</div>
 </div>
 
 <div id="toast">
@@ -841,17 +930,17 @@ var MSGS = {
   ],
   reclamacao: [
     {id:'rec_cpf',icon:'🔎',color:'c-blue',tag:'Passo 1',tagColor:'tag-blue',title:'Solicitar CPF — Verificar Nomeação',text:`Olá, tudo bem?\n\nPara que possamos analisar sua situação, por favor nos informe seu CPF. Assim conseguimos verificar o status da nomeação vinculada ao seu caso em nosso sistema.\n\nAguardamos seu retorno.`},
-    {id:'rec_recusada',icon:'🔄',color:'c-amber',tag:'Nomeação Recusada',tagColor:'tag-amber',title:'Nomeação Recusada — Retornar ao Atendimento',text:`Olá, tudo bem?\n\nVerificamos em nosso sistema que a nomeação referente ao seu caso consta como recusada.\n\nPara darmos continuidade, é necessário que você compareça presencialmente à nossa unidade para nova triagem e encaminhamento. O atendimento ocorre de segunda a sexta-feira, das 09h às 12h.\n\nAv. Tenente Marques, 5297 — Jardim do Luar (Fazendinha), Santana de Parnaíba/SP, dentro do Poupatempo.\n\nPor favor, traga seus documentos pessoais. Estamos à disposição.`},
-    {id:'rec_aceita_sem_contato',icon:'📵',color:'c-purple',tag:'Sem Contato c/ Advogado',tagColor:'tag-purple',title:'Nomeação Válida — Sem Contato com o Advogado',text:`Olá, tudo bem?\n\nVerificamos que há uma nomeação válida vinculada ao seu processo.\n\nComo você relatou que não está conseguindo entrar em contato com o advogado por nenhum meio, precisamos que você nos descreva a situação com o máximo de detalhes possível, por escrito, informando:\n\n— Quais meios você utilizou para tentar contato (telefone, WhatsApp, e-mail, presencialmente no escritório)?\n— Em quais datas ou períodos você tentou o contato?\n— Houve alguma resposta, mesmo que parcial? Se sim, qual foi e quando?\n— Existe alguma audiência, prazo ou ato processual próximo que torna o contato urgente?\n\nCom essas informações, daremos encaminhamento ao caso e entraremos em contato com o advogado solicitando que o mesmo entre em contato com você para tratar do processo.\n\nAguardamos seu relato por escrito.`},
-    {id:'rec_semResposta_presencial',icon:'🏛️',color:'c-red',tag:'Sem Resposta — Presencial',tagColor:'tag-red',title:'Advogado Não Responde — Orientar Protocolo Presencial',text:`Olá, tudo bem?\n\nRegistramos o relato de que o advogado nomeado para o seu caso não está respondendo às tentativas de contato.\n\nApós analisarmos a situação, orientamos que você compareça presencialmente à nossa Subseção para formalizar a reclamação, uma vez que esse tipo de registro não pode ser feito por meios eletrônicos.\n\nAo comparecer, traga obrigatoriamente:\n\n— Reclamação escrita de próprio punho descrevendo os fatos detalhadamente\n— Número do processo\n— Senha do processo (gerada no momento do seu atendimento na Subseção)\n— Documentos pessoais (RG e CPF)\n— Demais documentos relacionados ao caso, se houver\n\nO atendimento ocorre de segunda a sexta-feira, das 09h às 12h.\nRua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155\nTelefone: (11) 4154-5191\n\nCaso não possua a senha do processo, ela pode ser obtida na própria Subseção no momento do atendimento presencial. Estamos à disposição.`},
-    {id:'rec_aceita',icon:'📝',color:'c-red',tag:'Nomeação Aceita',tagColor:'tag-red',title:'Nomeação Aceita — Orientar Protocolo Presencial',text:`Olá, tudo bem?\n\nVerificamos que a nomeação em seu processo consta como aceita pelo advogado.\n\nPara formalizar sua reclamação, é necessário comparecer presencialmente à nossa Subseção. Reclamações não são aceitas por WhatsApp, e-mail ou qualquer outro meio eletrônico.\n\nAo comparecer, traga: reclamação escrita de próprio punho descrevendo os fatos, número do processo, senha do processo e demais documentos relacionados ao caso.\n\nAtendimento: segunda a sexta-feira, das 09h às 12h.\nRua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155\nTelefone: (11) 4154-5191\n\nEstamos à disposição para auxiliá-lo.`},
-    {id:'rec_eletronica',icon:'🚫',color:'c-red',tag:'Sem Meio Eletrônico',tagColor:'tag-red',title:'Reclamação Eletrônica — Não Aceita',text:`Olá, tudo bem?\n\nInformamos que reclamações contra advogados não podem ser recebidas por este canal, nem por qualquer outro meio eletrônico como WhatsApp ou e-mail.\n\nO protocolo deve ser realizado presencialmente na Subseção, com os seguintes documentos: reclamação escrita de próprio punho, número e senha do processo, e documentos relacionados ao caso.\n\nAtendimento: segunda a sexta-feira, das 09h às 12h.\nRua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155\nTelefone: (11) 4154-5191\n\nObrigado pela compreensão.`},
-    {id:'rec_audio',icon:'🔇',color:'c-amber',tag:'Sem Áudio',tagColor:'tag-amber',title:'Áudio — Reclamação (Solicitar Texto)',text:`Olá, tudo bem?\n\nPor este canal não recebemos mensagens de áudio. Para que possamos orientá-lo corretamente, pedimos que envie sua mensagem por escrito.\n\nLembrando que reclamações contra advogados devem ser protocoladas presencialmente na Subseção — não aceitamos por meios eletrônicos.\n\nObrigado pela compreensão.`},
+    {id:'rec_recusada',icon:'🔄',color:'c-amber',tag:'Caso A',tagColor:'tag-amber',title:'Nomeação Recusada — Retornar ao Atendimento',text:`Olá, tudo bem?\n\nVerificamos em nosso sistema que a nomeação referente ao seu caso consta como recusada.\n\nPara darmos continuidade, é necessário que você compareça presencialmente à nossa unidade para nova triagem e encaminhamento. O atendimento ocorre de segunda a sexta-feira, das 09h às 12h.\n\nAv. Tenente Marques, 5297 — Jardim do Luar (Fazendinha), Santana de Parnaíba/SP, dentro do Poupatempo.\n\nPor favor, traga seus documentos pessoais. Estamos à disposição.`},
+    {id:'rec_aceita_sem_contato',icon:'📵',color:'c-purple',tag:'Caso B',tagColor:'tag-purple',title:'Sem Contato com o Advogado — Pedir Relato por Escrito',text:`Olá, tudo bem?\n\nVerificamos que há uma nomeação válida vinculada ao seu processo.\n\nComo você relatou que não está conseguindo entrar em contato com o advogado por nenhum meio, precisamos que você nos descreva a situação com o máximo de detalhes possível, por escrito, informando:\n\n— Quais meios você utilizou para tentar contato (telefone, WhatsApp, e-mail, presencialmente no escritório)?\n— Em quais datas ou períodos você tentou o contato?\n— Houve alguma resposta, mesmo que parcial? Se sim, qual foi e quando?\n— Existe alguma audiência, prazo ou ato processual próximo que torna o contato urgente?\n\nCom essas informações, daremos encaminhamento ao caso e entraremos em contato com o advogado solicitando que o mesmo entre em contato com você para tratar do processo.\n\nAguardamos seu relato por escrito.`},
+    {id:'rec_aceita',icon:'📝',color:'c-red',tag:'Caso C',tagColor:'tag-red',title:'Reclamação sobre a Conduta — Orientar Protocolo Presencial',text:`Olá, tudo bem?\n\nVerificamos que a nomeação em seu processo consta como aceita pelo advogado.\n\nPara formalizar sua reclamação, é necessário comparecer presencialmente à nossa Subseção. Reclamações não são aceitas por WhatsApp, e-mail ou qualquer outro meio eletrônico.\n\nAo comparecer, traga: reclamação escrita de próprio punho descrevendo os fatos, número do processo, senha do processo e demais documentos relacionados ao caso.\n\nAtendimento: segunda a sexta-feira, das 09h às 12h.\nRua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155\nTelefone: (11) 4154-5191\n\nEstamos à disposição para auxiliá-lo.`},
+    {id:'rec_semResposta_presencial',icon:'🏛️',color:'c-red',tag:'Caso C',tagColor:'tag-red',title:'Advogado Não Responde — Orientar Protocolo Presencial',text:`Olá, tudo bem?\n\nRegistramos o relato de que o advogado nomeado para o seu caso não está respondendo às tentativas de contato.\n\nApós analisarmos a situação, orientamos que você compareça presencialmente à nossa Subseção para formalizar a reclamação, uma vez que esse tipo de registro não pode ser feito por meios eletrônicos.\n\nAo comparecer, traga obrigatoriamente:\n\n— Reclamação escrita de próprio punho descrevendo os fatos detalhadamente\n— Número do processo\n— Senha do processo (gerada no momento do seu atendimento na Subseção)\n— Documentos pessoais (RG e CPF)\n— Demais documentos relacionados ao caso, se houver\n\nO atendimento ocorre de segunda a sexta-feira, das 09h às 12h.\nRua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155\nTelefone: (11) 4154-5191\n\nCaso não possua a senha do processo, ela pode ser obtida na própria Subseção no momento do atendimento presencial. Estamos à disposição.`},
+    {id:'rec_eletronica',icon:'🚫',color:'c-red',tag:'Sem Meio Eletrônico',tagColor:'tag-red',title:'Reclamação por WhatsApp/E-mail — Não Aceita',text:`Olá, tudo bem?\n\nInformamos que reclamações contra advogados não podem ser recebidas por este canal, nem por qualquer outro meio eletrônico como WhatsApp ou e-mail.\n\nO protocolo deve ser realizado presencialmente na Subseção, com os seguintes documentos: reclamação escrita de próprio punho, número e senha do processo, e documentos relacionados ao caso.\n\nAtendimento: segunda a sexta-feira, das 09h às 12h.\nRua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155\nTelefone: (11) 4154-5191\n\nObrigado pela compreensão.`},
+    {id:'rec_audio',icon:'🔇',color:'c-amber',tag:'Sem Áudio',tagColor:'tag-amber',title:'Assistido Mandou Áudio — Pedir Texto',text:`Olá, tudo bem?\n\nPor este canal não recebemos mensagens de áudio. Para que possamos orientá-lo corretamente, pedimos que envie sua mensagem por escrito.\n\nLembrando que reclamações contra advogados devem ser protocoladas presencialmente na Subseção — não aceitamos por meios eletrônicos.\n\nObrigado pela compreensão.`},
   ],
   oficios: [
     {id:'of1',icon:'📄',color:'c-navy',tag:'Resposta Padrão',tagColor:'tag-blue',title:'Resposta ao Fórum — Ofício Recebido',text:`Prezada(o) Meritíssima(o),\n\nCumprimentando cordialmente, vimos, em atenção ao ofício recebido, apresentar as informações solicitadas e prestar os esclarecimentos necessários referentes ao caso em questão.\n\nPermancemos à inteira disposição para quaisquer informações adicionais que se fizerem necessárias.\n\nAtenciosamente,\n\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
     {id:'of2',icon:'📬',color:'c-teal',tag:'Acuse de Recebimento',tagColor:'tag-teal',title:'Acuse de Recebimento de Ofício',text:`Prezado(a),\n\nAcusamos o recebimento do ofício encaminhado a esta Assistência Judiciária e informamos que o documento foi devidamente recepcionado e encaminhado ao setor competente para as providências cabíveis.\n\nQualquer atualização será comunicada oportunamente.\n\nAtenciosamente,\n\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba`},
-    {id:'of4',icon:'📎',color:'c-green',tag:'Curador Especial',tagColor:'tag-green',title:'Envio — Ofício de Indicação de Curador Especial',text:`Prezado(a),\n\nEm atendimento à demanda de V.Sa., segue em anexo o Ofício de Indicação de Curador Especial para as devidas providências.\n\nPermancemos à inteira disposição para quaisquer esclarecimentos adicionais.\n\nAtenciosamente,\n\nCássia Kelly\nCentral de Atendimento — CAD\nOAB Subseção Santana de Parnaíba`},
+    {id:'of4',icon:'📎',color:'c-green',tag:'Curador Especial',tagColor:'tag-green',title:'Envio — Ofício de Indicação de Curador Especial',text:`Prezado(a),\n\nEm atendimento à demanda de V.Sa., segue em anexo o Ofício de Indicação de Curador Especial para as devidas providências.\n\nPermanecemos à inteira disposição para quaisquer esclarecimentos adicionais.\n\nAtenciosamente,\n\nCássia Kelly\nCentral de Atendimento — CAD\nOAB Subseção Santana de Parnaíba`},
     {id:'of3',icon:'🔍',color:'c-purple',tag:'Diligência',tagColor:'tag-purple',title:'Retorno de Diligência ao Fórum',text:`Prezada(o) Meritíssima(o),\n\nEm atenção à diligência determinada, informamos que foram adotadas as providências necessárias junto a esta Assistência Judiciária, encontrando-se o caso devidamente tratado.\n\nColocamo-nos à disposição para quaisquer informações complementares.\n\nRespeitosamente,\n\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
   ],
   secretaria: [
@@ -868,18 +957,19 @@ var MSGS = {
     {id:'br4',icon:'📌',color:'c-navy',tag:'Reforço de Regras',tagColor:'tag-blue',title:'Informar Limitações do Serviço',text:`Prezado(a),\n\nGostaríamos de esclarecer que nossa atuação segue as normas e regulamentos da OAB SP, e nem sempre é possível atender solicitações fora dos procedimentos estabelecidos.\n\nCompreendemos que isso pode gerar insatisfação, mas garantimos que trabalhamos com dedicação dentro das nossas possibilidades.\n\nCaso deseje orientação sobre os próximos passos, estamos à disposição.`},
   ],
   cic: [
-    {id:'cic_bv',icon:'👋',color:'c-blue',tag:'Primeiro Contato',tagColor:'tag-blue',title:'Boas-vindas — CIC Pirapora',text:`Olá, seja bem-vindo à OAB SP — Assistência Judiciária Gratuita.\n\nNosso atendimento em Pirapora do Bom Jesus é realizado presencialmente no CIC, de segunda a sexta-feira, das 09h às 12h, com distribuição de até 30 senhas por dia, no local.\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nPode nos contar sobre o que você precisa de ajuda?`},
-    {id:'cic_docs',icon:'📋',color:'c-green',tag:'Documentação',tagColor:'tag-green',title:'Informativo Completo — Documentos CIC Pirapora',text:`OAB SP — Assistência Judiciária Gratuita\nAtendimento CIC — Pirapora do Bom Jesus\n\nO atendimento presencial ocorre de segunda a sexta-feira, das 09h às 12h, com distribuição de até 30 senhas por dia, no local.\n\nPara ser atendido, é necessário apresentar os seguintes documentos:\n\nRG original e CPF\nComprovante de residência atualizado (água, luz, gás, telefone ou aluguel)\nComprovante de renda de todos os membros da família — para trabalhador registrado: os 3 últimos holerites; para não registrado: carteira de trabalho, extrato bancário dos últimos 3 meses, declaração do empregador ou carta de próprio punho reconhecida em cartório\nComprovante de patrimônio, se houver (certidão de valor venal, IPTU, veículos, extrato de poupança)\nEm casos de alimentos: documento da criança e endereço da parte contrária\nEm casos de divórcio: certidão de casamento atualizada\n\nDocumentos complementares poderão ser solicitados conforme a necessidade do caso. O atendimento não será realizado sem a documentação listada acima.\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000`},
-    {id:'cic_horario',icon:'🕘',color:'c-teal',tag:'Horário',tagColor:'tag-teal',title:'Horário de Atendimento — CIC Pirapora',text:`Olá, tudo bem?\n\nNosso atendimento em Pirapora do Bom Jesus ocorre de segunda a sexta-feira, das 09h às 12h, com limite de 30 senhas por dia, distribuídas presencialmente no local.\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nQualquer outra dúvida, estamos à disposição.`},
+    {id:'cic_bv',icon:'👋',color:'c-blue',tag:'Primeiro Contato',tagColor:'tag-blue',title:'Boas-vindas — CIC Pirapora',text:`Olá, seja bem-vindo à OAB SP — Assistência Judiciária Gratuita.\n\nNosso atendimento em Pirapora do Bom Jesus é realizado presencialmente no CIC, somente às sextas-feiras, das 09h às 12h, com distribuição de até 30 senhas por dia, no local.\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nPode nos contar sobre o que você precisa de ajuda?`},
+    {id:'cic_docs',icon:'📋',color:'c-green',tag:'Documentação',tagColor:'tag-green',title:'Informativo Completo — Documentos CIC Pirapora',text:`OAB SP — Assistência Judiciária Gratuita\nAtendimento CIC — Pirapora do Bom Jesus\n\nO atendimento presencial ocorre somente às sextas-feiras, das 09h às 12h, com distribuição de até 30 senhas por dia, no local.\n\nPara ser atendido, é necessário apresentar os seguintes documentos:\n\nRG original e CPF\nComprovante de residência atualizado (água, luz, gás, telefone ou aluguel)\nComprovante de renda de todos os membros da família — para trabalhador registrado: os 3 últimos holerites; para não registrado: carteira de trabalho, extrato bancário dos últimos 3 meses, declaração do empregador ou carta de próprio punho reconhecida em cartório\nComprovante de patrimônio, se houver (certidão de valor venal, IPTU, veículos, extrato de poupança)\nEm casos de alimentos: documento da criança e endereço da parte contrária\nEm casos de divórcio: certidão de casamento atualizada\n\nDocumentos complementares poderão ser solicitados conforme a necessidade do caso. O atendimento não será realizado sem a documentação listada acima.\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000`},
+    {id:'cic_horario',icon:'🕘',color:'c-teal',tag:'Horário',tagColor:'tag-teal',title:'Dia e Horário de Atendimento — CIC Pirapora',text:`Olá, tudo bem?\n\nNosso atendimento em Pirapora do Bom Jesus ocorre somente às sextas-feiras, das 09h às 12h, com limite de 30 senhas por dia, distribuídas presencialmente no local.\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nQualquer outra dúvida, estamos à disposição.`},
+    {id:'cic_dia',icon:'📅',color:'c-amber',tag:'Só Sexta',tagColor:'tag-amber',title:'Fora de Sexta — Voltar na Próxima Sexta-feira',text:`Olá, tudo bem?\n\nInformamos que o atendimento da Assistência Judiciária em Pirapora do Bom Jesus acontece somente às sextas-feiras, das 09h às 12h, no CIC. Nos demais dias da semana não há atendimento no local.\n\nPedimos que compareça na próxima sexta-feira, com toda a documentação, para retirar sua senha (são distribuídas até 30 por dia).\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nEstamos à disposição para qualquer dúvida.`},
     {id:'cic_audio',icon:'🔇',color:'c-amber',tag:'Áudio',tagColor:'tag-amber',title:'Não Recebemos Áudio — CIC Pirapora',text:`Olá, tudo bem?\n\nPor este canal não recebemos mensagens de áudio. Por favor, envie sua dúvida ou solicitação por escrito — pode ser texto, imagem ou documento — e faremos o possível para orientá-lo com agilidade.\n\nObrigado pela compreensão.`},
-    {id:'cic_semDoc',icon:'⚠️',color:'c-amber',tag:'Sem Documentação',tagColor:'tag-amber',title:'Orientar — Atendimento Não Realizado Sem Docs',text:`Olá, tudo bem?\n\nInformamos que o atendimento presencial no CIC de Pirapora do Bom Jesus não poderá ser realizado sem a documentação completa.\n\nLista de documentos necessários:\n— RG original e CPF\n— Comprovante de residência atualizado\n— Comprovante de renda de todos os membros da família\n— Comprovante de patrimônio, se houver\n— Em casos de alimentos: documento da criança e endereço da parte contrária\n— Em casos de divórcio: certidão de casamento atualizada\n\nAtendimento: segunda a sexta-feira, das 09h às 12h.\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nEstamos à disposição para esclarecer qualquer dúvida.`},
+    {id:'cic_semDoc',icon:'⚠️',color:'c-amber',tag:'Sem Documentação',tagColor:'tag-amber',title:'Orientar — Atendimento Não Realizado Sem Docs',text:`Olá, tudo bem?\n\nInformamos que o atendimento presencial no CIC de Pirapora do Bom Jesus não poderá ser realizado sem a documentação completa.\n\nLista de documentos necessários:\n— RG original e CPF\n— Comprovante de residência atualizado\n— Comprovante de renda de todos os membros da família\n— Comprovante de patrimônio, se houver\n— Em casos de alimentos: documento da criança e endereço da parte contrária\n— Em casos de divórcio: certidão de casamento atualizada\n\nAtendimento: somente às sextas-feiras, das 09h às 12h.\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nEstamos à disposição para esclarecer qualquer dúvida.`},
   ],
   advogado: [
-    {id:'adv1',icon:'📩',color:'c-indigo',tag:'Abordagem 1 — Primeiro Contato',tagColor:'tag-indigo',title:'Primeiro Contato — Solicitar Retorno ao Assistido',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nCumprimentando cordialmente, informamos que o(a) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo], esteve em contato com esta Subseção informando dificuldade em obter retorno de sua parte.\n\nSolicitamos, com a devida cortesia, que entre em contato com o(a) assistido(a) o mais breve possível para tratar das questões relacionadas ao processo.\n\nPermancemos à disposição para qualquer esclarecimento.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
-    {id:'adv2',icon:'🔍',color:'c-indigo',tag:'Abordagem 2 — Pedido de Esclarecimento',tagColor:'tag-indigo',title:'Pedido de Esclarecimento — Situação do Assistido',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEsta Subseção recebeu relato do(a) assistido(a) [Nome do Assistido], referente ao processo nº [Número do Processo], informando que, até a presente data, não houve contato ou retorno por parte do(a) senhor(a).\n\nGostaríamos de compreender melhor a situação. Pedimos, portanto, que nos informe sobre o andamento do caso e que entre em contato com o(a) assistido(a) para os devidos esclarecimentos.\n\nContamos com sua colaboração.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
-    {id:'adv3',icon:'⚡',color:'c-indigo',tag:'Abordagem 3 — Urgência',tagColor:'tag-indigo',title:'Contato Urgente — Prazo ou Audiência Próxima',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEntramos em contato com caráter urgente.\n\nO(A) assistido(a) [Nome do Assistido], processo nº [Número do Processo], relatou a esta Subseção que não está conseguindo contato com o(a) senhor(a). Informamos que há [audiência/prazo processual] agendado(a) para o dia [Data], o que torna o contato com o(a) assistido(a) uma necessidade imediata.\n\nSolicitamos que entre em contato com o(a) assistido(a) com a máxima brevidade possível para tratar das providências necessárias.\n\nCaso haja algum impedimento ou necessidade de suporte por parte desta Subseção, pedimos que nos comunique imediatamente.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
-    {id:'adv4',icon:'🔔',color:'c-indigo',tag:'Abordagem 4 — Segundo Contato',tagColor:'tag-indigo',title:'Segundo Contato — Sem Retorno ao Primeiro Acionamento',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEsta Subseção realizou contato anterior solicitando retorno ao(à) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo], porém não identificamos qualquer comunicação até o momento.\n\nReiteramos a solicitação e informamos que o(a) assistido(a) permanece sem atendimento, o que nos preocupa quanto ao andamento do caso e à continuidade da representação.\n\nAguardamos seu posicionamento com a maior brevidade possível, a fim de que possamos dar o encaminhamento adequado à situação.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
-    {id:'adv5',icon:'📋',color:'c-indigo',tag:'Abordagem 5 — Notificação Formal',tagColor:'tag-indigo',title:'Notificação Formal — Ciência da Situação e Providências',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEsta Subseção vem, por meio desta comunicação formal, notificá-lo(a) acerca da situação do(a) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo].\n\nConforme registros desta Subseção, o(a) assistido(a) relatou, em [data ou período], a ausência total de contato ou retorno da parte do(a) senhor(a), apesar de múltiplas tentativas realizadas por diferentes meios.\n\nDiante do exposto, notificamos para que adote as providências necessárias e entre em contato com o(a) assistido(a) no prazo de [X dias úteis], sob pena de encaminhamento do caso às instâncias competentes da OAB SP para as medidas administrativas cabíveis.\n\nRegistramos que este comunicado está sendo arquivado como parte do histórico do caso.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
+    {id:'adv1',icon:'📩',color:'c-indigo',tag:'Cordial',tagColor:'tag-indigo',title:'Primeira cobrança — pedir retorno ao assistido',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nCumprimentando cordialmente, informamos que o(a) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo], esteve em contato com esta Subseção informando dificuldade em obter retorno de sua parte.\n\nSolicitamos, com a devida cortesia, que entre em contato com o(a) assistido(a) o mais breve possível para tratar das questões relacionadas ao processo.\n\nPermanecemos à disposição para qualquer esclarecimento.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
+    {id:'adv2',icon:'🔍',color:'c-indigo',tag:'Esclarecimento',tagColor:'tag-indigo',title:'Assistido nunca teve retorno — pedir esclarecimento',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEsta Subseção recebeu relato do(a) assistido(a) [Nome do Assistido], referente ao processo nº [Número do Processo], informando que, até a presente data, não houve contato ou retorno por parte do(a) senhor(a).\n\nGostaríamos de compreender melhor a situação. Pedimos, portanto, que nos informe sobre o andamento do caso e que entre em contato com o(a) assistido(a) para os devidos esclarecimentos.\n\nContamos com sua colaboração.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
+    {id:'adv3',icon:'⚡',color:'c-indigo',tag:'Urgente',tagColor:'tag-amber',title:'Urgente — audiência ou prazo próximo',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEntramos em contato com caráter urgente.\n\nO(A) assistido(a) [Nome do Assistido], processo nº [Número do Processo], relatou a esta Subseção que não está conseguindo contato com o(a) senhor(a). Informamos que há [audiência/prazo processual] agendado(a) para o dia [Data], o que torna o contato com o(a) assistido(a) uma necessidade imediata.\n\nSolicitamos que entre em contato com o(a) assistido(a) com a máxima brevidade possível para tratar das providências necessárias.\n\nCaso haja algum impedimento ou necessidade de suporte por parte desta Subseção, pedimos que nos comunique imediatamente.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
+    {id:'adv4',icon:'🔔',color:'c-indigo',tag:'Reforço',tagColor:'tag-indigo',title:'Segunda cobrança — sem resposta à primeira',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEsta Subseção realizou contato anterior solicitando retorno ao(à) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo], porém não identificamos qualquer comunicação até o momento.\n\nReiteramos a solicitação e informamos que o(a) assistido(a) permanece sem atendimento, o que nos preocupa quanto ao andamento do caso e à continuidade da representação.\n\nAguardamos seu posicionamento com a maior brevidade possível, a fim de que possamos dar o encaminhamento adequado à situação.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
+    {id:'adv5',icon:'📋',color:'c-indigo',tag:'Formal',tagColor:'tag-red',title:'Notificação formal — última etapa',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEsta Subseção vem, por meio desta comunicação formal, notificá-lo(a) acerca da situação do(a) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo].\n\nConforme registros desta Subseção, o(a) assistido(a) relatou, em [data ou período], a ausência total de contato ou retorno da parte do(a) senhor(a), apesar de múltiplas tentativas realizadas por diferentes meios.\n\nDiante do exposto, notificamos para que adote as providências necessárias e entre em contato com o(a) assistido(a) no prazo de [X dias úteis], sob pena de encaminhamento do caso às instâncias competentes da OAB SP para as medidas administrativas cabíveis.\n\nRegistramos que este comunicado está sendo arquivado como parte do histórico do caso.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
   ],
   certdigital: [
     {id:'cert1',icon:'🔐',color:'c-teal',tag:'Orientação',tagColor:'tag-teal',title:'Certificado Digital — Orientar Advogado',text:`Olá, Dr.(a), tudo bem?\n\nPara informações sobre o Certificado Digital OAB SP, o primeiro passo é acessar o site oficial da OAB SP:\n\n🌐 oabsp.org.br → Serviços → Certificado Digital\n\nNessa página você encontra todas as informações sobre modalidades disponíveis, valores e as certificadoras parceiras. O processo é 100% online — a compra e o agendamento da validação são feitos diretamente pelo site da certificadora de sua preferência, conforme indicado na página.\n\nA validação pode ser presencial em um ponto de atendimento da certificadora, por videoconferência ou online (apenas para renovações de certificados ainda válidos).\n\nImportante: a Subseção não realiza emissão de certificados digitais. Para dúvidas específicas sobre o processo, entre em contato diretamente com a certificadora escolhida.\n\nQualquer outra dúvida, estamos à disposição.`},
@@ -944,6 +1034,133 @@ var RAMAL_ICONS = {
   "Resgate":["🆘","#fee2e2"],"RH":["👥","#ede9fe"],"SINAD":["🔗","#dbeafe"]
 };
 
+/* ═════════ TELEFONES DO FÓRUM E ENDEREÇOS — DADOS ═════════ */
+var FORUM_END = 'R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP';
+var FORUM = {
+  civel: [
+    {ic:'⚖️',cor:'c-blue',titulo:'1ª e 2ª Vara Cível',tag:'Cível',tagCor:'tag-blue',nome:'1ª e 2ª Vara Cível — Fórum de Santana de Parnaíba',tel:'(11) 4322-9839',horario:'Seg a Sex — 13h às 17h (público) / 09h às 17h (advogado)'},
+    {ic:'🏛️',cor:'c-teal',titulo:'Juizado Especial Cível',tag:'JEC',tagCor:'tag-teal',nome:'Juizado Especial Cível — Fórum de Santana de Parnaíba',tel:'(11) 4322-9822',horario:'Seg a Sex — 13h às 16h'},
+    {ic:'🤝',cor:'c-indigo',titulo:'CEJUSC — Conciliação e Mediação',tag:'CEJUSC',tagCor:'tag-indigo',nome:'CEJUSC — Conciliação e Mediação — Fórum de Santana de Parnaíba',tel:'(11) 4322-9833',horario:''}
+  ],
+  criminal: [
+    {ic:'⚖️',cor:'c-red',titulo:'Vara Criminal / Ofício Criminal',tag:'Criminal',tagCor:'tag-red',nome:'Vara Criminal / Ofício Criminal — Fórum de Santana de Parnaíba',tel:'(11) 4322-9830',horario:''},
+    {ic:'👨‍👩‍👧',cor:'c-purple',titulo:'Vara da Família e das Sucessões',tag:'Família',tagCor:'tag-purple',nome:'Vara da Família e das Sucessões — Fórum de Santana de Parnaíba',tel:'(11) 4322-9839',horario:''},
+    {ic:'🚨',cor:'c-red',titulo:'Anexo — Violência Doméstica e Familiar contra a Mulher',tag:'VD',tagCor:'tag-red',nome:'Anexo — Violência Doméstica e Familiar contra a Mulher — Fórum de Santana de Parnaíba',tel:'(11) 4322-9823',horario:''},
+    {ic:'📁',cor:'c-purple',titulo:'UPJ 1 e 2 CVFAM',tag:'UPJ/CVFAM',tagCor:'tag-purple',nome:'UPJ 1 e 2 CVFAM — Fórum de Santana de Parnaíba',tel:'(11) 4322-9839',horario:''}
+  ],
+  admin: [
+    {ic:'🏢',cor:'c-green',titulo:'Administração',tag:'Admin',tagCor:'tag-green',nome:'Administração do Fórum — Renata Del Negro',tel:'(11) 4322-9836',label:'Ramal · Renata Del Negro (Mat. 359593)',horario:''},
+    {ic:'📬',cor:'c-green',titulo:'Seção de Distribuição Judicial',tag:'Distribuição',tagCor:'tag-green',nome:'Seção de Distribuição Judicial — Fórum de Santana de Parnaíba',tel:'(11) 4322-9841',horario:''},
+    {ic:'📋',cor:'c-amber',titulo:'Seção Adm. de Distribuição de Mandados',tag:'Mandados',tagCor:'tag-amber',nome:'Seção Administrativa de Distribuição de Mandados — Fórum de Santana de Parnaíba',tel:'(11) 4322-9824',horario:''},
+    {ic:'💼',cor:'c-amber',titulo:'Setor das Execuções Fiscais',tag:'Fiscal',tagCor:'tag-amber',nome:'Setor das Execuções Fiscais — Fórum de Santana de Parnaíba',tel:'(11) 4322-9831',horario:''},
+    {ic:'🧠',cor:'c-teal',titulo:'Setor Técnico — Psicólogo e Assistente Social',tag:'Técnico',tagCor:'tag-teal',nome:'Setor Técnico — Psicólogo e Assistente Social — Fórum de Santana de Parnaíba',tel:'(11) 4322-9832',horario:''}
+  ]
+};
+
+var ENDERECOS = {
+  santana: [
+    {ic:'🏛️',cor:'c-blue',titulo:'Fórum da Comarca',nome:'Fórum da Comarca de Santana de Parnaíba',end:'R. Prof. Eugênio Teani, 215 — Jardim Prof. Benoa, Santana de Parnaíba/SP',endData:'R. Prof. Eugênio Teani, 215, Jardim Prof. Benoa, Santana de Parnaíba, SP',horario:'Seg a Sex — 13h às 17h',tel:'(11) 4322-9839'},
+    {ic:'🚔',cor:'c-red',titulo:'Delegacia de Polícia Civil',nome:'Delegacia de Polícia Civil — Santana de Parnaíba',end:'R. Álvares de Azevedo, 21 — Jardim Anhembi, Santana de Parnaíba/SP',endData:'R. Álvares de Azevedo, 21, Jardim Anhembi, Santana de Parnaíba, SP',horario:'Aberta 24 horas',open24:true,tel:'(11) 4154-5053'},
+    {ic:'🚨',cor:'c-red',titulo:'Delegacia de Defesa da Mulher (DDM)',nome:'Delegacia de Defesa da Mulher (DDM) — Santana de Parnaíba',end:'R. Álvares de Azevedo, 21 — Jardim Anhembi, Santana de Parnaíba/SP',endData:'R. Álvares de Azevedo, 21, Jardim Anhembi, Santana de Parnaíba, SP',horario:'Seg a Sex — 8h às 18h',tel:'(11) 4154-4157'},
+    {ic:'⚖️',cor:'c-purple',titulo:'Promotoria de Justiça',nome:'Promotoria de Justiça — Santana de Parnaíba',end:'R. Prof. Antônio Olegário Cardoso Filho, 147 — Jardim Prof. Benoa, Santana de Parnaíba/SP',endData:'R. Prof. Antônio Olegário Cardoso Filho, 147, Jardim Prof. Benoa, Santana de Parnaíba, SP',horario:'Ter a Qui — 13h às 17h',tel:'(11) 3119-7205'},
+    {ic:'👶',cor:'c-amber',titulo:'Conselho Tutelar',nome:'Conselho Tutelar — Santana de Parnaíba',end:'R. José de Alencar, 56 — Centro, Santana de Parnaíba/SP',endData:'R. José de Alencar, 56, Centro, Santana de Parnaíba, SP',horario:'Seg a Sex — 8h às 17h',tel:'(11) 4156-1113'},
+    {ic:'🏙️',cor:'c-green',titulo:'Prefeitura Municipal',nome:'Prefeitura Municipal de Santana de Parnaíba',end:'Av. Mal. Mascarenhas de Moraes, 1283 — Sítio do Morro, Santana de Parnaíba/SP',endData:'Av. Mal. Mascarenhas de Moraes, 1283, Sítio do Morro, Santana de Parnaíba, SP',horario:'Seg a Sex — 8h às 17h',tel:'(11) 4622-7500'}
+  ],
+  pirapora: [
+    {ic:'🚔',cor:'c-red',titulo:'Delegacia de Polícia Civil — Pirapora',nome:'Delegacia de Polícia Civil — Pirapora do Bom Jesus',end:'R. Cônego Henrique, 300 — Jardim Bom Jesus, Pirapora do Bom Jesus/SP',endData:'R. Cônego Henrique, 300, Jardim Bom Jesus, Pirapora do Bom Jesus, SP',horario:'Seg a Sex — 9h às 19h',tel:'(11) 4131-1894'},
+    {ic:'🏙️',cor:'c-green',titulo:'Prefeitura Municipal — Pirapora',nome:'Prefeitura Municipal — Pirapora do Bom Jesus',end:'Jardim Bom Jesus, Pirapora do Bom Jesus/SP',endData:'Jardim Bom Jesus, Pirapora do Bom Jesus, SP',horario:'Seg a Sex — 8h às 17h',tel:'(11) 4131-2143'}
+  ]
+};
+
+var SVG_COPY = '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+var SVG_SHARE = '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
+var SVG_VCARD = '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>';
+
+function attr(s){ return String(s||'').replace(/"/g,'&quot;'); }
+
+function shareRow(){
+  return '<div class="card-share-row">'
+    +'<button class="share-btn" onclick="compartilharCartao(this)">'+SVG_SHARE+'Compartilhar</button>'
+    +'<button class="vcard-btn" onclick="baixarVCard(this)">'+SVG_VCARD+'Salvar contato</button>'
+    +'</div>';
+}
+
+function renderForum(){
+  Object.keys(FORUM).forEach(function(grupo){
+    var el = document.getElementById('forum-'+grupo);
+    if(!el) return;
+    el.innerHTML = FORUM[grupo].map(function(f){
+      var horario = f.horario ? '<div class="forum-horario">🕐 <span class="forum-horario-badge">'+f.horario+'</span></div>' : '';
+      return '<div class="forum-card" data-nome="'+attr(f.nome)+'" data-tel="'+f.tel+'" data-end="'+attr(FORUM_END)+'" data-horario="'+attr(f.horario)+'">'
+        +'<div class="forum-card-hd"><div class="forum-card-icon '+f.cor+'">'+f.ic+'</div><div class="forum-card-title">'+f.titulo+'</div><span class="forum-card-tag '+f.tagCor+'">'+f.tag+'</span></div>'
+        +'<div class="forum-card-body"><div class="forum-phone-row"><div><div class="forum-phone-label">'+(f.label||'Ramal')+'</div><div class="forum-phone-num">'+f.tel+'</div></div>'
+        +'<button class="forum-copy-btn" onclick="copiarForum(this,\''+f.tel+'\')">'+SVG_COPY+'Copiar</button></div>'+horario+'</div>'
+        +shareRow()
+        +'</div>';
+    }).join('');
+  });
+}
+
+function renderEnderecos(){
+  Object.keys(ENDERECOS).forEach(function(grupo){
+    var el = document.getElementById('end-'+grupo);
+    if(!el) return;
+    el.innerHTML = ENDERECOS[grupo].map(function(e){
+      return '<div class="endereco-card" data-nome="'+attr(e.nome)+'" data-tel="'+e.tel+'" data-end="'+attr(e.endData)+'" data-horario="'+attr(e.horario)+'">'
+        +'<div class="endereco-card-hd"><div class="endereco-card-icon '+e.cor+'">'+e.ic+'</div><div class="endereco-card-title">'+e.titulo+'</div></div>'
+        +'<div class="endereco-card-body">'
+        +'<div class="end-row"><span class="end-row-icon">📍</span><div class="end-row-text">'+e.end+'</div></div>'
+        +'<div class="end-row"><span class="end-row-icon">🕐</span><div class="end-row-text"><span class="end-horario'+(e.open24?' end-open-24':'')+'">'+e.horario+'</span></div></div>'
+        +'<div class="end-row"><span class="end-row-icon">📞</span><button class="end-copy-phone" onclick="copiarEndereco(this,\''+e.tel+'\')">'+SVG_COPY+e.tel+'</button></div>'
+        +'</div>'
+        +shareRow()
+        +'</div>';
+    }).join('');
+  });
+}
+
+/* ═════════ PREENCHIMENTO DAS MENSAGENS AO ADVOGADO ═════════ */
+function valor(id){ var el=document.getElementById(id); return el ? el.value.trim() : ''; }
+function fmtData(iso){ if(!iso) return ''; var p=iso.split('-'); return p[2]+'/'+p[1]+'/'+p[0]; }
+
+function preencherAdv(t){
+  var d = valor('f-dias');
+  var diasTxt = d ? (d==='1' ? '1 dia útil' : d+' dias úteis') : '';
+  var mapa = [
+    ['[Nome do Advogado]', valor('f-adv')],
+    ['[Nome do Assistido]', valor('f-assistido')],
+    ['[Número do Processo]', valor('f-processo')],
+    ['[audiência/prazo processual]', valor('f-tipo')],
+    ['[Data]', fmtData(valor('f-data'))],
+    ['[data ou período]', valor('f-relato')],
+    ['[X dias úteis]', diasTxt]
+  ];
+  mapa.forEach(function(par){ if(par[1]) t = t.split(par[0]).join(par[1]); });
+  return t;
+}
+
+function faltantes(t){
+  var achou = t.match(/\[[^\]]+\]/g) || [];
+  var unicos = [];
+  achou.forEach(function(x){ if(unicos.indexOf(x)<0) unicos.push(x); });
+  return unicos;
+}
+
+function isAdvMsg(id){ return MSGS.advogado.some(function(m){return m.id===id;}); }
+
+function getTextoFinal(m){ return isAdvMsg(m.id) ? preencherAdv(m.text) : m.text; }
+
+function atualizarAdv(){ renderMsgGrid(MSGS.advogado, 'adv-grid', true); }
+
+function limparCampos(){
+  ['f-adv','f-assistido','f-processo','f-tipo','f-data','f-relato','f-dias'].forEach(function(id){
+    var el = document.getElementById(id); if(el) el.value = '';
+  });
+  atualizarAdv();
+  showToast('Campos limpos');
+}
+
+/* ═════════ CARTÕES DE MENSAGEM ═════════ */
 function renderMsgGrid(msgs, containerId, isAdv) {
   var el = document.getElementById(containerId);
   if(!el) return;
@@ -951,6 +1168,16 @@ function renderMsgGrid(msgs, containerId, isAdv) {
     var cardClass = isAdv ? 'msg-card card-adv' : 'msg-card';
     var btnClass = isAdv ? 'btn btn-copy-adv' : 'btn btn-copy';
     var approachBadge = isAdv ? '<div class="approach-badge">📨 Abordagem '+(idx+1)+' de 5</div>' : '';
+    var texto = isAdv ? preencherAdv(m.text) : m.text;
+    var corpo = escHtml(texto);
+    var aviso = '';
+    if(isAdv){
+      corpo = corpo.replace(/\[[^\]]+\]/g, '<mark class="ph">$&</mark>');
+      var falta = faltantes(texto);
+      aviso = falta.length
+        ? '<div class="falta-campos">⚠️ Falta preencher: '+falta.map(function(x){return x.slice(1,-1);}).join(', ')+'</div>'
+        : '<div class="falta-ok">✅ Todos os campos preenchidos</div>';
+    }
     return '<div class="'+cardClass+'">'
       +'<div class="msg-card-hd">'
       +'<div class="msg-card-icon '+m.color+'">'+m.icon+'</div>'
@@ -958,15 +1185,22 @@ function renderMsgGrid(msgs, containerId, isAdv) {
       +'<span class="msg-card-tag '+m.tagColor+'">'+m.tag+'</span>'
       +'</div>'
       +'<div class="msg-card-body">'+approachBadge
-      +'<div class="msg-text">'+escHtml(m.text)+'</div>'
+      +'<div class="msg-text">'+corpo+'</div>'+aviso
       +'</div>'
       +'<div class="msg-card-ft">'
       +'<button class="'+btnClass+'" onclick="copyMsg(this,\''+m.id+'\')">'
-      +'<svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar</button>'
+      +SVG_COPY+'Copiar</button>'
       +'<button class="btn btn-expand" onclick="openModal(\''+m.id+'\')">'
       +'<svg viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>Ver completo</button>'
       +'</div></div>';
   }).join('');
+}
+
+function renderSubset(ids, containerId){
+  var lista = ids.map(function(id){
+    return MSGS.reclamacao.find(function(m){return m.id===id;});
+  }).filter(Boolean);
+  renderMsgGrid(lista, containerId, false);
 }
 
 function escHtml(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
@@ -976,16 +1210,23 @@ function getMsgById(id) {
   return all.find(function(m){return m.id===id;});
 }
 
+function avisoCopia(m){
+  if(isAdvMsg(m.id) && faltantes(getTextoFinal(m)).length){
+    return 'Copiado — faltam campos [ ]';
+  }
+  return 'Mensagem copiada!';
+}
+
 function copyMsg(btn, id) {
   var m = getMsgById(id);
   if(!m) return;
-  navigator.clipboard.writeText(m.text).then(function(){
+  navigator.clipboard.writeText(getTextoFinal(m)).then(function(){
     btn.classList.add('copied');
     btn.innerHTML = '<svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Copiado!';
-    showToast('Mensagem copiada!');
+    showToast(avisoCopia(m));
     setTimeout(function(){
       btn.classList.remove('copied');
-      btn.innerHTML = '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar';
+      btn.innerHTML = SVG_COPY+'Copiar';
     }, 1800);
   });
 }
@@ -998,10 +1239,9 @@ function openModal(id) {
   document.getElementById('modal-icon').className = 'msg-card-icon '+m.color;
   document.getElementById('modal-icon').textContent = m.icon;
   document.getElementById('modal-title').textContent = m.title;
-  document.getElementById('modal-text').textContent = m.text;
+  document.getElementById('modal-text').textContent = getTextoFinal(m);
   var copyBtn = document.getElementById('modal-copy-btn');
-  var isAdv = MSGS.advogado.find(function(x){return x.id===id;});
-  copyBtn.className = isAdv ? 'btn-primary-adv' : 'btn-primary';
+  copyBtn.className = isAdvMsg(id) ? 'btn-primary-adv' : 'btn-primary';
   document.getElementById('modal-overlay').classList.add('open');
   document.body.style.overflow = 'hidden';
 }
@@ -1016,12 +1256,12 @@ function copyModal() {
   if(!_curModalId) return;
   var m = getMsgById(_curModalId);
   if(!m) return;
-  navigator.clipboard.writeText(m.text).then(function(){
+  navigator.clipboard.writeText(getTextoFinal(m)).then(function(){
     var btn = document.getElementById('modal-copy-btn');
     btn.innerHTML = '<svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Copiado!';
-    showToast('Mensagem copiada!');
+    showToast(avisoCopia(m));
     setTimeout(function(){
-      btn.innerHTML = '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar mensagem';
+      btn.innerHTML = SVG_COPY+'Copiar mensagem';
     }, 1800);
   });
 }
@@ -1033,7 +1273,7 @@ function copiarForum(btn, num) {
     showToast('Copiado: '+num);
     setTimeout(function(){
       btn.classList.remove('copied');
-      btn.innerHTML = '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copiar';
+      btn.innerHTML = SVG_COPY+'Copiar';
     }, 1800);
   });
 }
@@ -1045,7 +1285,7 @@ function copiarEndereco(btn, num) {
     showToast('Copiado: '+num);
     setTimeout(function(){
       btn.classList.remove('copied');
-      btn.innerHTML = '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>'+num;
+      btn.innerHTML = SVG_COPY+num;
     }, 1800);
   });
 }
@@ -1079,13 +1319,11 @@ function compartilharCartao(btn) {
     setTimeout(function(){ btn.classList.remove('copied'); btn.innerHTML = orig; }, 1800);
   }
 
-  // Copia sempre para a área de transferência, independente do dispositivo
   var copiaPromise = (navigator.clipboard && navigator.clipboard.writeText)
     ? navigator.clipboard.writeText(texto).catch(function(){})
     : Promise.resolve();
 
   copiaPromise.then(function(){
-    // Abre o WhatsApp já com a mensagem pronta para escolher o contato
     var urlZap = 'https://wa.me/?text=' + encodeURIComponent(texto);
     window.open(urlZap, '_blank');
     feedback('Cartão copiado e WhatsApp aberto');
@@ -1116,6 +1354,7 @@ function baixarVCard(btn) {
   showToast('Contato salvo — abra o arquivo para adicionar');
 }
 
+/* ═════════ RAMAIS ═════════ */
 function renderRamais() {
   var grid = document.getElementById('ramal-grid');
   var html = '';
@@ -1136,7 +1375,7 @@ function renderRamais() {
         return '<div class="ramal-row" data-num="'+n.toLowerCase()+'">'
           +'<span class="ramal-num">'+n+'</span>'
           +'<button class="copy-btn" onclick="copyRamal(this,\''+s+'\')" title="Copiar">'
-          +'<svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>'
+          +SVG_COPY
           +'</button></div>';
       }).join('')
       +'</div></div></div>';
@@ -1176,11 +1415,18 @@ function filtrarRamais(term) {
   document.getElementById('r-count').textContent=vis+' setor'+(vis!==1?'es':'');
 }
 
+/* ═════════ NAVEGAÇÃO, RELÓGIO, TOAST ═════════ */
 function switchTab(name) {
   document.querySelectorAll('.nav-tab').forEach(function(t){t.classList.remove('active');});
   document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active');});
   document.querySelector('[data-tab="'+name+'"]').classList.add('active');
   document.getElementById('tab-'+name).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function irCaso(id){
+  var el = document.getElementById(id);
+  if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
 }
 
 var _tt;
@@ -1189,7 +1435,7 @@ function showToast(msg) {
   var el = document.getElementById('toast');
   el.classList.add('show');
   clearTimeout(_tt);
-  _tt = setTimeout(function(){el.classList.remove('show');}, 2200);
+  _tt = setTimeout(function(){el.classList.remove('show');}, 2400);
 }
 
 function updateClock() {
@@ -1202,7 +1448,7 @@ function updateClock() {
 setInterval(updateClock, 1000);
 updateClock();
 
-document.addEventListener('keydown', function(e){if(e.key==='Escape') closeModal({});});
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeModal(); });
 
 function toggleSenha() {
   var el = document.getElementById('senha-input');
@@ -1216,9 +1462,8 @@ function toggleSenha() {
   }
 }
 
-// ── BUSCA GLOBAL ──
+/* ═════════ BUSCA GLOBAL ═════════ */
 var _gsAbas = ['mensagens','reclamacao','oficios','secretaria','bravo','cic','advogado','certdigital'];
-var _gsGrids = {'mensagens':'msg-grid','reclamacao':'rec-grid','oficios':'oficio-grid','secretaria':'sec-grid','bravo':'bravo-grid','cic':'cic-grid','advogado':'adv-grid','certdigital':'cert-grid'};
 
 function buscaGlobal(term) {
   term = (term||'').toLowerCase().trim();
@@ -1228,15 +1473,17 @@ function buscaGlobal(term) {
   if(!term){ countEl.textContent=''; restoreAbas(); return; }
   var total=0, abasAtivas=[];
   _gsAbas.forEach(function(aba){
-    var grid = document.getElementById(_gsGrids[aba]);
-    if(!grid) return;
-    var cards = grid.querySelectorAll('.msg-card');
+    var panel = document.getElementById('tab-'+aba);
+    if(!panel) return;
     var visiveis=0;
-    cards.forEach(function(card){
-      var txt = card.textContent.toLowerCase();
-      var match = txt.indexOf(term)>=0;
+    panel.querySelectorAll('.msg-card').forEach(function(card){
+      var match = card.textContent.toLowerCase().indexOf(term)>=0;
       card.classList.toggle('gs-hidden',!match);
       if(match){ visiveis++; total++; }
+    });
+    panel.querySelectorAll('.caso-bloco').forEach(function(b){
+      var algum = b.querySelectorAll('.msg-card:not(.gs-hidden)').length>0;
+      b.classList.toggle('gs-hidden',!algum);
     });
     if(visiveis>0) abasAtivas.push(aba);
   });
@@ -1252,9 +1499,9 @@ function buscaGlobal(term) {
 
 function restoreAbas(){
   _gsAbas.forEach(function(aba){
-    var grid = document.getElementById(_gsGrids[aba]);
-    if(!grid) return;
-    grid.querySelectorAll('.msg-card').forEach(function(c){c.classList.remove('gs-hidden');});
+    var panel = document.getElementById('tab-'+aba);
+    if(!panel) return;
+    panel.querySelectorAll('.msg-card, .caso-bloco').forEach(function(c){c.classList.remove('gs-hidden');});
   });
 }
 
@@ -1263,8 +1510,13 @@ function limparBusca(){
   buscaGlobal('');
 }
 
+/* ═════════ INICIALIZAÇÃO ═════════ */
 renderMsgGrid(MSGS.mensagens, 'msg-grid', false);
-renderMsgGrid(MSGS.reclamacao, 'rec-grid', false);
+renderSubset(['rec_cpf'], 'rec-grid-cpf');
+renderSubset(['rec_recusada'], 'rec-grid-a');
+renderSubset(['rec_aceita_sem_contato'], 'rec-grid-b');
+renderSubset(['rec_aceita','rec_semResposta_presencial'], 'rec-grid-c');
+renderSubset(['rec_eletronica','rec_audio'], 'rec-grid-rapidas');
 renderMsgGrid(MSGS.oficios, 'oficio-grid', false);
 renderMsgGrid(MSGS.secretaria, 'sec-grid', false);
 renderMsgGrid(MSGS.bravo, 'bravo-grid', false);
@@ -1272,6 +1524,8 @@ renderMsgGrid(MSGS.cic, 'cic-grid', false);
 renderMsgGrid(MSGS.advogado, 'adv-grid', true);
 renderMsgGrid(MSGS.certdigital, 'cert-grid', false);
 renderRamais();
+renderForum();
+renderEnderecos();
 </script>
 </body>
 </html>
