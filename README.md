@@ -1,4 +1,4 @@
-# 📋 Painel de Atendimento — OAB Santana de Parnaíba
+# 📋 Painel Felipe Atendimento — OAB Santana de Parnaíba
 
 > Ferramenta interna de uso diário para a equipe de Assistência Judiciária Gratuita da 247ª Subseção OAB — Santana de Parnaíba/SP.
 
@@ -8,7 +8,7 @@
 
 ## O que é
 
-Sistema web de apoio ao atendimento jurídico gratuito. Centraliza em um único painel tudo que a equipe precisa durante o dia: mensagens padronizadas, fluxos de atendimento, ramais, endereços e diretrizes operacionais — sem depender de papel, planilhas ou memória.
+**Painel Felipe Atendimento** é um sistema web de apoio ao atendimento jurídico gratuito. Centraliza em um único painel tudo que a equipe precisa durante o dia: mensagens padronizadas, fluxos de atendimento, ramais, endereços e diretrizes operacionais — sem depender de papel, planilhas ou memória.
 
 Construído por necessidade real: antes deste painel, as informações estavam espalhadas em documentos físicos, e-mails e anotações avulsas.
 
@@ -23,7 +23,7 @@ Construído por necessidade real: antes deste painel, as informações estavam e
 | 📄 Controle de Ofícios | Resposta padrão para ofícios recebidos do fórum |
 | 📲 Encaminhamento | Mensagens para direcionar o assistido à secretaria |
 | 🛡️ Assistido Exaltado | Respostas firmes e profissionais para situações de tensão |
-| 🗓️ Agendamento | Acesso direto ao painel administrativo da subseção |
+| 🗓️ Agendamento | Link para o painel administrativo da subseção, sem login ou senha gravados |
 | 🏛️ CIC Pirapora | Informações e documentação para atendimento presencial |
 | 📨 Contato com Advogado | 5 abordagens institucionais graduadas por formalidade |
 | 📞 Ramais OAB SP | Ramais internos por setor com cópia rápida |
@@ -46,7 +46,15 @@ Este painel elimina o tempo gasto procurando textos, discando ramais errados e c
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-Sem dependências externas. Roda direto no navegador, sem instalação, sem backend.
+Sem dependências externas no painel: fonte do sistema, sem Google Fonts, sem backend e sem gravar CPF ou dados do caso no aparelho.
+
+Horários exibidos: Santana de Parnaíba, segunda a sexta, das 9h às 18h; CIC Pirapora do Bom Jesus, somente às sextas-feiras, das 9h às 12h.
+
+Segurança aplicada: CSP, `referrer` desligado, `noindex`, links externos com `noopener noreferrer` e nenhuma credencial de agendamento no código. Como o repositório/link podem ser públicos, não coloque dados sigilosos, login ou senha neste projeto.
+
+Design Premium local e fácil de navegar: foto da subseção no hero, fundo branco, marinho/cobalto/Microsoft, busca grande “O que você precisa?”, início com 4 botões grandes (Atender pessoa, Reclamação advogado, Falar advogado, Telefones/endereços), menu com nomes curtos, botão “← Início” visível fora da tela inicial e botões de copiar grandes. As 38 mensagens estão em tom humano, acolhedor e formal, preservando fatos, horários, endereços e telefones.
+
+Privacidade no aparelho: aviso de dados sigilosos, campos do caso sanitizados e nunca gravados, CPF removido dos campos de nome/relato, botão para limpar o caso, cortina de bloqueio de privacidade (não é login), links validados e impressão sem os dados do caso.
 
 ---
 

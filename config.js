@@ -1,5 +1,5 @@
 // =====================================================
-//  CAD · Configuracoes — edite aqui!
+//  Painel Felipe Atendimento · Configuracoes — edite aqui!
 // =====================================================
 
 var CAD_CONFIG = {
@@ -16,10 +16,11 @@ var CAD_CONFIG = {
   endSec:     'R. Alberto Frediani, 770 - Jd. Frediani, Santana de Parnaiba/SP',
 
   // Horarios
-  horAtend:   'Seg-Sex, 9h-12h',
-  horSec:     'Seg-Sex, 9h-17h',
-  limSenhas:  '30 senhas/dia',
+  horAtend:   'Seg-Sex, 9h-18h',
+  horSec:     'Seg-Sex, 9h-18h',
+  horPirapora:'Sex, 9h-12h',
 
   // Nome padrao da atendente
-  atendente:  'Cassia Kelly',
+  nomePainel: 'Painel Felipe Atendimento',
+  atendente:  'Felipe',
 };

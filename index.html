@@ -3,44 +3,51 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Painel de Atendimento — OAB Santana de Parnaíba</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="description" content="Painel Felipe Atendimento — mensagens, telefones e orientações da Assistência Judiciária da OAB Santana de Parnaíba.">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; media-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Painel Felipe Atendimento — OAB Santana de Parnaíba</title>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#f4f6fb;
+  --bg:#f4f8ff;
   --surface:#ffffff;
-  --surface2:#f8f9fd;
-  --border:#e5e9f5;
-  --border2:#d0d6eb;
-  --text:#0d1526;
-  --text2:#455069;
-  --text3:#8b95ae;
-  --navy:#0f2d6b;
-  --blue:#1a56db;
-  --blue-light:#eff4ff;
-  --blue-mid:#c7d9ff;
-  --green:#0d7a4e;
+  --surface2:#f7faff;
+  --border:#dbe7f7;
+  --border2:#b9cfea;
+  --text:#10233f;
+  --text2:#40546e;
+  --text3:#64748b;
+  --navy:#0B1F4A;
+  --blue:#0057D9;
+  --blue-light:#eaf2ff;
+  --blue-mid:#c7dcff;
+  --green:#087f4d;
   --green-bg:#ecfdf5;
-  --amber:#b45309;
-  --amber-bg:#fffbeb;
-  --red:#c0392b;
+  --amber:#c75b00;
+  --amber-bg:#fff4e8;
+  --red:#c62828;
   --red-bg:#fff5f5;
-  --purple:#6d28d9;
-  --purple-bg:#f5f3ff;
-  --teal:#0f766e;
-  --teal-bg:#f0fdfa;
-  --indigo:#3730a3;
-  --indigo-bg:#eef2ff;
-  --ff:'Plus Jakarta Sans',sans-serif;
-  --mono:'IBM Plex Mono',monospace;
+  --purple:#0057D9;
+  --purple-bg:#eaf2ff;
+  --teal:#087f4d;
+  --teal-bg:#ecfdf5;
+  --indigo:#0067C0;
+  --indigo-bg:#eaf4ff;
+  --ff:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;
   --r:12px;
   --r2:8px;
   --sh:0 1px 4px rgba(15,45,107,.06),0 2px 8px rgba(15,45,107,.04);
   --sh2:0 4px 24px rgba(15,45,107,.10);
   --sh3:0 8px 40px rgba(15,45,107,.14);
 }
-html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(--text);font-size:14px;line-height:1.5}
+html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(--text);font-size:15px;line-height:1.55}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+button,input,select,textarea{font:inherit}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
 #topbar{
   position:sticky;top:0;z-index:200;
@@ -98,8 +105,8 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 .nav-tab.tab-adv{color:var(--indigo)}
 .nav-tab.tab-adv.active{color:var(--indigo);border-bottom-color:var(--indigo);background:var(--indigo-bg)}
 .nav-tab.tab-adv:not(.active):hover{background:var(--indigo-bg)}
-.nav-tab.tab-cert{color:#0f766e}
-.nav-tab.tab-cert.active{color:#0f766e;border-bottom-color:#0f766e;background:#f0fdfa}
+.nav-tab.tab-cert{color:#087f4d}
+.nav-tab.tab-cert.active{color:#087f4d;border-bottom-color:#087f4d;background:#f0fdfa}
 .nav-tab.tab-cert:not(.active):hover{background:#f0fdfa}
 
 #main{padding:24px 28px 60px;max-width:1360px;margin:0 auto}
@@ -125,14 +132,14 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
   border-radius:10px;padding:14px 16px;margin-bottom:20px;
 }
 .alert-banner-indigo .alert-banner-title{color:var(--indigo)}
-.alert-banner-indigo .alert-banner-text{color:#312e81;line-height:1.55;font-size:12.5px}
+.alert-banner-indigo .alert-banner-text{color:#0B1F4A;line-height:1.55;font-size:12.5px}
 
 .alert-banner-teal{
   display:flex;align-items:flex-start;gap:12px;
   background:#f0fdfa;border:1.5px solid #5eead4;
   border-radius:10px;padding:14px 16px;margin-bottom:20px;
 }
-.alert-banner-teal .alert-banner-title{color:#0f766e;font-size:13px;font-weight:700;margin-bottom:3px}
+.alert-banner-teal .alert-banner-title{color:#087f4d;font-size:13px;font-weight:700;margin-bottom:3px}
 .alert-banner-teal .alert-banner-text{color:#134e4a;line-height:1.55;font-size:12.5px}
 
 /* ── BUSCA GLOBAL ── */
@@ -303,7 +310,7 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
   display:flex;align-items:center;gap:7px;
   transition:background .15s,transform .1s;
 }
-.btn-primary:hover{background:#1347c5}
+.btn-primary:hover{background:#0067C0}
 .btn-primary:active{transform:scale(.97)}
 .btn-primary svg{width:14px;height:14px;stroke:#fff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .btn-primary-adv{
@@ -313,7 +320,7 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
   display:flex;align-items:center;gap:7px;
   transition:background .15s,transform .1s;
 }
-.btn-primary-adv:hover{background:#312e81}
+.btn-primary-adv:hover{background:#0B1F4A}
 .btn-primary-adv:active{transform:scale(.97)}
 .btn-primary-adv svg{width:14px;height:14px;stroke:#fff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .btn-secondary{
@@ -382,7 +389,7 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 .info-item:last-child{border-bottom:none;padding-bottom:0}
 .info-dot{width:7px;height:7px;border-radius:50%;background:var(--blue);flex-shrink:0;margin-top:5px}
 .info-dot-indigo{width:7px;height:7px;border-radius:50%;background:var(--indigo);flex-shrink:0;margin-top:5px}
-.info-dot-teal{width:7px;height:7px;border-radius:50%;background:#0f766e;flex-shrink:0;margin-top:5px}
+.info-dot-teal{width:7px;height:7px;border-radius:50%;background:#087f4d;flex-shrink:0;margin-top:5px}
 .info-text{font-size:13px;color:var(--text2);line-height:1.5}
 .info-text strong{color:var(--text);font-weight:600}
 
@@ -400,13 +407,13 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 }
 .step-num-teal{
   width:22px;height:22px;border-radius:50%;
-  background:#0f766e;color:#fff;
+  background:#087f4d;color:#fff;
   font-size:11px;font-weight:700;
   display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;
 }
 .step-txt{font-size:12.5px;color:var(--text2);line-height:1.55}
 .step-txt strong{color:var(--text);font-weight:700}
-.step-txt a{color:#0f766e;font-weight:600;word-break:break-all}
+.step-txt a{color:#087f4d;font-weight:600;word-break:break-all}
 
 #toast{
   position:fixed;bottom:28px;left:50%;
@@ -478,14 +485,14 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 .end-horario{display:inline-flex;align-items:center;gap:5px;background:var(--amber-bg);color:var(--amber);border-radius:5px;padding:3px 8px;font-size:10.5px;font-weight:600;width:fit-content;}
 .end-open-24{background:var(--green-bg);color:var(--green);}
 
-.cert-section-label{font-size:10px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;color:#0f766e;margin-bottom:12px;margin-top:20px;padding-left:2px;display:flex;align-items:center;gap:6px;}
-.cert-section-label::before{content:'';display:block;width:3px;height:14px;border-radius:2px;background:#0f766e;flex-shrink:0;}
+.cert-section-label{font-size:10px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;color:#087f4d;margin-bottom:12px;margin-top:20px;padding-left:2px;display:flex;align-items:center;gap:6px;}
+.cert-section-label::before{content:'';display:block;width:3px;height:14px;border-radius:2px;background:#087f4d;flex-shrink:0;}
 
 /* ── CARTÃO DE VISITA / COMPARTILHAR ── */
 .card-share-row{display:flex;gap:8px;padding:10px 14px 13px;border-top:1px solid var(--border);margin-top:2px}
 .share-btn,.vcard-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 10px;border-radius:7px;border:none;font-family:var(--ff);font-size:11.5px;font-weight:700;cursor:pointer;transition:all .15s}
 .share-btn{background:var(--blue);color:#fff}
-.share-btn:hover{background:#1347c5}
+.share-btn:hover{background:#0067C0}
 .share-btn.copied{background:var(--green)}
 .vcard-btn{background:var(--surface2);color:var(--text2);border:1px solid var(--border)}
 .vcard-btn:hover{background:var(--bg)}
@@ -494,9 +501,9 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 /* ═══ PASSOS E CASOS (Reclamação) ═══ */
 .passo-titulo{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--navy);margin:26px 0 12px}
 .passo-num{width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.caso-a{--caso:#b45309}
-.caso-b{--caso:#6d28d9}
-.caso-c{--caso:#c0392b}
+.caso-a{--caso:#c75b00}
+.caso-b{--caso:#0057D9}
+.caso-c{--caso:#c62828}
 .resumo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:24px}
 .resumo-card{background:var(--surface);border:1px solid var(--border);border-top:5px solid var(--caso);border-radius:var(--r);padding:14px 16px;cursor:pointer;box-shadow:var(--sh);transition:transform .15s,box-shadow .15s}
 .resumo-card:hover{transform:translateY(-2px);box-shadow:var(--sh2)}
@@ -526,13 +533,166 @@ html,body{min-height:100%;font-family:var(--ff);background:var(--bg);color:var(-
 .degrau-n{width:28px;height:28px;border-radius:50%;background:var(--indigo);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .degrau-t{font-size:13px;color:var(--text2);line-height:1.5}
 .degrau-t strong{color:var(--text)}
-.regra-ouro{background:var(--indigo-bg);border:1px solid #c7d2fe;border-radius:9px;padding:11px 14px;font-size:12.5px;color:#312e81;margin-top:10px;line-height:1.6}
+.regra-ouro{background:var(--indigo-bg);border:1px solid #c7d2fe;border-radius:9px;padding:11px 14px;font-size:12.5px;color:#0B1F4A;margin-top:10px;line-height:1.6}
 mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-weight:700}
 .falta-campos{margin-top:10px;font-size:11.5px;font-weight:700;color:var(--amber);background:var(--amber-bg);border:1px solid #fcd34d;border-radius:7px;padding:6px 10px}
 .falta-ok{margin-top:10px;font-size:11.5px;font-weight:700;color:var(--green);background:var(--green-bg);border-radius:7px;padding:6px 10px}
+
+/* ═════════ PREMIUM FELIPE — layout, hero e privacidade ═════════ */
+:root{--microsoft:#0067C0;--pastel-blue:#eaf2ff;--pastel-green:#e8f7ef;--pastel-orange:#fff1e5;--pastel-red:#fff0f0;--shadow-premium:0 18px 45px rgba(11,31,74,.12)}
+html{scroll-behavior:smooth}
+body{background:#fff}
+.premium-hero{position:relative;overflow:hidden;border-radius:24px;padding:30px;margin:0 0 18px;color:#fff;background:radial-gradient(circle at 88% 12%,rgba(255,255,255,.22),transparent 28%),linear-gradient(125deg,#0B1F4A 0%,#0057D9 62%,#0067C0 100%);box-shadow:var(--shadow-premium)}
+.premium-hero::after{content:"";position:absolute;right:-70px;bottom:-110px;width:280px;height:280px;border:38px solid rgba(255,255,255,.10);border-radius:50%}
+.premium-eyebrow{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#bfdbfe;margin-bottom:8px}
+.premium-hero h1{font-size:clamp(28px,4vw,42px);line-height:1.08;letter-spacing:-.035em;max-width:720px;position:relative;z-index:1}
+.premium-hero p{margin-top:12px;max-width:760px;color:#e0ecff;font-size:15px;position:relative;z-index:1}
+.premium-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative;z-index:1}
+.premium-chip{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(255,255,255,.12);font-size:12px;font-weight:700}
+.premium-chip svg,.premium-action svg,.quick-icon svg,.nav-tab .ti svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.premium-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;position:relative;z-index:1}
+.premium-action{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:11px;padding:11px 15px;background:#fff;color:#0B1F4A;font-weight:800;cursor:pointer;box-shadow:0 8px 22px rgba(11,31,74,.18)}
+.premium-action.secondary{background:rgba(255,255,255,.13);color:#fff;border:1px solid rgba(255,255,255,.35);box-shadow:none}
+.premium-action:hover{transform:translateY(-1px)}
+.quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 28px}
+.quick-card{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid var(--border);border-radius:17px;padding:16px;background:#fff;color:var(--text);cursor:pointer;box-shadow:var(--sh);transition:transform .15s,box-shadow .15s}
+.quick-card:hover{transform:translateY(-2px);box-shadow:var(--sh2)}
+.quick-card.blue{background:var(--pastel-blue)}.quick-card.green{background:var(--pastel-green)}.quick-card.orange{background:var(--pastel-orange)}.quick-card.red{background:var(--pastel-red)}
+.quick-icon{width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:#fff;color:#0057D9;box-shadow:0 5px 16px rgba(11,31,74,.08)}
+.quick-icon svg{width:21px;height:21px}
+.quick-card strong{display:block;font-size:14px;line-height:1.25}.quick-card small{display:block;color:var(--text2);font-size:12px;margin-top:3px;line-height:1.35}
+.security-note{display:flex;gap:11px;align-items:flex-start;margin:0 0 16px;padding:14px 16px;border:1px solid #fed7aa;border-left:5px solid #ea7a00;border-radius:13px;background:#fff8f1;color:#713f12;font-size:13px;line-height:1.55}
+.security-note svg{width:20px;height:20px;flex:0 0 auto;fill:none;stroke:#c75b00;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+.lock-button{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;border-radius:9px;padding:8px 11px;font-weight:750;cursor:pointer}
+.lock-button svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#privacy-lock{position:fixed;inset:0;z-index:1200;display:none;align-items:center;justify-content:center;padding:22px;background:linear-gradient(140deg,#071633,#0B1F4A 55%,#0057D9);color:#fff}
+#privacy-lock.open{display:flex}
+.lock-card{width:min(520px,100%);text-align:center;padding:38px 30px;border:1px solid rgba(255,255,255,.22);border-radius:24px;background:rgba(255,255,255,.09);box-shadow:0 28px 80px rgba(0,0,0,.28)}
+.lock-mark{width:68px;height:68px;margin:0 auto 18px;border-radius:20px;display:flex;align-items:center;justify-content:center;background:#fff;color:#0057D9}
+.lock-mark svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lock-card h2{font-size:28px;letter-spacing:-.025em}.lock-card p{color:#dbeafe;margin:12px 0 22px;line-height:1.65}
+.lock-card button{border:0;border-radius:11px;padding:12px 19px;background:#fff;color:#0B1F4A;font-weight:850;cursor:pointer}
+body.privacy-locked{overflow:hidden}
+body.searching .premium-hero,body.searching .quick-grid{display:none}
+.msg-card,.info-block,.sector-card,.forum-card,.endereco-card,.caso-bloco{border-radius:16px}
+.msg-card-title,.sec-title{letter-spacing:-.015em}
+#global-search-wrap{position:sticky;top:0;z-index:160;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);padding:15px 28px}
+.gs-inner{max-width:920px}.gs-inner .sw{flex:1}.gs-inner .sw input{padding-top:12px;padding-bottom:12px;border-radius:12px;background:#fff}
+@media(min-width:861px){
+  body{padding-left:254px}
+  #topbar{position:fixed;inset:0 auto 0 0;width:254px;height:100dvh;flex-direction:column;align-items:stretch;justify-content:flex-start;padding:24px 18px 18px;background:linear-gradient(180deg,#0B1F4A 0%,#0a2a63 58%,#0057D9 135%);box-shadow:12px 0 35px rgba(11,31,74,.14)}
+  .tb-logo{align-items:flex-start}.tb-logo-icon{width:42px;height:42px;border-radius:13px;background:#fff;color:#0057D9}.tb-logo-icon svg{stroke:#0057D9;width:21px;height:21px}
+  .tb-name{font-size:16px;line-height:1.25}.tb-sub{font-size:11.5px;line-height:1.45;color:#c7dcff}
+  .tb-div{display:none}.tb-badge{align-self:flex-start;margin-top:16px}
+  .tb-r{margin:auto 0 0;display:grid;gap:9px}.tb-time{text-align:center;color:#dbeafe}.lock-button{justify-content:center}
+  #nav{position:fixed;left:0;top:166px;bottom:112px;width:254px;z-index:210;flex-direction:column;align-items:stretch;gap:3px;overflow-y:auto;overflow-x:hidden;padding:8px 13px;background:transparent;border:0;box-shadow:none;scrollbar-width:thin}
+  .nav-tab{padding:10px 11px;border:0;border-radius:10px;color:#dbeafe;font-size:13px;line-height:1.25}
+  .nav-tab:hover{background:rgba(255,255,255,.11);color:#fff}
+  .nav-tab.active,.nav-tab.tab-adv.active,.nav-tab.tab-cert.active{background:#fff;color:#0B1F4A;border:0;box-shadow:0 7px 20px rgba(0,0,0,.14)}
+  .nav-tab.tab-adv,.nav-tab.tab-cert{color:#dbeafe}.nav-tab .ti{display:flex}
+  #main{max-width:1320px;padding:26px 30px 64px}
+  #footer{padding:16px 30px}
+}
+@media(max-width:860px){
+  body{padding-left:0;background:#fff}
+  #topbar{position:sticky;top:0;height:60px;min-height:60px;padding:10px 14px;background:linear-gradient(120deg,#0B1F4A,#0057D9)}
+  .tb-sub,.tb-div,.tb-badge,.tb-time{display:none}.tb-name{font-size:14px}.tb-r{margin-left:auto}.lock-button{padding:8px 10px}
+  #nav{position:sticky;top:60px;z-index:155;padding:7px 9px;background:rgba(255,255,255,.96);backdrop-filter:blur(10px)}
+  .nav-tab{padding:9px 11px;border-radius:999px;border:1px solid transparent}.nav-tab.active{border-color:var(--blue-mid)}
+  #global-search-wrap{top:113px;padding:10px 14px}.gs-inner{gap:7px}
+  #main{padding:16px 14px 54px}.premium-hero{padding:23px 20px;border-radius:20px}.premium-hero h1{font-size:29px}
+  .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.quick-card{padding:13px;align-items:flex-start}.quick-icon{width:37px;height:37px}
+  .premium-actions{display:grid;grid-template-columns:1fr}.premium-action{justify-content:center}
+}
+@media(max-width:430px){.quick-grid{grid-template-columns:1fr}.lock-button span{display:none}.premium-chip{font-size:11.5px}}
+@media print{
+  #topbar,#nav,#global-search-wrap,#footer,#toast,#modal-overlay,#privacy-lock,.premium-actions,.quick-grid,.btn,.btn-limpar,.card-share-row,.forum-copy-btn,.end-copy-phone,.copy-btn{display:none!important}
+  body{padding:0!important;background:#fff!important;color:#000!important}
+  #main{max-width:none;padding:0}.premium-hero{background:#fff!important;color:#000!important;box-shadow:none;border:1px solid #999;padding:18px}.premium-hero p,.premium-eyebrow{color:#222!important}.premium-chip{border-color:#999;color:#000;background:#fff}
+  #tab-advogado .case-form-block,#tab-advogado .security-note{display:none!important}
+  .msg-card,.info-block,.caso-bloco{box-shadow:none;break-inside:avoid}
+}
+
+
+/* Sofisticado: subseção + acolhimento */
+body{background:linear-gradient(180deg,#fff 0,#f7faff 420px,#fff 900px)}
+.premium-hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);padding:0;min-height:330px;border:1px solid rgba(255,255,255,.35);border-radius:28px;background:linear-gradient(125deg,#071633 0%,#0B1F4A 48%,#0057D9 100%)}
+.premium-hero::after{display:none}
+.premium-hero-copy{padding:38px 40px;position:relative;z-index:2}
+.premium-hero-copy::before{content:"";display:block;width:54px;height:3px;border-radius:99px;background:#e30613;margin-bottom:20px}
+.premium-hero h1{font-size:clamp(30px,3.4vw,44px);font-weight:850}
+.premium-hero p{font-size:15.5px;line-height:1.7;color:#dbeafe}
+.premium-photo{position:relative;min-height:330px;overflow:hidden}
+.premium-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
+.premium-photo::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0B1F4A 0%,rgba(11,31,74,.18) 24%,transparent 48%),linear-gradient(0deg,rgba(7,22,51,.34),transparent 42%)}
+.premium-photo figcaption{position:absolute;z-index:2;right:18px;bottom:16px;padding:8px 12px;border-radius:999px;background:rgba(7,22,51,.72);backdrop-filter:blur(8px);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.quick-grid{gap:14px}.quick-card{border-radius:20px;padding:18px;background:rgba(255,255,255,.88);box-shadow:0 10px 30px rgba(11,31,74,.07)}
+.quick-card:hover{border-color:#b9cfea;box-shadow:0 16px 36px rgba(11,31,74,.11)}
+.msg-card{border-radius:20px;box-shadow:0 8px 28px rgba(11,31,74,.06)}
+.msg-card-hd{padding:16px 18px 13px}.msg-card-body{padding:16px 18px}.msg-text{font-size:13.5px;line-height:1.72;color:#33465f}
+.sec-title{font-size:21px}.sec-desc{font-size:13.5px}
+.nav-tab .ti{font-size:0;width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.45;flex:0 0 auto}
+.nav-tab.active .ti{opacity:1;background:#e30613}
+@media(max-width:980px){.premium-hero{grid-template-columns:1fr}.premium-photo{min-height:250px;order:-1}.premium-photo::before{background:linear-gradient(0deg,#0B1F4A 0%,transparent 42%)}.premium-hero-copy{padding:28px 24px 30px}}
+@media(max-width:860px){.premium-hero{padding:0}.premium-hero h1{font-size:31px}.premium-photo{min-height:220px}}
+@media print{.premium-hero{display:block}.premium-photo{display:none}.premium-hero-copy{padding:18px}}
+
+
+/* Fácil para Felipe: caminhos claros, elegante, sem infantilizar */
+body{font-size:16px;background:#fff}
+#global-search-wrap{padding-top:14px;padding-bottom:14px}
+.gs-inner{max-width:980px;margin:0 auto}
+.gs-inner .sw{max-width:none!important}
+.gs-inner .sw input{min-height:58px;padding:15px 18px 15px 50px!important;border:2px solid #b9cfea;border-radius:16px;font-size:17px;box-shadow:0 10px 28px rgba(11,31,74,.08)}
+.gs-inner .sw input::placeholder{color:#52657d}
+#gs-clear{min-height:48px;padding:10px 16px!important;border-radius:12px!important;font-size:14px!important;font-weight:800!important}
+.premium-hero{min-height:300px;margin-bottom:16px}
+.premium-hero-copy{padding:34px 38px}
+.premium-hero p{font-size:17px;line-height:1.55}
+.home-question{font-size:20px;font-weight:850;color:var(--navy);margin:4px 0 12px;letter-spacing:-.02em}
+.quick-grid{gap:14px;margin-bottom:30px}
+.quick-card{min-height:112px;padding:20px;align-items:center;border-radius:22px}
+.quick-card strong{font-size:18px;line-height:1.2}
+.quick-card small{font-size:14px;line-height:1.45;margin-top:5px}
+.quick-icon{width:54px;height:54px;border-radius:16px}
+.quick-icon svg{width:27px;height:27px}
+.nav-tab{min-height:46px;font-size:14px;font-weight:750}
+#back-home{position:fixed;right:18px;bottom:18px;z-index:300;display:none;align-items:center;gap:8px;min-height:54px;padding:13px 19px;border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:850;font-size:15px;cursor:pointer;box-shadow:0 16px 38px rgba(11,31,74,.28)}
+#back-home:hover{background:#0057D9}
+body:not(.on-home) #back-home{display:inline-flex}
+body.searching #back-home{display:none}
+.sec-title{font-size:24px}.sec-desc{font-size:15px;line-height:1.6}
+.msg-text{font-size:14.5px;line-height:1.75}
+.msg-card-title{font-size:15px}
+.btn{min-height:50px;padding:12px 18px!important;border-radius:12px!important;font-size:14.5px!important;font-weight:850!important}
+.btn-copy{background:#0057D9!important;color:#fff!important}
+.btn-copy:hover{background:#0067C0!important}
+.btn-copy-adv{background:#0B1F4A!important;color:#fff!important}
+.forum-copy-btn,.end-copy-phone,.btn-jump,.btn-limpar{min-height:46px;padding:10px 16px!important;border-radius:11px!important;font-size:13.5px!important;font-weight:850!important}
+.copy-btn{width:42px;height:42px;opacity:.75}
+.passo-titulo{font-size:18px}.passo-num{width:36px;height:36px;font-size:16px}
+.campo label{font-size:14px}.campo input,.campo select{min-height:52px;font-size:16px;border-radius:12px;padding:12px 14px}
+@media(max-width:860px){
+  #main{padding:14px 12px 86px}
+  .premium-hero{min-height:0;border-radius:22px}
+  .premium-photo{min-height:190px}
+  .premium-hero-copy{padding:24px 20px 26px}
+  .premium-hero h1{font-size:30px}
+  .premium-hero p{font-size:16px}
+  .premium-meta{gap:6px}.premium-chip{font-size:12px;padding:7px 10px}
+  .home-question{font-size:19px}
+  .quick-grid{grid-template-columns:1fr;gap:10px}
+  .quick-card{min-height:92px;padding:16px}
+  .quick-icon{width:50px;height:50px}
+  #nav{padding:7px 8px}.nav-tab{min-height:44px;padding:10px 13px}
+  #back-home{right:12px;bottom:12px;min-height:52px}
+  .msg-grid{grid-template-columns:1fr!important}
+}
+@media print{#back-home,.home-question{display:none!important}}
+
 </style>
 </head>
-<body>
+<body class="on-home">
 
 <div id="topbar">
   <div class="tb-logo">
@@ -540,49 +700,74 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
       <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
     </div>
     <div>
-      <div class="tb-name">OAB SP — Assistência Judiciária</div>
-      <div class="tb-sub">Subseção Santana de Parnaíba</div>
+      <div class="tb-name">Painel Felipe Atendimento</div>
+      <div class="tb-sub">OAB SP — Assistência Judiciária · Santana de Parnaíba</div>
     </div>
   </div>
   <div class="tb-div"></div>
-  <div class="tb-badge">Painel de Atendimento</div>
+  <div class="tb-badge">Atendimento</div>
   <div class="tb-r">
+    <button type="button" class="lock-button" onclick="bloquearPrivacidade()" aria-label="Bloquear tela por privacidade"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Bloquear tela</span></button>
     <div class="tb-time" id="clock">--:--:--</div>
   </div>
 </div>
 
 <div id="nav">
-  <div class="nav-tab active" onclick="switchTab('mensagens')" data-tab="mensagens"><span class="ti">💬</span> Mensagens</div>
-  <div class="nav-tab" onclick="switchTab('reclamacao')" data-tab="reclamacao"><span class="ti">⚖️</span> Reclamação de Advogado</div>
-  <div class="nav-tab" onclick="switchTab('oficios')" data-tab="oficios"><span class="ti">📄</span> Controle de Ofícios</div>
-  <div class="nav-tab" onclick="switchTab('secretaria')" data-tab="secretaria"><span class="ti">📲</span> Encaminhamento</div>
-  <div class="nav-tab" onclick="switchTab('bravo')" data-tab="bravo"><span class="ti">🛡️</span> Assistido Exaltado</div>
+  <div class="nav-tab active" onclick="switchTab('mensagens')" data-tab="mensagens"><span class="ti">💬</span> Início</div>
+  <div class="nav-tab" onclick="switchTab('reclamacao')" data-tab="reclamacao"><span class="ti">⚖️</span> Reclamação</div>
+  <div class="nav-tab" onclick="switchTab('oficios')" data-tab="oficios"><span class="ti">📄</span> Ofícios</div>
+  <div class="nav-tab" onclick="switchTab('secretaria')" data-tab="secretaria"><span class="ti">📲</span> Secretaria</div>
+  <div class="nav-tab" onclick="switchTab('bravo')" data-tab="bravo"><span class="ti">🛡️</span> Pessoa exaltada</div>
   <div class="nav-tab" onclick="switchTab('agendamento')" data-tab="agendamento"><span class="ti">🗓️</span> Agendamento</div>
-  <div class="nav-tab" onclick="switchTab('cic')" data-tab="cic"><span class="ti">🏛️</span> CIC Pirapora</div>
-  <div class="nav-tab tab-adv" onclick="switchTab('advogado')" data-tab="advogado"><span class="ti">📨</span> Contato com Advogado</div>
-  <div class="nav-tab tab-cert" onclick="switchTab('certdigital')" data-tab="certdigital"><span class="ti">🔐</span> Certificado Digital</div>
+  <div class="nav-tab" onclick="switchTab('cic')" data-tab="cic"><span class="ti">🏛️</span> Pirapora</div>
+  <div class="nav-tab tab-adv" onclick="switchTab('advogado')" data-tab="advogado"><span class="ti">📨</span> Advogado</div>
+  <div class="nav-tab tab-cert" onclick="switchTab('certdigital')" data-tab="certdigital"><span class="ti">🔐</span> Certificado</div>
   <div class="nav-tab" onclick="switchTab('ramais')" data-tab="ramais"><span class="ti">📞</span> Ramais</div>
-  <div class="nav-tab" onclick="switchTab('forum')" data-tab="forum"><span class="ti">🏛️</span> Telefones do Fórum</div>
-  <div class="nav-tab" onclick="switchTab('enderecos')" data-tab="enderecos"><span class="ti">📍</span> Endereços Úteis</div>
+  <div class="nav-tab" onclick="switchTab('forum')" data-tab="forum"><span class="ti">🏛️</span> Fórum</div>
+  <div class="nav-tab" onclick="switchTab('enderecos')" data-tab="enderecos"><span class="ti">📍</span> Endereços</div>
 </div>
 
 <div id="global-search-wrap">
   <div class="gs-inner">
     <div class="sw" style="width:100%;max-width:420px">
       <svg class="si" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-      <input type="text" id="gs-input" placeholder="Buscar mensagem em todas as abas..." oninput="buscaGlobal(this.value)" autocomplete="off">
+      <label class="sr-only" for="gs-input">O que você precisa?</label><input type="search" id="gs-input" placeholder="O que você precisa? Ex.: documentos, advogado sumiu, telefone..." aria-label="O que você precisa?" oninput="buscaGlobal(this.value)" autocomplete="off">
     </div>
-    <span id="gs-count"></span>
-    <button id="gs-clear" onclick="limparBusca()" style="display:none;background:var(--surface2);border:1px solid var(--border);border-radius:7px;padding:6px 12px;font-size:12px;font-weight:600;color:var(--text2);cursor:pointer;font-family:var(--ff);">✕ Limpar</button>
+    <span id="gs-count" role="status" aria-live="polite"></span>
+    <button type="button" id="gs-clear" onclick="limparBusca()" style="display:none;background:var(--surface2);border:1px solid var(--border);border-radius:7px;padding:6px 12px;font-size:12px;font-weight:600;color:var(--text2);cursor:pointer;font-family:var(--ff);">✕ Limpar</button>
   </div>
 </div>
 
+<button type="button" id="back-home" onclick="voltarInicio()" aria-label="Voltar ao início">← Início</button>
 <div id="main">
 
   <!-- MENSAGENS -->
   <div class="tab-panel active" id="tab-mensagens">
-    <div class="sec-title">Mensagens de Atendimento</div>
-    <div class="sec-desc">Copie e envie as mensagens conforme o tipo de atendimento ao assistido.</div>
+    <section class="premium-hero" aria-labelledby="premium-title">
+      <div class="premium-hero-copy">
+        <div class="premium-eyebrow">OAB SP · 247ª Subseção · Assistência Judiciária</div>
+        <h1 id="premium-title">Painel Felipe Atendimento</h1>
+        <p>Escolha uma opção abaixo ou busque pelo que a pessoa precisa. Confira antes de enviar.</p>
+        <div class="premium-meta" aria-label="Horários e proteção">
+          <span class="premium-chip">Santana: seg a sex, 9h às 18h</span>
+          <span class="premium-chip">Pirapora: sexta, 9h às 12h</span>
+          <span class="premium-chip">CPF e caso não são gravados</span>
+        </div>
+      </div>
+      <figure class="premium-photo">
+        <img src="data:image/webp;base64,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" alt="Fachada da OAB Santana de Parnaíba" width="920" height="726">
+        <figcaption>OAB Santana de Parnaíba</figcaption>
+      </figure>
+    </section>
+    <div class="home-question">O que você vai fazer agora?</div>
+    <nav class="quick-grid" aria-label="Escolha o que você vai fazer">
+      <button type="button" class="quick-card blue" onclick="document.getElementById('atender-pessoa').scrollIntoView({behavior:'smooth',block:'start'})"><span class="quick-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg></span><span><strong>Atender pessoa</strong><small>Mensagens prontas para copiar</small></span></button>
+      <button type="button" class="quick-card orange" onclick="switchTab('reclamacao')"><span class="quick-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 6h6L7 7zm10 0-3 6h6l-3-6zM8 21h8"/></svg></span><span><strong>Reclamação advogado</strong><small>Siga os passos 1, 2 e 3</small></span></button>
+      <button type="button" class="quick-card green" onclick="switchTab('advogado')"><span class="quick-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><strong>Falar advogado</strong><small>Preencher, escolher e copiar</small></span></button>
+      <button type="button" class="quick-card red" onclick="switchTab('forum')"><span class="quick-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-3 2a13 13 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><strong>Telefones/endereços</strong><small>Fórum, ramais e locais</small></span></button>
+    </nav>
+    <div class="sec-title" id="atender-pessoa">Atender pessoa</div>
+    <div class="sec-desc">Mensagens de Atendimento: escolha a situação, confira e copie e envie as mensagens conforme o tipo de atendimento ao assistido.</div>
     <div class="msg-grid" id="msg-grid"></div>
   </div>
 
@@ -634,7 +819,7 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
       </div>
       <div class="oficio-steps">
         <div class="oficio-step"><div class="step-num">1</div><div class="step-txt">Explique que a nomeação foi <strong>recusada</strong> e que o caso precisa de <strong>nova triagem</strong>.</div></div>
-        <div class="oficio-step"><div class="step-num">2</div><div class="step-txt">Peça que o assistido venha <strong>presencialmente</strong> (segunda a sexta, 09h às 12h) com os documentos pessoais.</div></div>
+        <div class="oficio-step"><div class="step-num">2</div><div class="step-txt">Peça que o assistido venha <strong>presencialmente</strong> (segunda a sexta, 09h às 18h) com os documentos pessoais.</div></div>
         <div class="oficio-step"><div class="step-num">3</div><div class="step-txt">Envie a mensagem abaixo.</div></div>
       </div>
       <div class="caso-sub">Mensagem para enviar</div>
@@ -716,18 +901,8 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
     <div class="sec-desc">Acesso ao sistema de agendamento da Subseção Santana de Parnaíba.</div>
     <div class="info-block">
       <div class="info-block-title"><span>🗓️</span> Acesso ao Sistema</div>
-      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Painel Admin:</strong><br><a href="https://agendamentooab.com.br/staparnaiba/agendamento/area-admin" target="_blank" style="color:var(--blue);text-decoration:none;font-weight:600;word-break:break-all;">agendamentooab.com.br/staparnaiba/agendamento/area-admin</a></div></div>
-      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Login:</strong> santana.parnaiba@oabsp.org.br</div></div>
-      <div class="info-item"><div class="info-dot"></div>
-        <div class="info-text" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-          <span><strong>Senha:</strong> 
-            <input id="senha-input" type="password" placeholder="Digite a senha aqui" 
-              style="border:1.5px solid var(--border);border-radius:7px;padding:5px 10px;font-family:var(--mono);font-size:13px;color:var(--text);background:var(--surface2);outline:none;width:180px;transition:border-color .15s;"
-              onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='var(--border)'">
-          </span>
-          <button onclick="toggleSenha()" id="senha-btn" style="background:var(--blue-light);color:var(--blue);border:none;border-radius:6px;padding:4px 12px;font-size:12px;font-weight:600;cursor:pointer;font-family:var(--ff);">👁 Mostrar</button>
-        </div>
-      </div>
+      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Painel Admin:</strong><br><a href="https://agendamentooab.com.br/staparnaiba/agendamento/area-admin" target="_blank" rel="noopener noreferrer" style="color:var(--blue);text-decoration:none;font-weight:600;word-break:break-all;">agendamentooab.com.br/staparnaiba/agendamento/area-admin</a></div></div>
+      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Credenciais:</strong> não ficam gravadas neste painel. Use seu acesso autorizado e um gerenciador de senhas; não compartilhe login ou senha.</div></div>
     </div>
     <div class="msg-grid" style="margin-top:4px">
       <div class="msg-card">
@@ -738,7 +913,7 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
         </div>
         <div class="msg-card-body"><div class="msg-text">Clique abaixo para abrir o painel administrativo de agendamento em uma nova aba.</div></div>
         <div class="msg-card-ft">
-          <a href="https://agendamentooab.com.br/staparnaiba/agendamento/area-admin" target="_blank" style="display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:7px;background:var(--blue);color:#fff;text-decoration:none;font-size:12px;font-weight:600;font-family:var(--ff);">🔗 Abrir Painel Administrativo</a>
+          <a href="https://agendamentooab.com.br/staparnaiba/agendamento/area-admin" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:7px;background:var(--blue);color:#fff;text-decoration:none;font-size:12px;font-weight:600;font-family:var(--ff);">🔗 Abrir Painel Administrativo</a>
         </div>
       </div>
     </div>
@@ -759,7 +934,7 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
       <div class="info-block-title"><span>🏛️</span> Dados do CIC — Pirapora do Bom Jesus</div>
       <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Endereço:</strong> R. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000</div></div>
       <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Dia:</strong> somente às sextas-feiras</div></div>
-      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Horário:</strong> das 09h às 12h, com distribuição de até 30 senhas por dia, no local.</div></div>
+      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Horário:</strong> sextas-feiras, das 09h às 12h.</div></div>
       <div class="info-item"><div class="info-dot"></div><div class="info-text">O atendimento não será realizado sem a documentação completa listada abaixo.</div></div>
     </div>
     <div class="info-block">
@@ -780,11 +955,12 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
     <div class="sec-desc">Mensagens da Subseção para o advogado nomeado. Siga os 3 passos: preencher, escolher, copiar.</div>
 
     <div class="passo-titulo" style="margin-top:4px"><span class="passo-num" style="background:var(--indigo)">1</span> Preencha os dados do caso</div>
-    <div class="info-block">
+    <div class="security-note" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M12 8v5M12 16h.01"/></svg><div><strong>Dados sigilosos:</strong> não digite CPF, senha ou documento aqui. Os campos abaixo ficam só nesta tela, não são salvos no aparelho e são apagados ao limpar ou bloquear. Confira a mensagem antes de enviar.</div></div>
+    <div class="info-block case-form-block">
       <div class="form-grid">
-        <div class="campo"><label for="f-adv">Nome do advogado</label><input id="f-adv" type="text" placeholder="Ex.: Maria da Silva" oninput="atualizarAdv()" autocomplete="off"></div>
-        <div class="campo"><label for="f-assistido">Nome do assistido</label><input id="f-assistido" type="text" placeholder="Ex.: João Souza" oninput="atualizarAdv()" autocomplete="off"></div>
-        <div class="campo"><label for="f-processo">Número do processo</label><input id="f-processo" type="text" placeholder="Ex.: 0000000-00.2026.8.26.0000" oninput="atualizarAdv()" autocomplete="off"></div>
+        <div class="campo"><label for="f-adv">Nome do advogado</label><input id="f-adv" type="text" maxlength="120" placeholder="Ex.: Maria da Silva" oninput="atualizarAdv()" autocomplete="off"></div>
+        <div class="campo"><label for="f-assistido">Nome do assistido</label><input id="f-assistido" type="text" maxlength="120" placeholder="Ex.: João Souza" oninput="atualizarAdv()" autocomplete="off"></div>
+        <div class="campo"><label for="f-processo">Número do processo</label><input id="f-processo" type="text" maxlength="40" inputmode="numeric" placeholder="Ex.: 0000000-00.2026.8.26.0000" oninput="atualizarAdv()" autocomplete="off"></div>
       </div>
       <div class="form-sub">Só se tiver audiência ou prazo (Abordagem 3)</div>
       <div class="form-grid">
@@ -795,10 +971,10 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
       </div>
       <div class="form-sub">Só para a Notificação formal (Abordagem 5)</div>
       <div class="form-grid">
-        <div class="campo"><label for="f-relato">Quando o assistido fez o relato?</label><input id="f-relato" type="text" placeholder="Ex.: 15/10/2026 ou setembro e outubro" oninput="atualizarAdv()" autocomplete="off"></div>
-        <div class="campo"><label for="f-dias">Prazo para o advogado responder</label><input id="f-dias" type="number" min="1" placeholder="Ex.: 5" oninput="atualizarAdv()"><small>Em dias úteis</small></div>
+        <div class="campo"><label for="f-relato">Quando o assistido fez o relato?</label><input id="f-relato" type="text" maxlength="120" placeholder="Ex.: 15/10/2026 ou setembro e outubro" oninput="atualizarAdv()" autocomplete="off"></div>
+        <div class="campo"><label for="f-dias">Prazo para o advogado responder</label><input id="f-dias" type="number" min="1" max="365" inputmode="numeric" placeholder="Ex.: 5" oninput="atualizarAdv()"><small>Em dias úteis</small></div>
       </div>
-      <button class="btn-limpar" onclick="limparCampos()">🧹 Limpar campos (novo caso)</button>
+      <p class="form-sub">Os dados do caso ficam só nesta tela, não são gravados no aparelho. Limpe ao terminar.</p><button type="button" class="btn-limpar" onclick="limparCasoSeguro()">Limpar caso agora</button> <button type="button" class="btn-limpar" onclick="bloquearPrivacidade()">Bloquear tela e limpar caso</button>
     </div>
 
     <div class="passo-titulo"><span class="passo-num" style="background:var(--indigo)">2</span> Escolha a abordagem</div>
@@ -853,8 +1029,9 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
 
   <!-- TELEFONES DO FÓRUM -->
   <div class="tab-panel" id="tab-forum">
-    <div class="sec-title">Telefones do Fórum da Comarca</div>
-    <div class="sec-desc">Ramais do Fórum de Santana de Parnaíba. Todos os números com prefixo (11) 4322.</div>
+    <div class="sec-title">Telefones e endereços</div>
+    <div class="sec-desc">Telefones do Fórum da Comarca — ramais do Fórum de Santana de Parnaíba, todos os números com prefixo (11) 4322. Precisa de um endereço? Toque no botão abaixo.</div>
+    <p style="margin:0 0 18px"><button type="button" class="btn btn-copy" onclick="switchTab('enderecos')">Ver endereços</button> <button type="button" class="btn btn-expand" onclick="switchTab('ramais')">Ramais OAB</button></p>
     <div class="info-block" style="margin-bottom:20px">
       <div class="info-block-title"><span>🏛️</span> Dados do Fórum</div>
       <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Endereço:</strong> R. Prof. Eugênio Teani, 215 — Jardim Prof. Benoa, Santana de Parnaíba/SP</div></div>
@@ -909,8 +1086,17 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
 </div>
 
 <div id="footer">
-  <div class="footer-left">🏛️ <strong>OAB SP — 247ª Subseção Santana de Parnaíba</strong> &nbsp;·&nbsp; Painel de Atendimento Interno &nbsp;·&nbsp; Última atualização: <strong>outubro / 2026</strong></div>
-  <div class="footer-right">v3.1 · uso restrito à equipe</div>
+  <div class="footer-left">🏛️ <strong>OAB SP — 247ª Subseção Santana de Parnaíba</strong> &nbsp;·&nbsp; Painel Felipe Atendimento &nbsp;·&nbsp; Última atualização: <strong>dezembro / 2026</strong></div>
+  <div class="footer-right">v3.3 Premium · uso restrito à equipe</div>
+</div>
+
+<div id="privacy-lock" role="dialog" aria-modal="true" aria-labelledby="privacy-lock-title" aria-hidden="true">
+  <div class="lock-card">
+    <div class="lock-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+    <h2 id="privacy-lock-title">Painel bloqueado</h2>
+    <p>Os dados do caso foram apagados desta tela. Isto é uma cortina de privacidade, não um login: quem tiver acesso ao aparelho ainda pode voltar ao painel.</p>
+    <button type="button" id="privacy-unlock" onclick="desbloquearPrivacidade()">Voltar ao painel</button>
+  </div>
 </div>
 
 <div id="toast">
@@ -921,58 +1107,381 @@ mark.ph{background:#fef3c7;color:#92400e;border-radius:4px;padding:0 3px;font-we
 <script>
 var MSGS = {
   mensagens: [
-    {id:'bv1',icon:'👋',color:'c-blue',tag:'Primeiro Contato',tagColor:'tag-blue',title:'Boas-vindas — Primeiro Contato',text:`Olá, seja bem-vindo à OAB SP — Assistência Judiciária Gratuita, Subseção Santana de Parnaíba.\n\nPara que possamos orientá-lo da melhor forma, pode nos contar sobre o que você precisa de ajuda?`},
-    {id:'inf1',icon:'📋',color:'c-green',tag:'Informativo',tagColor:'tag-green',title:'Informativo Completo — Documentos',text:`OAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\n\nO atendimento presencial ocorre de segunda a sexta-feira, das 09h às 12h, com distribuição de até 30 senhas por dia, no local.\n\nPara ser atendido, é necessário apresentar os seguintes documentos:\n\nRG original e CPF\nComprovante de residência atualizado (água, luz, gás, telefone ou aluguel)\nComprovante de renda de todos os membros da família — para trabalhador registrado: os 3 últimos holerites; para não registrado: carteira de trabalho, extrato bancário dos últimos 3 meses, declaração do empregador ou carta de próprio punho reconhecida em cartório\nComprovante de patrimônio, se houver (certidão de valor venal, IPTU, veículos, extrato de poupança)\nEm casos de alimentos: documento da criança e endereço da parte contrária\nEm casos de divórcio: certidão de casamento atualizada\n\nDocumentos complementares poderão ser solicitados conforme a necessidade do caso. O atendimento não será realizado sem a documentação listada acima.\n\nAv. Tenente Marques, 5297 — Jardim do Luar (Fazendinha), Santana de Parnaíba/SP — dentro do Poupatempo\nTelefone: (11) 4154-5191`},
-    {id:'audio1',icon:'🔇',color:'c-amber',tag:'Áudio',tagColor:'tag-amber',title:'Não Recebemos Áudio',text:`Olá, tudo bem?\n\nPor este canal não recebemos mensagens de áudio. Por favor, envie sua dúvida ou solicitação por escrito — pode ser texto, imagem ou documento — e faremos o possível para orientá-lo com agilidade.\n\nObrigado pela compreensão.`},
-    {id:'horario1',icon:'🕘',color:'c-teal',tag:'Horário',tagColor:'tag-teal',title:'Informação de Horário',text:`Olá, tudo bem?\n\nNosso atendimento presencial acontece de segunda a sexta-feira, das 09h às 12h, com limite de 30 senhas por dia, distribuídas no local.\n\nAv. Tenente Marques, 5297 — Jardim do Luar (Fazendinha), Santana de Parnaíba/SP, dentro do Poupatempo.\nTelefone: (11) 4154-5191\n\nQualquer outra dúvida, estamos à disposição.`},
-    {id:'adv_site',icon:'🌐',color:'c-navy',tag:'Advogado — Site',tagColor:'tag-blue',title:'Orientar Advogado — Acessar Site OAB SP',text:`Olá, tudo bem?\n\nPara tratar do assunto em questão, orientamos que o acesso seja feito diretamente pelo site oficial da OAB SP: www.oabsp.org.br\n\nLá você encontrará o campo específico referente ao seu assunto, com todas as informações e serviços disponíveis para advogados.\n\nSe a dúvida persistir após consultar o site, estamos à disposição para ajudar.`},
-    {id:'aguarda1',icon:'⏳',color:'c-purple',tag:'Aguardo',tagColor:'tag-purple',title:'Aguardando Resposta / Retorno',text:`Olá, tudo bem?\n\nSeu contato foi recebido. Estamos verificando as informações e retornaremos em breve.\n\nPedimos um pouco de paciência — nossa equipe está empenhada em oferecer o melhor atendimento possível. Obrigado.`},
+    {id:'bv1',icon:'👋',color:'c-blue',tag:'Primeiro Contato',tagColor:'tag-blue',title:'Boas-vindas — Primeiro Contato',text:`Olá, seja bem-vindo(a) à OAB SP — Assistência Judiciária Gratuita, Subseção Santana de Parnaíba.
+
+Estamos aqui para ouvir você e orientar com calma. Para começarmos, pode nos contar, com suas palavras, sobre o que você precisa de ajuda?`},
+    {id:'inf1',icon:'📋',color:'c-green',tag:'Informativo',tagColor:'tag-green',title:'Informativo Completo — Documentos',text:`Olá, seja bem-vindo(a) à OAB SP — Assistência Judiciária Gratuita, Subseção Santana de Parnaíba.
+
+Para que seu atendimento presencial aconteça sem idas e vindas, pedimos que traga os documentos abaixo. Nosso atendimento é de segunda a sexta-feira, das 09h às 18h.
+
+Documentos necessários:
+
+• RG original e CPF
+• Comprovante de residência atualizado (água, luz, gás, telefone ou aluguel)
+• Comprovante de renda de todos os membros da família — para trabalhador registrado: os 3 últimos holerites; para não registrado: carteira de trabalho, extrato bancário dos últimos 3 meses, declaração do empregador ou carta de próprio punho reconhecida em cartório
+• Comprovante de patrimônio, se houver (certidão de valor venal, IPTU, veículos, extrato de poupança)
+• Em casos de alimentos: documento da criança e endereço da parte contrária
+• Em casos de divórcio: certidão de casamento atualizada
+
+Conforme a necessidade do caso, outros documentos poderão ser solicitados. Sem a documentação acima, infelizmente não conseguimos realizar o atendimento.
+
+Endereço: Av. Tenente Marques, 5297 — Jardim do Luar (Fazendinha), Santana de Parnaíba/SP — dentro do Poupatempo
+Telefone: (11) 4154-5191
+
+Se ficar alguma dúvida sobre os documentos, pode nos chamar por aqui. Estamos à disposição.`},
+    {id:'audio1',icon:'🔇',color:'c-amber',tag:'Áudio',tagColor:'tag-amber',title:'Não Recebemos Áudio',text:`Olá, tudo bem? Recebemos seu contato.
+
+Por este canal, não conseguimos ouvir mensagens de áudio. Para cuidarmos da sua solicitação com atenção, você pode enviar por escrito? Pode ser texto, imagem ou documento.
+
+Assim que recebermos, vamos orientar você sobre o próximo passo. Obrigado(a) pela compreensão.`},
+    {id:'horario1',icon:'🕘',color:'c-teal',tag:'Horário',tagColor:'tag-teal',title:'Informação de Horário',text:`Olá, tudo bem? Claro, orientamos você.
+
+Nosso atendimento presencial acontece de segunda a sexta-feira, das 09h às 18h.
+
+Endereço: Av. Tenente Marques, 5297 — Jardim do Luar (Fazendinha), Santana de Parnaíba/SP, dentro do Poupatempo.
+Telefone: (11) 4154-5191
+
+Se precisar de mais alguma informação antes de vir, pode nos chamar. Estamos à disposição.`},
+    {id:'adv_site',icon:'🌐',color:'c-navy',tag:'Advogado — Site',tagColor:'tag-blue',title:'Orientar Advogado — Acessar Site OAB SP',text:`Prezado(a) Dr.(a), olá.
+
+Para que o senhor(a) encontre a orientação oficial com segurança, o primeiro passo é acessar o site da OAB SP: www.oabsp.org.br
+
+No site, há o campo específico do assunto, com as informações e os serviços disponíveis para advogados.
+
+Se, depois de consultar, a dúvida continuar, pode nos chamar por aqui. Estamos à disposição para ajudar.`},
+    {id:'aguarda1',icon:'⏳',color:'c-purple',tag:'Aguardo',tagColor:'tag-purple',title:'Aguardando Resposta / Retorno',text:`Olá, tudo bem? Seu contato chegou até nós.
+
+Estamos verificando as informações com cuidado e retornaremos por aqui assim que tivermos a orientação. Sabemos que esperar pode gerar preocupação; agradecemos sua paciência.
+
+Estamos acompanhando sua solicitação.`},
   ],
   reclamacao: [
-    {id:'rec_cpf',icon:'🔎',color:'c-blue',tag:'Passo 1',tagColor:'tag-blue',title:'Solicitar CPF — Verificar Nomeação',text:`Olá, tudo bem?\n\nPara que possamos analisar sua situação, por favor nos informe seu CPF. Assim conseguimos verificar o status da nomeação vinculada ao seu caso em nosso sistema.\n\nAguardamos seu retorno.`},
-    {id:'rec_recusada',icon:'🔄',color:'c-amber',tag:'Caso A',tagColor:'tag-amber',title:'Nomeação Recusada — Retornar ao Atendimento',text:`Olá, tudo bem?\n\nVerificamos em nosso sistema que a nomeação referente ao seu caso consta como recusada.\n\nPara darmos continuidade, é necessário que você compareça presencialmente à nossa unidade para nova triagem e encaminhamento. O atendimento ocorre de segunda a sexta-feira, das 09h às 12h.\n\nAv. Tenente Marques, 5297 — Jardim do Luar (Fazendinha), Santana de Parnaíba/SP, dentro do Poupatempo.\n\nPor favor, traga seus documentos pessoais. Estamos à disposição.`},
-    {id:'rec_aceita_sem_contato',icon:'📵',color:'c-purple',tag:'Caso B',tagColor:'tag-purple',title:'Sem Contato com o Advogado — Pedir Relato por Escrito',text:`Olá, tudo bem?\n\nVerificamos que há uma nomeação válida vinculada ao seu processo.\n\nComo você relatou que não está conseguindo entrar em contato com o advogado por nenhum meio, precisamos que você nos descreva a situação com o máximo de detalhes possível, por escrito, informando:\n\n— Quais meios você utilizou para tentar contato (telefone, WhatsApp, e-mail, presencialmente no escritório)?\n— Em quais datas ou períodos você tentou o contato?\n— Houve alguma resposta, mesmo que parcial? Se sim, qual foi e quando?\n— Existe alguma audiência, prazo ou ato processual próximo que torna o contato urgente?\n\nCom essas informações, daremos encaminhamento ao caso e entraremos em contato com o advogado solicitando que o mesmo entre em contato com você para tratar do processo.\n\nAguardamos seu relato por escrito.`},
-    {id:'rec_aceita',icon:'📝',color:'c-red',tag:'Caso C',tagColor:'tag-red',title:'Reclamação sobre a Conduta — Orientar Protocolo Presencial',text:`Olá, tudo bem?\n\nVerificamos que a nomeação em seu processo consta como aceita pelo advogado.\n\nPara formalizar sua reclamação, é necessário comparecer presencialmente à nossa Subseção. Reclamações não são aceitas por WhatsApp, e-mail ou qualquer outro meio eletrônico.\n\nAo comparecer, traga: reclamação escrita de próprio punho descrevendo os fatos, número do processo, senha do processo e demais documentos relacionados ao caso.\n\nAtendimento: segunda a sexta-feira, das 09h às 12h.\nRua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155\nTelefone: (11) 4154-5191\n\nEstamos à disposição para auxiliá-lo.`},
-    {id:'rec_semResposta_presencial',icon:'🏛️',color:'c-red',tag:'Caso C',tagColor:'tag-red',title:'Advogado Não Responde — Orientar Protocolo Presencial',text:`Olá, tudo bem?\n\nRegistramos o relato de que o advogado nomeado para o seu caso não está respondendo às tentativas de contato.\n\nApós analisarmos a situação, orientamos que você compareça presencialmente à nossa Subseção para formalizar a reclamação, uma vez que esse tipo de registro não pode ser feito por meios eletrônicos.\n\nAo comparecer, traga obrigatoriamente:\n\n— Reclamação escrita de próprio punho descrevendo os fatos detalhadamente\n— Número do processo\n— Senha do processo (gerada no momento do seu atendimento na Subseção)\n— Documentos pessoais (RG e CPF)\n— Demais documentos relacionados ao caso, se houver\n\nO atendimento ocorre de segunda a sexta-feira, das 09h às 12h.\nRua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155\nTelefone: (11) 4154-5191\n\nCaso não possua a senha do processo, ela pode ser obtida na própria Subseção no momento do atendimento presencial. Estamos à disposição.`},
-    {id:'rec_eletronica',icon:'🚫',color:'c-red',tag:'Sem Meio Eletrônico',tagColor:'tag-red',title:'Reclamação por WhatsApp/E-mail — Não Aceita',text:`Olá, tudo bem?\n\nInformamos que reclamações contra advogados não podem ser recebidas por este canal, nem por qualquer outro meio eletrônico como WhatsApp ou e-mail.\n\nO protocolo deve ser realizado presencialmente na Subseção, com os seguintes documentos: reclamação escrita de próprio punho, número e senha do processo, e documentos relacionados ao caso.\n\nAtendimento: segunda a sexta-feira, das 09h às 12h.\nRua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155\nTelefone: (11) 4154-5191\n\nObrigado pela compreensão.`},
-    {id:'rec_audio',icon:'🔇',color:'c-amber',tag:'Sem Áudio',tagColor:'tag-amber',title:'Assistido Mandou Áudio — Pedir Texto',text:`Olá, tudo bem?\n\nPor este canal não recebemos mensagens de áudio. Para que possamos orientá-lo corretamente, pedimos que envie sua mensagem por escrito.\n\nLembrando que reclamações contra advogados devem ser protocoladas presencialmente na Subseção — não aceitamos por meios eletrônicos.\n\nObrigado pela compreensão.`},
+    {id:'rec_cpf',icon:'🔎',color:'c-blue',tag:'Passo 1',tagColor:'tag-blue',title:'Solicitar CPF — Verificar Nomeação',text:`Olá, tudo bem? Vamos verificar sua situação com atenção.
+
+Para localizarmos a nomeação vinculada ao seu caso em nosso sistema, você pode nos informar seu CPF, por favor?
+
+Com esse dado, conseguimos confirmar o próximo passo e orientar você corretamente. Aguardamos seu retorno.`},
+    {id:'rec_recusada',icon:'🔄',color:'c-amber',tag:'Caso A',tagColor:'tag-amber',title:'Nomeação Recusada — Retornar ao Atendimento',text:`Olá, tudo bem? Verificamos seu caso em nosso sistema.
+
+A nomeação vinculada ao seu atendimento consta como recusada. Sabemos que essa notícia pode preocupar, mas existe um próximo passo: você precisa comparecer presencialmente para uma nova triagem e encaminhamento.
+
+Atendimento: segunda a sexta-feira, das 09h às 18h.
+Endereço: Av. Tenente Marques, 5297 — Jardim do Luar (Fazendinha), Santana de Parnaíba/SP, dentro do Poupatempo.
+
+Por favor, traga seus documentos pessoais. Se tiver alguma dúvida antes de vir, pode nos chamar. Estamos à disposição.`},
+    {id:'rec_aceita_sem_contato',icon:'📵',color:'c-purple',tag:'Caso B',tagColor:'tag-purple',title:'Sem Contato com o Advogado — Pedir Relato por Escrito',text:`Olá, tudo bem? Verificamos que há uma nomeação válida vinculada ao seu processo.
+
+Entendemos sua preocupação por não conseguir falar com o advogado. Para ajudarmos da forma correta, precisamos que você conte a situação por escrito, com o máximo de detalhes que conseguir:
+
+— Quais meios você usou para tentar contato? (telefone, WhatsApp, e-mail ou presencialmente no escritório)
+— Em quais datas ou períodos você tentou?
+— Houve alguma resposta, mesmo parcial? Se sim, qual foi e quando?
+— Existe audiência, prazo ou outro ato próximo que torne o contato urgente?
+
+Com seu relato, daremos encaminhamento ao caso e entraremos em contato com o advogado solicitando retorno para tratar do processo.
+
+Pode enviar com calma, por aqui. Aguardamos seu relato.`},
+    {id:'rec_aceita',icon:'📝',color:'c-red',tag:'Caso C',tagColor:'tag-red',title:'Reclamação sobre a Conduta — Orientar Protocolo Presencial',text:`Olá, tudo bem? Verificamos que a nomeação do seu processo consta como aceita pelo advogado.
+
+Entendemos que você deseja formalizar uma reclamação. Para que ela seja registrada corretamente, o protocolo precisa ser feito presencialmente na Subseção. Reclamações não são aceitas por WhatsApp, e-mail ou qualquer outro meio eletrônico.
+
+Ao comparecer, traga:
+• reclamação escrita de próprio punho, descrevendo os fatos;
+• número do processo;
+• senha do processo;
+• demais documentos relacionados ao caso.
+
+Atendimento: segunda a sexta-feira, das 09h às 18h.
+Endereço: Rua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155
+Telefone: (11) 4154-5191
+
+Se tiver dúvida sobre o que trazer, pode nos chamar antes de vir. Estamos à disposição para orientar você.`},
+    {id:'rec_semResposta_presencial',icon:'🏛️',color:'c-red',tag:'Caso C',tagColor:'tag-red',title:'Advogado Não Responde — Orientar Protocolo Presencial',text:`Olá, tudo bem? Registramos seu relato de que o advogado nomeado não está respondendo às tentativas de contato.
+
+Sabemos que ficar sem retorno gera insegurança. Após analisarmos a situação, o próximo passo é comparecer presencialmente à Subseção para formalizar a reclamação, pois esse registro não pode ser feito por meios eletrônicos.
+
+Ao comparecer, traga:
+— reclamação escrita de próprio punho, descrevendo os fatos detalhadamente;
+— número do processo;
+— senha do processo, se tiver;
+— documentos pessoais (RG e CPF);
+— demais documentos relacionados ao caso, se houver.
+
+Atendimento: segunda a sexta-feira, das 09h às 18h.
+Endereço: Rua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155
+Telefone: (11) 4154-5191
+
+Se você não tiver a senha do processo, ela pode ser obtida na própria Subseção no momento do atendimento presencial. Estamos à disposição.`},
+    {id:'rec_eletronica',icon:'🚫',color:'c-red',tag:'Sem Meio Eletrônico',tagColor:'tag-red',title:'Reclamação por WhatsApp/E-mail — Não Aceita',text:`Olá, tudo bem? Recebemos sua mensagem e entendemos sua necessidade de registrar a reclamação.
+
+Para que o registro tenha validade e seja analisado corretamente, ele precisa ser protocolado presencialmente na Subseção. Por isso, reclamações contra advogados não podem ser recebidas por WhatsApp, e-mail ou outro meio eletrônico.
+
+Ao comparecer, traga a reclamação escrita de próprio punho, o número e a senha do processo e os documentos relacionados ao caso.
+
+Atendimento: segunda a sexta-feira, das 09h às 18h.
+Endereço: Rua Alberto Frediani, 770 — Jardim Frediani, Santana de Parnaíba/SP — CEP 06502-155
+Telefone: (11) 4154-5191
+
+Se precisar, podemos orientar você sobre os documentos antes da vinda. Obrigado(a) pela compreensão.`},
+    {id:'rec_audio',icon:'🔇',color:'c-amber',tag:'Sem Áudio',tagColor:'tag-amber',title:'Assistido Mandou Áudio — Pedir Texto',text:`Olá, tudo bem? Recebemos seu contato.
+
+Por este canal, não conseguimos ouvir áudios. Para entendermos sua situação e orientarmos corretamente, você pode enviar a mensagem por escrito?
+
+Também é importante saber: reclamações contra advogados devem ser protocoladas presencialmente na Subseção, pois não são aceitas por meios eletrônicos.
+
+Pode escrever com calma. Estamos aqui para orientar você.`},
   ],
   oficios: [
-    {id:'of1',icon:'📄',color:'c-navy',tag:'Resposta Padrão',tagColor:'tag-blue',title:'Resposta ao Fórum — Ofício Recebido',text:`Prezada(o) Meritíssima(o),\n\nCumprimentando cordialmente, vimos, em atenção ao ofício recebido, apresentar as informações solicitadas e prestar os esclarecimentos necessários referentes ao caso em questão.\n\nPermancemos à inteira disposição para quaisquer informações adicionais que se fizerem necessárias.\n\nAtenciosamente,\n\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
-    {id:'of2',icon:'📬',color:'c-teal',tag:'Acuse de Recebimento',tagColor:'tag-teal',title:'Acuse de Recebimento de Ofício',text:`Prezado(a),\n\nAcusamos o recebimento do ofício encaminhado a esta Assistência Judiciária e informamos que o documento foi devidamente recepcionado e encaminhado ao setor competente para as providências cabíveis.\n\nQualquer atualização será comunicada oportunamente.\n\nAtenciosamente,\n\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba`},
-    {id:'of4',icon:'📎',color:'c-green',tag:'Curador Especial',tagColor:'tag-green',title:'Envio — Ofício de Indicação de Curador Especial',text:`Prezado(a),\n\nEm atendimento à demanda de V.Sa., segue em anexo o Ofício de Indicação de Curador Especial para as devidas providências.\n\nPermanecemos à inteira disposição para quaisquer esclarecimentos adicionais.\n\nAtenciosamente,\n\nCássia Kelly\nCentral de Atendimento — CAD\nOAB Subseção Santana de Parnaíba`},
-    {id:'of3',icon:'🔍',color:'c-purple',tag:'Diligência',tagColor:'tag-purple',title:'Retorno de Diligência ao Fórum',text:`Prezada(o) Meritíssima(o),\n\nEm atenção à diligência determinada, informamos que foram adotadas as providências necessárias junto a esta Assistência Judiciária, encontrando-se o caso devidamente tratado.\n\nColocamo-nos à disposição para quaisquer informações complementares.\n\nRespeitosamente,\n\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
+    {id:'of1',icon:'📄',color:'c-navy',tag:'Resposta Padrão',tagColor:'tag-blue',title:'Resposta ao Fórum — Ofício Recebido',text:`Prezada(o) Meritíssima(o),
+
+Cumprimentando cordialmente, em atenção ao ofício recebido, apresentamos as informações solicitadas e os esclarecimentos necessários referentes ao caso em questão.
+
+Permanecemos à inteira disposição para quaisquer informações adicionais que se fizerem necessárias.
+
+Atenciosamente,
+
+OAB SP — Assistência Judiciária Gratuita
+Subseção Santana de Parnaíba
+Telefone: (11) 4154-5191`},
+    {id:'of2',icon:'📬',color:'c-teal',tag:'Acuse de Recebimento',tagColor:'tag-teal',title:'Acuse de Recebimento de Ofício',text:`Prezado(a),
+
+Acusamos o recebimento do ofício encaminhado a esta Assistência Judiciária. Informamos que o documento foi recepcionado e encaminhado ao setor competente para as providências cabíveis.
+
+Qualquer atualização será comunicada oportunamente. Permanecemos à disposição.
+
+Atenciosamente,
+
+OAB SP — Assistência Judiciária Gratuita
+Subseção Santana de Parnaíba`},
+    {id:'of4',icon:'📎',color:'c-green',tag:'Curador Especial',tagColor:'tag-green',title:'Envio — Ofício de Indicação de Curador Especial',text:`Prezado(a),
+
+Em atendimento à demanda de V.Sa., segue em anexo o Ofício de Indicação de Curador Especial para as devidas providências.
+
+Permanecemos à inteira disposição para quaisquer esclarecimentos adicionais.
+
+Atenciosamente,
+
+Cássia Kelly
+Central de Atendimento — CAD
+OAB Subseção Santana de Parnaíba`},
+    {id:'of3',icon:'🔍',color:'c-purple',tag:'Diligência',tagColor:'tag-purple',title:'Retorno de Diligência ao Fórum',text:`Prezada(o) Meritíssima(o),
+
+Em atenção à diligência determinada, informamos que foram adotadas as providências necessárias junto a esta Assistência Judiciária, encontrando-se o caso devidamente tratado.
+
+Colocamo-nos à disposição para quaisquer informações complementares.
+
+Respeitosamente,
+
+OAB SP — Assistência Judiciária Gratuita
+Subseção Santana de Parnaíba
+Telefone: (11) 4154-5191`},
   ],
   secretaria: [
-    {id:'sec1',icon:'📲',color:'c-green',tag:'Encaminhamento Geral',tagColor:'tag-green',title:'Encaminhar para a Secretaria',text:`Olá, tudo bem?\n\nPara este assunto, o contato é direto com a nossa Secretaria:\n\n📲 WhatsApp: +55 11 93724-8448\n🕘 Atendimento: segunda a sexta-feira, das 09h às 18h\n\nEstamos à disposição.`},
-    {id:'sec2',icon:'🗂️',color:'c-blue',tag:'Documento',tagColor:'tag-blue',title:'Encaminhar — Pedido de Documento',text:`Olá, tudo bem?\n\nPara solicitação de documentos — como 2ª via, declarações ou certidões — o contato é direto com a nossa Secretaria:\n\n📲 WhatsApp: +55 11 93724-8448\n🕘 Atendimento: segunda a sexta-feira, das 09h às 18h\n\nEstamos à disposição.`},
-    {id:'sec3',icon:'💳',color:'c-teal',tag:'Carteira OAB',tagColor:'tag-teal',title:'Encaminhar — Chegada de Carteira',text:`Olá, tudo bem?\n\nPara verificar a chegada da sua carteira da OAB, o contato é direto com a nossa Secretaria:\n\n📲 WhatsApp: +55 11 93724-8448\n🕘 Atendimento: segunda a sexta-feira, das 09h às 18h\n\nAo entrar em contato, tenha em mãos seu número de inscrição.\n\nEstamos à disposição.`},
-    {id:'sec4',icon:'📝',color:'c-purple',tag:'Cadastro',tagColor:'tag-purple',title:'Encaminhar — Cadastro / Atualização de Dados',text:`Olá, tudo bem?\n\nPara atualizar seus dados cadastrais — endereço, telefone, e-mail ou outras informações — o contato é direto com a nossa Secretaria:\n\n📲 WhatsApp: +55 11 93724-8448\n🕘 Atendimento: segunda a sexta-feira, das 09h às 18h\n\nEstamos à disposição.`},
-    {id:'sec5',icon:'💰',color:'c-amber',tag:'Anuidade',tagColor:'tag-amber',title:'Encaminhar — Anuidade',text:`Olá, tudo bem?\n\nPara dúvidas ou orientações sobre anuidade, o contato é direto com a nossa Secretaria:\n\n📲 WhatsApp: +55 11 93724-8448\n🕘 Atendimento: segunda a sexta-feira, das 09h às 18h\n\nEstamos à disposição.`},
+    {id:'sec1',icon:'📲',color:'c-green',tag:'Encaminhamento Geral',tagColor:'tag-green',title:'Encaminhar para a Secretaria',text:`Olá, tudo bem? Vamos direcionar você ao setor correto para que sua solicitação seja atendida sem demora.
+
+Para este assunto, o contato é direto com nossa Secretaria:
+
+WhatsApp: +55 11 93724-8448
+Atendimento: segunda a sexta-feira, das 09h às 18h
+
+Ao chamar, conte brevemente o que você precisa. Estamos à disposição.`},
+    {id:'sec2',icon:'🗂️',color:'c-blue',tag:'Documento',tagColor:'tag-blue',title:'Encaminhar — Pedido de Documento',text:`Olá, tudo bem? Para pedir seu documento com segurança, o contato é direto com nossa Secretaria, que cuida de 2ª via, declarações e certidões.
+
+WhatsApp: +55 11 93724-8448
+Atendimento: segunda a sexta-feira, das 09h às 18h
+
+Ao entrar em contato, informe qual documento você precisa. Estamos à disposição.`},
+    {id:'sec3',icon:'💳',color:'c-teal',tag:'Carteira OAB',tagColor:'tag-teal',title:'Encaminhar — Chegada de Carteira',text:`Olá, tudo bem? Para verificar a chegada da sua carteira da OAB, nossa Secretaria é o setor responsável e poderá confirmar para você.
+
+WhatsApp: +55 11 93724-8448
+Atendimento: segunda a sexta-feira, das 09h às 18h
+
+Ao entrar em contato, tenha em mãos seu número de inscrição. Estamos à disposição.`},
+    {id:'sec4',icon:'📝',color:'c-purple',tag:'Cadastro',tagColor:'tag-purple',title:'Encaminhar — Cadastro / Atualização de Dados',text:`Olá, tudo bem? Manter seus dados atualizados é importante para que você receba nossos comunicados corretamente.
+
+Para atualizar endereço, telefone, e-mail ou outras informações cadastrais, fale diretamente com nossa Secretaria:
+
+WhatsApp: +55 11 93724-8448
+Atendimento: segunda a sexta-feira, das 09h às 18h
+
+Estamos à disposição.`},
+    {id:'sec5',icon:'💰',color:'c-amber',tag:'Anuidade',tagColor:'tag-amber',title:'Encaminhar — Anuidade',text:`Olá, tudo bem? Para dúvidas ou orientações sobre anuidade, nossa Secretaria poderá verificar sua situação e explicar o próximo passo.
+
+WhatsApp: +55 11 93724-8448
+Atendimento: segunda a sexta-feira, das 09h às 18h
+
+Estamos à disposição.`},
   ],
   bravo: [
-    {id:'br1',icon:'🛡️',color:'c-amber',tag:'Limite de Conduta',tagColor:'tag-amber',title:'Estabelecer Limite — Tom Elevado',text:`Olá, tudo bem?\n\nCompreendemos que sua situação pode ser difícil e lamentamos qualquer transtorno que tenha enfrentado.\n\nPara que possamos continuar prestando uma assistência de qualidade, precisamos que a comunicação se mantenha respeitosa e cordial. Estamos aqui para ajudar dentro de nossas atribuições e faremos tudo o que estiver ao nosso alcance.\n\nContamos com sua colaboração para avançarmos juntos na resolução do seu caso.`},
-    {id:'br2',icon:'⛔',color:'c-red',tag:'Encerramento',tagColor:'tag-red',title:'Encerrar Atendimento — Conduta Inadequada',text:`Prezado(a),\n\nInfelizmente, diante da forma como este atendimento está sendo conduzido, não nos é possível dar continuidade à conversa neste momento.\n\nNossa equipe está sempre disposta a ajudar, porém o atendimento só poderá prosseguir com respeito mútuo. Quando desejar retomar o contato de forma cordial, estaremos à disposição.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita`},
-    {id:'br3',icon:'🤝',color:'c-teal',tag:'Empatia Firme',tagColor:'tag-teal',title:'Empatia com Firmeza',text:`Olá, tudo bem?\n\nEntendemos sua frustração e sabemos que enfrentar questões jurídicas pode ser muito desgastante.\n\nNossa equipe está comprometida em ajudá-lo da melhor forma possível. Para que isso aconteça, precisamos de colaboração e respeito durante o atendimento. Podemos continuar? Estamos aqui para encontrar a melhor solução para o seu caso.`},
-    {id:'br4',icon:'📌',color:'c-navy',tag:'Reforço de Regras',tagColor:'tag-blue',title:'Informar Limitações do Serviço',text:`Prezado(a),\n\nGostaríamos de esclarecer que nossa atuação segue as normas e regulamentos da OAB SP, e nem sempre é possível atender solicitações fora dos procedimentos estabelecidos.\n\nCompreendemos que isso pode gerar insatisfação, mas garantimos que trabalhamos com dedicação dentro das nossas possibilidades.\n\nCaso deseje orientação sobre os próximos passos, estamos à disposição.`},
+    {id:'br1',icon:'🛡️',color:'c-amber',tag:'Limite de Conduta',tagColor:'tag-amber',title:'Estabelecer Limite — Tom Elevado',text:`Olá. Entendemos que sua situação pode estar difícil e lamentamos o transtorno que você enfrentou.
+
+Queremos continuar ajudando dentro das nossas atribuições. Para conseguirmos avançar com segurança e respeito, precisamos que a conversa se mantenha cordial.
+
+Pode nos contar, com calma, qual é o ponto principal que você precisa resolver agora? Vamos verificar o próximo passo possível.`},
+    {id:'br2',icon:'⛔',color:'c-red',tag:'Encerramento',tagColor:'tag-red',title:'Encerrar Atendimento — Conduta Inadequada',text:`Prezado(a),
+
+Entendemos sua insatisfação, mas, da forma como esta conversa está sendo conduzida, não conseguimos dar continuidade ao atendimento neste momento.
+
+Nossa equipe permanece disposta a ajudar. Quando você desejar retomar o contato de forma cordial, estaremos à disposição para ouvir e orientar dentro das nossas atribuições.
+
+Atenciosamente,
+OAB SP — Assistência Judiciária Gratuita`},
+    {id:'br3',icon:'🤝',color:'c-teal',tag:'Empatia Firme',tagColor:'tag-teal',title:'Empatia com Firmeza',text:`Olá. Entendemos sua frustração. Questões jurídicas podem ser cansativas e gerar muita preocupação.
+
+Estamos aqui para ajudar da melhor forma possível, dentro dos procedimentos da Assistência Judiciária. Para avançarmos, precisamos de colaboração e respeito durante o atendimento.
+
+Podemos continuar com calma? Conte qual é a sua principal dúvida agora, e vamos orientar o próximo passo.`},
+    {id:'br4',icon:'📌',color:'c-navy',tag:'Reforço de Regras',tagColor:'tag-blue',title:'Informar Limitações do Serviço',text:`Prezado(a),
+
+Compreendemos sua insatisfação e queremos explicar com transparência: nossa atuação segue as normas e os regulamentos da OAB SP. Por isso, nem sempre é possível atender solicitações fora dos procedimentos estabelecidos.
+
+Mesmo assim, podemos orientar você sobre os caminhos possíveis e os próximos passos dentro das nossas atribuições.
+
+Estamos à disposição para esclarecer.`},
   ],
   cic: [
-    {id:'cic_bv',icon:'👋',color:'c-blue',tag:'Primeiro Contato',tagColor:'tag-blue',title:'Boas-vindas — CIC Pirapora',text:`Olá, seja bem-vindo à OAB SP — Assistência Judiciária Gratuita.\n\nNosso atendimento em Pirapora do Bom Jesus é realizado presencialmente no CIC, somente às sextas-feiras, das 09h às 12h, com distribuição de até 30 senhas por dia, no local.\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nPode nos contar sobre o que você precisa de ajuda?`},
-    {id:'cic_docs',icon:'📋',color:'c-green',tag:'Documentação',tagColor:'tag-green',title:'Informativo Completo — Documentos CIC Pirapora',text:`OAB SP — Assistência Judiciária Gratuita\nAtendimento CIC — Pirapora do Bom Jesus\n\nO atendimento presencial ocorre somente às sextas-feiras, das 09h às 12h, com distribuição de até 30 senhas por dia, no local.\n\nPara ser atendido, é necessário apresentar os seguintes documentos:\n\nRG original e CPF\nComprovante de residência atualizado (água, luz, gás, telefone ou aluguel)\nComprovante de renda de todos os membros da família — para trabalhador registrado: os 3 últimos holerites; para não registrado: carteira de trabalho, extrato bancário dos últimos 3 meses, declaração do empregador ou carta de próprio punho reconhecida em cartório\nComprovante de patrimônio, se houver (certidão de valor venal, IPTU, veículos, extrato de poupança)\nEm casos de alimentos: documento da criança e endereço da parte contrária\nEm casos de divórcio: certidão de casamento atualizada\n\nDocumentos complementares poderão ser solicitados conforme a necessidade do caso. O atendimento não será realizado sem a documentação listada acima.\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000`},
-    {id:'cic_horario',icon:'🕘',color:'c-teal',tag:'Horário',tagColor:'tag-teal',title:'Dia e Horário de Atendimento — CIC Pirapora',text:`Olá, tudo bem?\n\nNosso atendimento em Pirapora do Bom Jesus ocorre somente às sextas-feiras, das 09h às 12h, com limite de 30 senhas por dia, distribuídas presencialmente no local.\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nQualquer outra dúvida, estamos à disposição.`},
-    {id:'cic_dia',icon:'📅',color:'c-amber',tag:'Só Sexta',tagColor:'tag-amber',title:'Fora de Sexta — Voltar na Próxima Sexta-feira',text:`Olá, tudo bem?\n\nInformamos que o atendimento da Assistência Judiciária em Pirapora do Bom Jesus acontece somente às sextas-feiras, das 09h às 12h, no CIC. Nos demais dias da semana não há atendimento no local.\n\nPedimos que compareça na próxima sexta-feira, com toda a documentação, para retirar sua senha (são distribuídas até 30 por dia).\n\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nEstamos à disposição para qualquer dúvida.`},
-    {id:'cic_audio',icon:'🔇',color:'c-amber',tag:'Áudio',tagColor:'tag-amber',title:'Não Recebemos Áudio — CIC Pirapora',text:`Olá, tudo bem?\n\nPor este canal não recebemos mensagens de áudio. Por favor, envie sua dúvida ou solicitação por escrito — pode ser texto, imagem ou documento — e faremos o possível para orientá-lo com agilidade.\n\nObrigado pela compreensão.`},
-    {id:'cic_semDoc',icon:'⚠️',color:'c-amber',tag:'Sem Documentação',tagColor:'tag-amber',title:'Orientar — Atendimento Não Realizado Sem Docs',text:`Olá, tudo bem?\n\nInformamos que o atendimento presencial no CIC de Pirapora do Bom Jesus não poderá ser realizado sem a documentação completa.\n\nLista de documentos necessários:\n— RG original e CPF\n— Comprovante de residência atualizado\n— Comprovante de renda de todos os membros da família\n— Comprovante de patrimônio, se houver\n— Em casos de alimentos: documento da criança e endereço da parte contrária\n— Em casos de divórcio: certidão de casamento atualizada\n\nAtendimento: somente às sextas-feiras, das 09h às 12h.\nR. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000\n\nEstamos à disposição para esclarecer qualquer dúvida.`},
+    {id:'cic_bv',icon:'👋',color:'c-blue',tag:'Primeiro Contato',tagColor:'tag-blue',title:'Boas-vindas — CIC Pirapora',text:`Olá, seja bem-vindo(a) à OAB SP — Assistência Judiciária Gratuita.
+
+Em Pirapora do Bom Jesus, nosso atendimento presencial acontece no CIC somente às sextas-feiras, das 09h às 12h.
+
+Endereço: R. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000
+
+Estamos aqui para ouvir você. Pode nos contar sobre o que precisa de ajuda?`},
+    {id:'cic_docs',icon:'📋',color:'c-green',tag:'Documentação',tagColor:'tag-green',title:'Informativo Completo — Documentos CIC Pirapora',text:`Olá, seja bem-vindo(a) à OAB SP — Assistência Judiciária Gratuita, atendimento no CIC de Pirapora do Bom Jesus.
+
+Para que você seja atendido(a) sem precisar voltar por falta de documento, pedimos que traga os itens abaixo. O atendimento presencial ocorre somente às sextas-feiras, das 09h às 12h.
+
+Documentos necessários:
+
+• RG original e CPF
+• Comprovante de residência atualizado (água, luz, gás, telefone ou aluguel)
+• Comprovante de renda de todos os membros da família — para trabalhador registrado: os 3 últimos holerites; para não registrado: carteira de trabalho, extrato bancário dos últimos 3 meses, declaração do empregador ou carta de próprio punho reconhecida em cartório
+• Comprovante de patrimônio, se houver (certidão de valor venal, IPTU, veículos, extrato de poupança)
+• Em casos de alimentos: documento da criança e endereço da parte contrária
+• Em casos de divórcio: certidão de casamento atualizada
+
+Conforme a necessidade do caso, outros documentos poderão ser solicitados. Sem a documentação acima, infelizmente não conseguimos realizar o atendimento.
+
+Endereço: R. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000
+
+Se ficar alguma dúvida, pode nos chamar. Estamos à disposição.`},
+    {id:'cic_horario',icon:'🕘',color:'c-teal',tag:'Horário',tagColor:'tag-teal',title:'Dia e Horário de Atendimento — CIC Pirapora',text:`Olá, tudo bem? Claro, orientamos você.
+
+Em Pirapora do Bom Jesus, nosso atendimento presencial acontece somente às sextas-feiras, das 09h às 12h, no CIC.
+
+Endereço: R. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000
+
+Se precisar de alguma informação antes de vir, pode nos chamar. Estamos à disposição.`},
+    {id:'cic_dia',icon:'📅',color:'c-amber',tag:'Só Sexta',tagColor:'tag-amber',title:'Fora de Sexta — Voltar na Próxima Sexta-feira',text:`Olá, tudo bem? Entendemos que você precisa de atendimento e queremos evitar que faça uma viagem sem conseguir ser atendido(a).
+
+Em Pirapora do Bom Jesus, a Assistência Judiciária atende presencialmente somente às sextas-feiras, das 09h às 12h, no CIC. Nos demais dias, não há atendimento no local.
+
+Pedimos que compareça na próxima sexta-feira, com toda a documentação.
+
+Endereço: R. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000
+
+Se tiver dúvida sobre os documentos, pode nos chamar antes. Estamos à disposição.`},
+    {id:'cic_audio',icon:'🔇',color:'c-amber',tag:'Áudio',tagColor:'tag-amber',title:'Não Recebemos Áudio — CIC Pirapora',text:`Olá, tudo bem? Recebemos seu contato.
+
+Por este canal, não conseguimos ouvir mensagens de áudio. Para cuidarmos da sua solicitação com atenção, você pode enviar por escrito? Pode ser texto, imagem ou documento.
+
+Assim que recebermos, vamos orientar você sobre o próximo passo. Obrigado(a) pela compreensão.`},
+    {id:'cic_semDoc',icon:'⚠️',color:'c-amber',tag:'Sem Documentação',tagColor:'tag-amber',title:'Orientar — Atendimento Não Realizado Sem Docs',text:`Olá, tudo bem? Queremos que seu atendimento aconteça sem idas e vindas.
+
+No CIC de Pirapora do Bom Jesus, o atendimento presencial só pode ser realizado com a documentação completa. Por favor, confira a lista antes de vir:
+
+— RG original e CPF
+— Comprovante de residência atualizado
+— Comprovante de renda de todos os membros da família
+— Comprovante de patrimônio, se houver
+— Em casos de alimentos: documento da criança e endereço da parte contrária
+— Em casos de divórcio: certidão de casamento atualizada
+
+Atendimento: somente às sextas-feiras, das 09h às 12h.
+Endereço: R. Bom Jesus, 106 — Centro, Pirapora do Bom Jesus — SP, CEP 06550-000
+
+Se algum documento estiver faltando ou gerar dúvida, pode nos chamar para orientarmos você.`},
   ],
   advogado: [
-    {id:'adv1',icon:'📩',color:'c-indigo',tag:'Cordial',tagColor:'tag-indigo',title:'Primeira cobrança — pedir retorno ao assistido',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nCumprimentando cordialmente, informamos que o(a) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo], esteve em contato com esta Subseção informando dificuldade em obter retorno de sua parte.\n\nSolicitamos, com a devida cortesia, que entre em contato com o(a) assistido(a) o mais breve possível para tratar das questões relacionadas ao processo.\n\nPermanecemos à disposição para qualquer esclarecimento.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
-    {id:'adv2',icon:'🔍',color:'c-indigo',tag:'Esclarecimento',tagColor:'tag-indigo',title:'Assistido nunca teve retorno — pedir esclarecimento',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEsta Subseção recebeu relato do(a) assistido(a) [Nome do Assistido], referente ao processo nº [Número do Processo], informando que, até a presente data, não houve contato ou retorno por parte do(a) senhor(a).\n\nGostaríamos de compreender melhor a situação. Pedimos, portanto, que nos informe sobre o andamento do caso e que entre em contato com o(a) assistido(a) para os devidos esclarecimentos.\n\nContamos com sua colaboração.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
-    {id:'adv3',icon:'⚡',color:'c-indigo',tag:'Urgente',tagColor:'tag-amber',title:'Urgente — audiência ou prazo próximo',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEntramos em contato com caráter urgente.\n\nO(A) assistido(a) [Nome do Assistido], processo nº [Número do Processo], relatou a esta Subseção que não está conseguindo contato com o(a) senhor(a). Informamos que há [audiência/prazo processual] agendado(a) para o dia [Data], o que torna o contato com o(a) assistido(a) uma necessidade imediata.\n\nSolicitamos que entre em contato com o(a) assistido(a) com a máxima brevidade possível para tratar das providências necessárias.\n\nCaso haja algum impedimento ou necessidade de suporte por parte desta Subseção, pedimos que nos comunique imediatamente.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
-    {id:'adv4',icon:'🔔',color:'c-indigo',tag:'Reforço',tagColor:'tag-indigo',title:'Segunda cobrança — sem resposta à primeira',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEsta Subseção realizou contato anterior solicitando retorno ao(à) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo], porém não identificamos qualquer comunicação até o momento.\n\nReiteramos a solicitação e informamos que o(a) assistido(a) permanece sem atendimento, o que nos preocupa quanto ao andamento do caso e à continuidade da representação.\n\nAguardamos seu posicionamento com a maior brevidade possível, a fim de que possamos dar o encaminhamento adequado à situação.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
-    {id:'adv5',icon:'📋',color:'c-indigo',tag:'Formal',tagColor:'tag-red',title:'Notificação formal — última etapa',text:`Prezado(a) Dr.(a) [Nome do Advogado],\n\nEsta Subseção vem, por meio desta comunicação formal, notificá-lo(a) acerca da situação do(a) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo].\n\nConforme registros desta Subseção, o(a) assistido(a) relatou, em [data ou período], a ausência total de contato ou retorno da parte do(a) senhor(a), apesar de múltiplas tentativas realizadas por diferentes meios.\n\nDiante do exposto, notificamos para que adote as providências necessárias e entre em contato com o(a) assistido(a) no prazo de [X dias úteis], sob pena de encaminhamento do caso às instâncias competentes da OAB SP para as medidas administrativas cabíveis.\n\nRegistramos que este comunicado está sendo arquivado como parte do histórico do caso.\n\nAtenciosamente,\nOAB SP — Assistência Judiciária Gratuita\nSubseção Santana de Parnaíba\nTelefone: (11) 4154-5191`},
+    {id:'adv1',icon:'📩',color:'c-indigo',tag:'Cordial',tagColor:'tag-indigo',title:'Primeira cobrança — pedir retorno ao assistido',text:`Prezado(a) Dr.(a) [Nome do Advogado],
+
+Cumprimentando cordialmente, informamos que o(a) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo], procurou esta Subseção relatando dificuldade para obter retorno.
+
+Sabemos que a comunicação com o assistido é essencial para sua segurança e para o andamento do caso. Solicitamos, com a devida cortesia, que entre em contato com o(a) assistido(a) o mais breve possível para tratar das questões relacionadas ao processo.
+
+Permanecemos à disposição para qualquer esclarecimento.
+
+Atenciosamente,
+OAB SP — Assistência Judiciária Gratuita
+Subseção Santana de Parnaíba
+Telefone: (11) 4154-5191`},
+    {id:'adv2',icon:'🔍',color:'c-indigo',tag:'Esclarecimento',tagColor:'tag-indigo',title:'Assistido nunca teve retorno — pedir esclarecimento',text:`Prezado(a) Dr.(a) [Nome do Advogado],
+
+Esta Subseção recebeu relato do(a) assistido(a) [Nome do Assistido], referente ao processo nº [Número do Processo], informando que, até a presente data, não houve contato ou retorno.
+
+Gostaríamos de compreender melhor a situação e, ao mesmo tempo, garantir que o(a) assistido(a) receba a orientação necessária. Pedimos que nos informe sobre o andamento do caso e que entre em contato com o(a) assistido(a) para os devidos esclarecimentos.
+
+Contamos com sua colaboração e permanecemos à disposição.
+
+Atenciosamente,
+OAB SP — Assistência Judiciária Gratuita
+Subseção Santana de Parnaíba
+Telefone: (11) 4154-5191`},
+    {id:'adv3',icon:'⚡',color:'c-indigo',tag:'Urgente',tagColor:'tag-amber',title:'Urgente — audiência ou prazo próximo',text:`Prezado(a) Dr.(a) [Nome do Advogado],
+
+Entramos em contato com caráter urgente e contamos com sua atenção.
+
+O(A) assistido(a) [Nome do Assistido], processo nº [Número do Processo], relatou a esta Subseção que não está conseguindo contato. Há [audiência/prazo processual] agendado(a) para o dia [Data], o que torna o retorno ao(à) assistido(a) uma necessidade imediata.
+
+Solicitamos que entre em contato com a máxima brevidade possível para tratar das providências necessárias. Caso haja algum impedimento ou necessidade de suporte por parte desta Subseção, pedimos que nos comunique imediatamente.
+
+Permanecemos à disposição.
+
+Atenciosamente,
+OAB SP — Assistência Judiciária Gratuita
+Subseção Santana de Parnaíba
+Telefone: (11) 4154-5191`},
+    {id:'adv4',icon:'🔔',color:'c-indigo',tag:'Reforço',tagColor:'tag-indigo',title:'Segunda cobrança — sem resposta à primeira',text:`Prezado(a) Dr.(a) [Nome do Advogado],
+
+Esta Subseção realizou contato anterior solicitando retorno ao(à) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo], porém ainda não identificamos comunicação até o momento.
+
+Reiteramos a solicitação, pois o(a) assistido(a) permanece sem atendimento, o que gera preocupação quanto ao andamento do caso e à continuidade da representação.
+
+Aguardamos seu posicionamento com a maior brevidade possível, para darmos o encaminhamento adequado à situação. Permanecemos à disposição para esclarecimentos.
+
+Atenciosamente,
+OAB SP — Assistência Judiciária Gratuita
+Subseção Santana de Parnaíba
+Telefone: (11) 4154-5191`},
+    {id:'adv5',icon:'📋',color:'c-indigo',tag:'Formal',tagColor:'tag-red',title:'Notificação formal — última etapa',text:`Prezado(a) Dr.(a) [Nome do Advogado],
+
+Esta Subseção vem, por meio desta comunicação formal, notificá-lo(a) acerca da situação do(a) assistido(a) [Nome do Assistido], vinculado(a) ao processo nº [Número do Processo].
+
+Conforme registros desta Subseção, o(a) assistido(a) relatou, em [data ou período], ausência de contato ou retorno, apesar de múltiplas tentativas realizadas por diferentes meios.
+
+Diante do exposto, notificamos para que adote as providências necessárias e entre em contato com o(a) assistido(a) no prazo de [X dias úteis], sob pena de encaminhamento do caso às instâncias competentes da OAB SP para as medidas administrativas cabíveis.
+
+Registramos que este comunicado está sendo arquivado como parte do histórico do caso. Permanecemos à disposição para esclarecimentos formais.
+
+Atenciosamente,
+OAB SP — Assistência Judiciária Gratuita
+Subseção Santana de Parnaíba
+Telefone: (11) 4154-5191`},
   ],
   certdigital: [
-    {id:'cert1',icon:'🔐',color:'c-teal',tag:'Orientação',tagColor:'tag-teal',title:'Certificado Digital — Orientar Advogado',text:`Olá, Dr.(a), tudo bem?\n\nPara informações sobre o Certificado Digital OAB SP, o primeiro passo é acessar o site oficial da OAB SP:\n\n🌐 oabsp.org.br → Serviços → Certificado Digital\n\nNessa página você encontra todas as informações sobre modalidades disponíveis, valores e as certificadoras parceiras. O processo é 100% online — a compra e o agendamento da validação são feitos diretamente pelo site da certificadora de sua preferência, conforme indicado na página.\n\nA validação pode ser presencial em um ponto de atendimento da certificadora, por videoconferência ou online (apenas para renovações de certificados ainda válidos).\n\nImportante: a Subseção não realiza emissão de certificados digitais. Para dúvidas específicas sobre o processo, entre em contato diretamente com a certificadora escolhida.\n\nQualquer outra dúvida, estamos à disposição.`},
+    {id:'cert1',icon:'🔐',color:'c-teal',tag:'Orientação',tagColor:'tag-teal',title:'Certificado Digital — Orientar Advogado',text:`Prezado(a) Dr.(a), olá.
+
+Para obter as informações oficiais sobre o Certificado Digital OAB SP, o primeiro passo é acessar:
+
+www.oabsp.org.br → Serviços → Certificado Digital
+
+Nessa página, o senhor(a) encontra modalidades, valores e as certificadoras parceiras. O processo é 100% online: a compra e o agendamento da validação são feitos diretamente no site da certificadora escolhida, conforme indicado na página.
+
+A validação pode ser presencial em ponto de atendimento da certificadora, por videoconferência ou online, apenas para renovações de certificados ainda válidos.
+
+Importante: a Subseção não realiza emissão de certificados digitais. Para dúvidas específicas do processo, o contato deve ser feito diretamente com a certificadora escolhida.
+
+Se precisar de orientação sobre onde encontrar a página, estamos à disposição.`},
   ]
 };
 
@@ -1076,7 +1585,7 @@ var SVG_COPY = '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13
 var SVG_SHARE = '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
 var SVG_VCARD = '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>';
 
-function attr(s){ return String(s||'').replace(/"/g,'&quot;'); }
+function attr(s){ return String(s||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/'/g,'&#39;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 
 function shareRow(){
   return '<div class="card-share-row">'
@@ -1120,7 +1629,19 @@ function renderEnderecos(){
 }
 
 /* ═════════ PREENCHIMENTO DAS MENSAGENS AO ADVOGADO ═════════ */
-function valor(id){ var el=document.getElementById(id); return el ? el.value.trim() : ''; }
+function sanitizarCampo(id, texto){
+  var v=String(texto||'').replace(/[\u0000-\u001F\u007F]/g,' ').replace(/[<>`]/g,'').replace(/\s+/g,' ').trim();
+  if(id!=='f-processo'){
+    v=v.replace(/\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b/g,'[CPF removido]');
+  }else{
+    v=v.replace(/[^0-9.\-]/g,'').slice(0,40);
+  }
+  if(id==='f-dias'){
+    var n=parseInt(v,10); v=isNaN(n)?'':String(Math.min(365,Math.max(1,n)));
+  }
+  return v.slice(0,160);
+}
+function valor(id){ var el=document.getElementById(id); return el ? sanitizarCampo(id,el.value) : ''; }
 function fmtData(iso){ if(!iso) return ''; var p=iso.split('-'); return p[2]+'/'+p[1]+'/'+p[0]; }
 
 function preencherAdv(t){
@@ -1325,7 +1846,7 @@ function compartilharCartao(btn) {
 
   copiaPromise.then(function(){
     var urlZap = 'https://wa.me/?text=' + encodeURIComponent(texto);
-    window.open(urlZap, '_blank');
+    window.open(urlZap, '_blank', 'noopener,noreferrer');
     feedback('Cartão copiado e WhatsApp aberto');
   });
 }
@@ -1419,11 +1940,12 @@ function filtrarRamais(term) {
 function switchTab(name) {
   document.querySelectorAll('.nav-tab').forEach(function(t){t.classList.remove('active');});
   document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active');});
-  document.querySelector('[data-tab="'+name+'"]').classList.add('active');
-  document.getElementById('tab-'+name).classList.add('active');
+  var abaAtiva=document.querySelector('[data-tab="'+name+'"]'); abaAtiva.classList.add('active'); document.querySelectorAll('.nav-tab').forEach(function(t){t.setAttribute('aria-selected',t===abaAtiva?'true':'false');});
+  document.getElementById('tab-'+name).classList.add('active'); document.body.classList.toggle('on-home',name==='mensagens');
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
+function voltarInicio(){ var i=document.getElementById('gs-input'); if(i&&i.value){i.value=''; buscaGlobal('');} switchTab('mensagens'); }
 function irCaso(id){
   var el = document.getElementById(id);
   if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
@@ -1450,26 +1972,17 @@ updateClock();
 
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeModal(); });
 
-function toggleSenha() {
-  var el = document.getElementById('senha-input');
-  var btn = document.getElementById('senha-btn');
-  if(el.type === 'password') {
-    el.type = 'text';
-    btn.textContent = '🙈 Ocultar';
-  } else {
-    el.type = 'password';
-    btn.textContent = '👁 Mostrar';
-  }
-}
 
 /* ═════════ BUSCA GLOBAL ═════════ */
 var _gsAbas = ['mensagens','reclamacao','oficios','secretaria','bravo','cic','advogado','certdigital'];
 
+function normalizarBusca(v){return (v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();}
 function buscaGlobal(term) {
-  term = (term||'').toLowerCase().trim();
+  term = normalizarBusca(term);
   var clearBtn = document.getElementById('gs-clear');
   var countEl  = document.getElementById('gs-count');
   clearBtn.style.display = term ? 'block' : 'none';
+  document.body.classList.toggle('searching',!!term);
   if(!term){ countEl.textContent=''; restoreAbas(); return; }
   var total=0, abasAtivas=[];
   _gsAbas.forEach(function(aba){
@@ -1477,7 +1990,7 @@ function buscaGlobal(term) {
     if(!panel) return;
     var visiveis=0;
     panel.querySelectorAll('.msg-card').forEach(function(card){
-      var match = card.textContent.toLowerCase().indexOf(term)>=0;
+      var match = normalizarBusca(card.textContent).indexOf(term)>=0;
       card.classList.toggle('gs-hidden',!match);
       if(match){ visiveis++; total++; }
     });
@@ -1510,7 +2023,69 @@ function limparBusca(){
   buscaGlobal('');
 }
 
+
+/* ═════════ PREMIUM: ícones SVG, links seguros e privacidade ═════════ */
+var NAV_ICONS={
+  mensagens:'<path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/>',
+  reclamacao:'<path d="M12 3v18M5 7h14M7 7l-3 6h6L7 7zm10 0-3 6h6l-3-6zM8 21h8"/>',
+  oficios:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5M10 13h5M10 17h5"/>',
+  secretaria:'<path d="M5 12a7 7 0 0 1 14 0"/><path d="M3 12h4v7H5a2 2 0 0 1-2-2v-5zm18 0h-4v7h2a2 2 0 0 0 2-2v-5zM19 19a4 4 0 0 1-4 2h-2"/>',
+  bravo:'<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/>',
+  agendamento:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/>',
+  cic:'<path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16"/><path d="M2 21h20M9 21v-5h6v5"/>',
+  advogado:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+  certdigital:'<rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15h.01"/>',
+  ramais:'<path d="M5 4h4l2 5-3 2a13 13 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+  forum:'<path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M3 10l9-6 9 6z"/>',
+  enderecos:'<path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>'
+};
+function aplicarIconesNavegacao(){
+  document.querySelectorAll('.nav-tab').forEach(function(tab){
+    var nome=tab.getAttribute('data-tab'); var alvo=tab.querySelector('.ti');
+    if(alvo&&NAV_ICONS[nome]) alvo.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+NAV_ICONS[nome]+'</svg>';
+  });
+}
+function linkSeguro(href){
+  try{
+    var u=new URL(href,window.location.href);
+    return ['https:','mailto:','tel:'].indexOf(u.protocol)>=0;
+  }catch(e){return false;}
+}
+function validarLinks(){
+  document.querySelectorAll('a[href]').forEach(function(a){
+    var href=a.getAttribute('href')||'';
+    if(!linkSeguro(href)){
+      a.removeAttribute('href'); a.setAttribute('aria-disabled','true'); a.title='Link bloqueado por segurança';
+      return;
+    }
+    if(a.target==='_blank') a.rel='noopener noreferrer';
+  });
+}
+function limparCasoSeguro(){
+  limparCampos();
+  var busca=document.getElementById('gs-input'); if(busca&&busca.value){busca.value='';buscaGlobal('');}
+  closeModal();
+}
+function bloquearPrivacidade(){
+  limparCasoSeguro();
+  var tela=document.getElementById('privacy-lock');
+  tela.classList.add('open'); tela.setAttribute('aria-hidden','false');
+  document.body.classList.add('privacy-locked');
+  var btn=document.getElementById('privacy-unlock'); if(btn) btn.focus();
+}
+function desbloquearPrivacidade(){
+  var tela=document.getElementById('privacy-lock');
+  tela.classList.remove('open'); tela.setAttribute('aria-hidden','true');
+  document.body.classList.remove('privacy-locked');
+}
+document.addEventListener('beforeprint',function(){ limparCasoSeguro(); });
+
 /* ═════════ INICIALIZAÇÃO ═════════ */
+document.querySelectorAll('.nav-tab').forEach(function(tab){
+  tab.setAttribute('role','tab'); tab.setAttribute('tabindex','0');
+  tab.setAttribute('aria-selected',tab.classList.contains('active')?'true':'false');
+  tab.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();switchTab(tab.getAttribute('data-tab'));}});
+});
 renderMsgGrid(MSGS.mensagens, 'msg-grid', false);
 renderSubset(['rec_cpf'], 'rec-grid-cpf');
 renderSubset(['rec_recusada'], 'rec-grid-a');
@@ -1526,6 +2101,8 @@ renderMsgGrid(MSGS.certdigital, 'cert-grid', false);
 renderRamais();
 renderForum();
 renderEnderecos();
+aplicarIconesNavegacao();
+validarLinks();
 </script>
 </body>
 </html>
