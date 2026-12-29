@@ -916,12 +916,12 @@ body.searching #back-home{display:none}
   <!-- ENCAMINHAMENTO -->
   <div class="tab-panel" id="tab-secretaria">
     <div class="sec-title">Encaminhamento à Secretaria</div>
-    <div class="sec-desc">Mensagens para direcionar o assistido ao contato direto com a secretaria.</div>
+    <div class="sec-desc">Mensagens acolhedoras para encaminhar cada assunto à Secretaria, sem passar outro número.</div>
     <div class="info-block">
       <div class="info-block-title"><span>📲</span> Encaminhamento interno</div>
-      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Mesmo número oficial:</strong> recepção, Secretaria e setor de cima usam o mesmo número de atendimento. Encaminhe internamente, sem passar outro número.</div></div>
+      <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Encaminhamento interno:</strong> recepção, Secretaria e setor de cima usam o mesmo número. Acolha a pessoa, encaminhe ao setor e avise que, assim que possível, ela será respondida.</div></div>
       <div class="info-item"><div class="info-dot"></div><div class="info-text"><strong>Atendimento:</strong> Segunda a Sexta-feira, das 09h às 18h</div></div>
-      <div class="info-item"><div class="info-dot"></div><div class="info-text">Encaminhe apenas casos que realmente necessitam de atendimento direto com a secretaria.</div></div>
+      <div class="info-item"><div class="info-dot"></div><div class="info-text">Encaminhe apenas os assuntos da Secretaria: documento, carteira, cadastro, anuidade e casos gerais do setor.</div></div>
     </div>
     <div class="msg-grid" id="sec-grid"></div>
   </div>
@@ -1315,40 +1315,31 @@ Subseção Santana de Parnaíba
 Telefone: (11) 4154-5191`},
   ],
   secretaria: [
-    {id:'sec1',icon:'📲',color:'c-green',tag:'Encaminhamento Geral',tagColor:'tag-green',title:'Encaminhar para a Secretaria',text:`Olá, tudo bem? Vamos direcionar você ao setor correto para que sua solicitação seja atendida sem demora.
+    {id:'sec1',icon:'📲',color:'c-green',tag:'Encaminhamento Geral',tagColor:'tag-green',title:'Encaminhar para a Secretaria',text:`Olá, tudo bem? Recebemos sua solicitação e agradecemos por nos procurar.
 
-Para este assunto, o contato é direto com nossa Secretaria:
+Para que você seja atendido(a) pelo setor correto, vou encaminhar seu caso à nossa Secretaria. Assim que possível, você receberá a resposta por aqui.
 
-Use este mesmo número oficial de atendimento/recepção e peça o encaminhamento à Secretaria.
-Atendimento: segunda a sexta-feira, das 09h às 18h
+Fique tranquilo(a): sua solicitação já está sendo direcionada. Estamos à disposição.`},
+    {id:'sec2',icon:'🗂️',color:'c-blue',tag:'Documento',tagColor:'tag-blue',title:'Encaminhar — Pedido de Documento',text:`Olá, tudo bem? Recebemos seu pedido de documento e entendemos a importância dele para você.
 
-Ao chamar, conte brevemente o que você precisa. Estamos à disposição.`},
-    {id:'sec2',icon:'🗂️',color:'c-blue',tag:'Documento',tagColor:'tag-blue',title:'Encaminhar — Pedido de Documento',text:`Olá, tudo bem? Para pedir seu documento com segurança, o contato é direto com nossa Secretaria, que cuida de 2ª via, declarações e certidões.
+Esse assunto é cuidado pela nossa Secretaria, que trata de 2ª via, declarações e certidões. Vou encaminhar sua solicitação ao setor e, assim que possível, você será respondido(a) por aqui.
 
-Use este mesmo número oficial de atendimento/recepção e peça o encaminhamento à Secretaria.
-Atendimento: segunda a sexta-feira, das 09h às 18h
+Agradecemos a confiança. Estamos à disposição.`},
+    {id:'sec3',icon:'💳',color:'c-teal',tag:'Carteira OAB',tagColor:'tag-teal',title:'Encaminhar — Chegada de Carteira',text:`Olá, tudo bem? Sabemos da expectativa pela chegada da sua carteira da OAB e agradecemos por nos procurar.
 
-Ao entrar em contato, informe qual documento você precisa. Estamos à disposição.`},
-    {id:'sec3',icon:'💳',color:'c-teal',tag:'Carteira OAB',tagColor:'tag-teal',title:'Encaminhar — Chegada de Carteira',text:`Olá, tudo bem? Para verificar a chegada da sua carteira da OAB, nossa Secretaria é o setor responsável e poderá confirmar para você.
+A confirmação é feita pela nossa Secretaria. Vou encaminhar sua solicitação ao setor para verificação e, assim que possível, você receberá a resposta por aqui.
 
-Use este mesmo número oficial de atendimento/recepção e peça o encaminhamento à Secretaria.
-Atendimento: segunda a sexta-feira, das 09h às 18h
+Estamos à disposição para ajudar.`},
+    {id:'sec4',icon:'📝',color:'c-purple',tag:'Cadastro',tagColor:'tag-purple',title:'Encaminhar — Cadastro / Atualização de Dados',text:`Olá, tudo bem? Agradecemos por nos avisar sobre a atualização dos seus dados. Manter o cadastro correto é importante para que você receba nossos comunicados.
 
-Ao entrar em contato, tenha em mãos seu número de inscrição. Estamos à disposição.`},
-    {id:'sec4',icon:'📝',color:'c-purple',tag:'Cadastro',tagColor:'tag-purple',title:'Encaminhar — Cadastro / Atualização de Dados',text:`Olá, tudo bem? Manter seus dados atualizados é importante para que você receba nossos comunicados corretamente.
-
-Para atualizar endereço, telefone, e-mail ou outras informações cadastrais, fale diretamente com nossa Secretaria:
-
-Use este mesmo número oficial de atendimento/recepção e peça o encaminhamento à Secretaria.
-Atendimento: segunda a sexta-feira, das 09h às 18h
+Vou encaminhar sua solicitação à nossa Secretaria, setor responsável por endereço, telefone, e-mail e demais informações cadastrais. Assim que possível, você será respondido(a) por aqui.
 
 Estamos à disposição.`},
-    {id:'sec5',icon:'💰',color:'c-amber',tag:'Anuidade',tagColor:'tag-amber',title:'Encaminhar — Anuidade',text:`Olá, tudo bem? Para dúvidas ou orientações sobre anuidade, nossa Secretaria poderá verificar sua situação e explicar o próximo passo.
+    {id:'sec5',icon:'💰',color:'c-amber',tag:'Anuidade',tagColor:'tag-amber',title:'Encaminhar — Anuidade',text:`Olá, tudo bem? Recebemos sua dúvida sobre a anuidade e agradecemos por nos procurar.
 
-Use este mesmo número oficial de atendimento/recepção e peça o encaminhamento à Secretaria.
-Atendimento: segunda a sexta-feira, das 09h às 18h
+Para verificar sua situação com segurança e orientar o próximo passo, vou encaminhar sua solicitação à nossa Secretaria. Assim que possível, você receberá a resposta por aqui.
 
-Estamos à disposição.`},
+Estamos à disposição para ajudar.`},
   ],
   bravo: [
     {id:'br1',icon:'🛡️',color:'c-amber',tag:'Limite de Conduta',tagColor:'tag-amber',title:'Estabelecer Limite — Tom Elevado',text:`Olá. Entendemos que sua situação pode estar difícil e lamentamos o transtorno que você enfrentou.
