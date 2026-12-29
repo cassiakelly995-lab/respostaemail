@@ -6,7 +6,7 @@ var CAD_CONFIG = {
 
   // Contatos
   tel:        '(11) 4154-5191',
-  wappSec:    '5511937248448',   // secretaria — so numeros
+  // Secretaria usa o mesmo numero oficial da recepcao/atendimento; nao cadastrar numero separado.
   emailCad:   ['aj.santana.parnai','oabsp.org.br'].join('\x40'),
 
   // Endereco principal (Poupatempo)
